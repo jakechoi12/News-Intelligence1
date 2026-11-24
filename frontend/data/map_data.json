@@ -2,153 +2,115 @@
   "countries": [
     {
       "code": "KR",
-      "count": 15,
+      "count": 16,
       "risk_level": "high",
       "articles": [
         {
-          "title": "IPA, 인천 도서지역 일자리 창출 지원",
-          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334112"
+          "title": "해양수산연수원, 세계풍력기구 ‘올해의 교육팀’ 아시아 TOP 3 선정",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58232"
         },
         {
-          "title": "해수부-KR, 겨울철 선원 안전사고 예방",
-          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334107"
+          "title": "해수부·한국선급, 겨울철 선원 안전사고 예방 나서",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58231"
         },
         {
-          "title": "체코 원전 '팀 코리아' \"적기 준공 결의\"…성명서 발표",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446020"
-        }
-      ]
-    },
-    {
-      "code": "CN",
-      "count": 12,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "亞역내 운임 소폭 상승, 부산·카오슝행은 하락",
-          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58216"
-        },
-        {
-          "title": "中, 증시 부양 위해 증거금률 낮추고 수수료 감면",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446035"
-        },
-        {
-          "title": "미·중 '무역휴전' 종결 2개월 앞 젠슨황 사태...갈등 재점화하나",
-          "url": "https://www.mt.co.kr/world/2026/11/23/2026112309563297775"
+          "title": "한국형 위성항법시스템, 본격 제작·조립·시험 절차 돌입",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58230"
         }
       ]
     },
     {
       "code": "IR",
-      "count": 12,
+      "count": 13,
       "risk_level": "high",
       "articles": [
         {
-          "title": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year",
-          "url": "https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html"
+          "title": "선관위 특검 영장 8명 중 1명만 발부…윗선 수사 차질 불가피",
+          "url": "https://www.mt.co.kr/society/2026/11/24/2026112415411272648"
         },
         {
-          "title": "European Gas Surges as Cold Snap Threatens Tight Inventories",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-23/european-gas-surges-as-cold-snap-threatens-tight-inventories"
+          "title": "Iran Faces Logistics Crisis Amid US Naval Blockade, Causing 42-Km Traffic Jam at Border",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXTTdrR2tYSXI2X1hWdzZkLW5sUmQ2YmlBYXc5eEtLQVJoXzFqQXZqZEtnWVhOYnFZZThMSk1XUEJGNVdLbG9UV1NSUjRwa1Q1eHdjUmhPNWFmT0w1ZlRSV3pMcTI3aWVrS2hJbFFB?oc=5"
         },
         {
-          "title": "Goldman Sachs: Oil Is Estimated to Ease in 2027 as Suppliers Adapt to Hormuz Disruption",
-          "url": "https://www.hellenicshippingnews.com/goldman-sachs-oil-is-estimated-to-ease-in-2027-as-suppliers-adapt-to-hormuz-disruption/"
-        }
-      ]
-    },
-    {
-      "code": "SA",
-      "count": 8,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year",
-          "url": "https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html"
-        },
-        {
-          "title": "Yemen's Houthis say they attacked Saudi Rabigh oil refinery",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzF4VE1NOHdxUVo5QWk1V2dJZ0ZZU1Z6YUhxMVJFVU9ZN3B6RXV0cWR4Q2hsT243eHBFa0JQTFQ3bWpTLWhsendGSk5uM1FYalVweHc3eGlwWDhSVFNJdTV6emVpaGlFS1c1Uy1ZdmJRMXdNV1lrcGlFTjhWZEhmWnVRWlQ1QkhyYUhuSEk4NndXMms1clduSXk4TlFac29lNXl3RFJUYjZzV0ZpbFE?oc=5"
-        },
-        {
-          "title": "Yemen's Houthis threaten to strike Saudi Red Sea ports",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDlLb1dLbG5kWDBFblVEVmFaMXI4dEtVQlkwYWNybjJaRkVMUVFqUXlIclJrY0djU0pGMVJNSDU1SXotZ3lDcWl2RXBsN2N5OGNMdjFqMmNLd0RPR09lWVFHbFZYbFNoR1lEWTl4TmZtVmp3ZFBlYWFLcUFxWTd5WENTNmFQdWFhVnhxR3FQN3NqdnNocWQ4cWxMMDgzSklSd0NqUVdvQi1PRGU5RXJzb2lBT1dFZw?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "US",
-      "count": 8,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "반도체 레버리지·엔비디아 '줍줍'하다 '멘붕'…인버스는 너무 일찍 팔아 '후회'[서학픽]",
-          "url": "https://www.mt.co.kr/world/2026/11/23/2026112219053478368"
-        },
-        {
-          "title": "미·중 '무역휴전' 종결 2개월 앞 젠슨황 사태...갈등 재점화하나",
-          "url": "https://www.mt.co.kr/world/2026/11/23/2026112309563297775"
-        },
-        {
-          "title": "Corporate America hunts for ‘generational’ growth in AI, trading cards and the L.A. airport",
-          "url": "https://www.marketwatch.com/story/corporate-america-hunts-for-generational-growth-in-ai-trading-cards-and-the-l-a-airport-3072eb1a?mod=mw_rss_topstories"
-        }
-      ]
-    },
-    {
-      "code": "GB",
-      "count": 7,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "고려대 해운저널읽기 137회차 모임 성료",
-          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334096"
-        },
-        {
-          "title": "Amazon opens new Tukwila warehouse, aims to hire 500",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHVDWDlQQm0tSE9XNmxHaVNVVEFPVC0tZFRVS0RaQ1oxdm52ZENHQUFyMExjQ2dld0J5eHRxYlpQYkxJNmplUm1tNjhMbm1yQy1WdHlYeW5zclJQVHc1eENEWk1hbDVtSUFqSE9qcTFEU2NYZHZTeDY0TUN2RXNiZHVUZWVSNzZkV1dvNXRnNnFGZjRtc0VB?oc=5"
-        },
-        {
-          "title": "India-UK trade deal tariff dispute delays clearance of bulk Scotch whisky imports",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0hwRTZvNmFwYnVDN3E5OWJrdlM2cTBXRjdvdUZQbFNIcVhUSWIwV1RhMWxEQ0hIdm5VOWFYNnhHeHV1ZjQ0QlRZNVJMUUZReHhvQkU4M2xlSWNHVW1UcjBEdzRVV0xyQlJtZVcxSE1ZRkxoVy1BTTNDc0FmR1RDazZZUmczbHlRQks4YXVYYllzYnZIUWJRNFlZSHVHS1NGMm0wNGs5dFluY0s0NjVLUkdfdlZybGJfeUZuc3BTdUs0MGdnTG1tNVZvdEhfNnpkQzhuZEhB?oc=5"
+          "title": "Exclusive | U.S. Eyes Iran as Possible Culprit in Dozens of New Cyberattacks Against Ships",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDNLV040WjYxakp4SFpkLW1ZSWo1M3dJOE8xV3pZTmRDZ0EwclVFclVWQlZpazJiRTJwNWtCdmZGeTZkcmJqQUlWbVo5ME92cFZXSUFFOUkyUmp3SldOYmR5S2xXZUVHR1lSZXgzSEFWdHhkTm5HeEM4NVEyc0djNFNrTW9GTFh5WW1j?oc=5"
         }
       ]
     },
     {
       "code": "RU",
-      "count": 7,
+      "count": 10,
       "risk_level": "high",
       "articles": [
         {
-          "title": "Baltic Sea Attack Lifts Risk Premium on Russian Wheat Exports — CMB News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0lOTEJ3U3Q2bXpzZmQxV21sQURMRENYV3FWR19uMXFyS0x6LTlEVlN1YndRU29mRHNOaDA0OU1pSlFXWjh4ei1BVVNtLW5ma201dGZjSmhLa1cwbFdRd2U2ZVNkZU5HaFlwWlc3Z1JHVHJwYmhqeHRBT2dFOHlqcTdSVFc0V0Rxb1hibDZIR0JIUlREOHZvZC1lVTVGNlk?oc=5"
+          "title": "실리콘밸리 퍼진 허니팟 공포...\"중국·러시아인과 데이트 안해\"",
+          "url": "https://www.mt.co.kr/world/2026/11/24/2026112415380430793"
         },
         {
-          "title": "Russian Cargo Ship Still On Fire Off Finland After Attack",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRzluNi1KOTlRUUF0ZGRIcXhBMGRZMFJWOHlSNkduV1hNamFDVEp5ZzcxejVILTVadkNnUkQ4ekhmUm1CQXZJOVhhWUtycXNpNlBhZUNJU2EzWFhDVlRSWVowZ1pCQWllUVZ1UVV5UXVSZ3k1amFzc1hBMTlZRW9lTkFiN18yQQ?oc=5"
+          "title": "Why alternative corridors add flexibility but not resilience",
+          "url": "https://container-news.com/why-alternative-corridors-add-flexibility-but-not-resilience/"
         },
         {
-          "title": "Russia Says Cargo Ship Attacked By Drones in Gulf of Finland",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRnlCOGxaOTZVblY3RTRxSV9Hd1pESWxqZ2hGaC1wdjZLMDhGN001S3pJQ3lpLVZSVTVtRk0tU1pnM3UtMEVZZWZIWFVKekV6T2EzTEpOM2RiMGR3MmVxUk90ZmtBMk5qalNvUjhqMXZOck9SN2tNbFpNREYwNGlWcTAzN28tVkE5OEFsaTU1MmdoSmRCOHNHY1h3NG95R2F4N0RvS2RIYm5xM1J1TjFqXw?oc=5"
+          "title": "UN urges probe after Russian ship attacked off Libya",
+          "url": "https://www.hellenicshippingnews.com/un-urges-probe-after-russian-ship-attacked-off-libya/"
         }
       ]
     },
     {
-      "code": "YE",
-      "count": 5,
+      "code": "GB",
+      "count": 10,
       "risk_level": "high",
       "articles": [
         {
-          "title": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year",
-          "url": "https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html"
+          "title": "Supply chain conflict fears nearly triple, but few UK firms act, Intact index finds",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTkh4MHJoRzBYdlJjZEMtV05TWGYyczdxUVF6dUJOVjltLWZGeVkxYkZ2ZXM3eWdNLVJHMF9yOXlyNV9jdUM5WHlxeGtueUhkNHQtZXg0SDRNYnE3c29MVzlfWUZ5b2cwVXF2ZndoOGl3NWowOURoRXJhY3FrVE9rWGVSUDNkbmxWSlVGVUk5SXZiVlBhYlNLMmZNWGp3STQ5N2daTTJzaHJ0bnhIcURaVXFfV2U1UFhHZzhpSXZPMldWcFRTaTJCdXpxeGg5bGRZQlhkcXY0VnREWmFVYTJGR0VGWHpZT3M?oc=5"
         },
         {
-          "title": "Two Supply Lines, One Terminal: 12 Sanctioned Tankers at the Houthi-Controlled Ras Issa",
-          "url": "https://www.hellenicshippingnews.com/two-supply-lines-one-terminal-12-sanctioned-tankers-at-the-houthi-controlled-ras-issa/"
+          "title": "UN urges probe after Russian ship attacked off Libya",
+          "url": "https://www.hellenicshippingnews.com/un-urges-probe-after-russian-ship-attacked-off-libya/"
         },
         {
-          "title": "Yemen's Houthis say they attacked Saudi Rabigh oil refinery",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzF4VE1NOHdxUVo5QWk1V2dJZ0ZZU1Z6YUhxMVJFVU9ZN3B6RXV0cWR4Q2hsT243eHBFa0JQTFQ3bWpTLWhsendGSk5uM1FYalVweHc3eGlwWDhSVFNJdTV6emVpaGlFS1c1Uy1ZdmJRMXdNV1lrcGlFTjhWZEhmWnVRWlQ1QkhyYUhuSEk4NndXMms1clduSXk4TlFac29lNXl3RFJUYjZzV0ZpbFE?oc=5"
+          "title": "UK agency logs over 30 Iranian attacks in Hormuz in October, a wartime high",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3FoUWYzMXZUdVRCOTBGc1QzWGVWQ2FrQVlhZGg0cXNJa3NKTVFwMmwySEhHNkMzVXBJU250LWx2aXc5NG1Kb2JxNXdnQ1M1TDNnc1FKRTA0aWRwVFA2SVVTTGJBZ29rSGZhZ2ZjRmNMejd5ZVhYSkpaMExYUGdYa205dWlnX1BxU2FrQkNCZWx0eVNWdWRWVDFBOTFKLXFQczZoajNTZVQ5VHM4cFZaYg?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "비트코인, 젠슨 황 복귀에도 반등세 주춤…매도세 지속",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446298"
+        },
+        {
+          "title": "BPA, 지속가능경영보고서 미국서 인정받아",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58224"
+        },
+        {
+          "title": "실리콘밸리 퍼진 허니팟 공포...\"중국·러시아인과 데이트 안해\"",
+          "url": "https://www.mt.co.kr/world/2026/11/24/2026112415380430793"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "실리콘밸리 퍼진 허니팟 공포...\"중국·러시아인과 데이트 안해\"",
+          "url": "https://www.mt.co.kr/world/2026/11/24/2026112415380430793"
+        },
+        {
+          "title": "China Warns Huang Comeback Doesn’t End ‘Malicious’ Risks From US",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-24/china-warns-huang-comeback-doesn-t-end-malicious-risks-from-us"
+        },
+        {
+          "title": "China has changed tactics but is still thwarting India's rise, a U.S. panel says",
+          "url": "https://www.cnbc.com/2026/11/24/us-china-thwarting-india-growth.html"
         }
       ]
     },
@@ -158,16 +120,31 @@
       "risk_level": "medium",
       "articles": [
         {
-          "title": "India’s Appeal Grows as Global Tech Selloff Deepens",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-23/india-s-appeal-grows-as-global-tech-selloff-deepens-video"
+          "title": "지커코리아, 경기 여주에 AS 부품물류센터…7X 인도 맞춰 가동",
+          "url": "https://www.mt.co.kr/industry/2026/11/24/2026112413480953347"
         },
         {
-          "title": "Flyover to come up at Konanakunte Cross to ease traffic congestion",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWC16QVlTWVFyM3MyZ1hCR0hlTVA3TldzdXhZRnd5QS1WRVNtOFViWGpWY191LXE5emMzdFZOamFSZ2ZHZ1F3RnJfWXktOWxwUlJYVnd2djd1WjdYTmZjSzlzTTZfYmJTSXRWbWVldGRVWko0T1dUWDBVREoxVHRtT21WUi03YmpXaWRHM292bWlUMXpGc096Q2ZqMHE1OWZ6OUk2NHJIcUdqcC1JOE1fd2tJS3dRLVJmSTZocDJuZEpUVWUzVXJr0gHUAUFVX3lxTE5IMHF0NmpESnFxX21NSGtKUHNMYkFkUmVtNUp6emlxTTMwNVNHbTFlamN1Y2VDb1oxM1NZUk9CYmtvLV9QMEVPVW5wVTFlUnVPUGpQWFVzcnM3MUdHaVZzQWtJQ1RLNXBUamprSlFZMkhEUnNzbHJoN2VGdkhUbmhCSXFZMWRWTDRVanlqZnpUTEVzNFVwYVFMZ1QtRXpsX1YtbUlpRXBTSjVRSFVOVTNJVzMzaXhYTUYzaHFPUXQ5YUwwcGw3QlBtRng2Q0NZNVdHZ2ps?oc=5"
+          "title": "China has changed tactics but is still thwarting India's rise, a U.S. panel says",
+          "url": "https://www.cnbc.com/2026/11/24/us-china-thwarting-india-growth.html"
         },
         {
-          "title": "India-UK trade deal tariff dispute delays clearance of bulk Scotch whisky imports",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0hwRTZvNmFwYnVDN3E5OWJrdlM2cTBXRjdvdUZQbFNIcVhUSWIwV1RhMWxEQ0hIdm5VOWFYNnhHeHV1ZjQ0QlRZNVJMUUZReHhvQkU4M2xlSWNHVW1UcjBEdzRVV0xyQlJtZVcxSE1ZRkxoVy1BTTNDc0FmR1RDazZZUmczbHlRQks4YXVYYllzYnZIUWJRNFlZSHVHS1NGMm0wNGs5dFluY0s0NjVLUkdfdlZybGJfeUZuc3BTdUs0MGdnTG1tNVZvdEhfNnpkQzhuZEhB?oc=5"
+          "title": "India seeks to resolve dispute over Scotch tariffs after UK raises concerns",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTGM4TXVhYXh0d3JucXRvNU11U1lVTVhUX3VmeG0xUnpRTXkxVDZTdEZGdkxrUEdkUlY0Ty0xTVR1ckQ0NEhrUWNfRVBtSk8xRWlzN3VnT19EbVpqWFBLZFZzTVVwMDE4ZHZEcXY0X01jbV91OC10a1hLbHZPNHVnZktuR1lHOFk4OWhNYnhrank2ZVJteUx3YnN1Q1hLWXNCcjljcVJZTWR5OXI5MlhIMXBIWHI3QkpOWWtqSW9idHRiY085RlE?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "해양사고 裁決 사례(128)",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58223"
+        },
+        {
+          "title": "충격! 'KS ERA 54.00 극악 부진' KT 외인 좌완, KBO·NPB 동시 노크한다",
+          "url": "https://www.mt.co.kr/sports/2026/11/24/2026112413093099332"
         }
       ]
     },
@@ -177,45 +154,53 @@
       "risk_level": "medium",
       "articles": [
         {
-          "title": "Russia’s Crimean Bridge Problems Turn Into a Logistics Nightmare as Ukraine Targets Supply Convoys",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNnV0UEw3MlVBaXhxUWU5X1RELUpWM0d1Q1dpR2JfQW9jdTF6TkY5YUY4U1pZZnRoVFFFcWhiS1ZvMWdqdWxjMHVxTTBNWHpnNjg3eUVvd3dOTWhSYnFUWVY1S01wQUI3VU8yb182aFhpLUdESnFGOXFpa2VFTlFtV2ItZDBTYzl0NGtJdU1vVzlZMHZqVHl4cTJUSGtWQWlON0lNNldtU1VqWVFfMExuZXMtMEE1NzZaSEpnVEZDc2FNb1FZbjRhUnA3VlVfc3VXWlJOcFVqRGNualZI?oc=5"
+          "title": "UN urges probe after Russian ship attacked off Libya",
+          "url": "https://www.hellenicshippingnews.com/un-urges-probe-after-russian-ship-attacked-off-libya/"
         },
         {
-          "title": "Ukraine strains Russian logistics with Crimean bridge strikes",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaV9UOTYwUmtwcUI0bFo2OXMzZ1VIWGV4OEdRTXdQNkZYZ2tTOTZRdEJpQ1B1cEVQNVJMU0dQRlg2azAwOHlHY2hKQWZKa1FvcUQtSGZWTW1hSlA2SmI4Wnlkc1FrbUQyWTBjMTVMN2FrVHk1SWRDX3pwZHFkWGZXcTFBRjNiXzc4SFBIeEVvSWJMQWZwTE5fY08tMldaLVZqbUkxMDJzcVJiNTNudUE?oc=5"
+          "title": "Ukraine Says It Sank Russian Warship in Libyan Port",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOW5ZYkFoV1FodG9ZdW1BaUc3QXBNdHpTV2FLQ3ZkZjRNVTFtZ3gtZGJKVGNjeHItVVM1OXNDcW5iWGo4LU42VXgxcU1OSGdNa2dsc29ILWN0dzdxMUdHTjNsZ3JlVlUzUHJyNG9qMk92VlY3czNTeDRhU21UNE4xTnpVaFNwb2tBRG1fVGgxWURRbmNVcl85dlU4QTQ3QTBy?oc=5"
         }
       ]
     },
     {
-      "code": "TW",
-      "count": 1,
-      "risk_level": "low",
+      "code": "YE",
+      "count": 2,
+      "risk_level": "medium",
       "articles": [
         {
-          "title": "Asia Market Measures May Buffer Stock Losses: BNP",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-23/asia-market-measures-may-buffer-stock-losses-bnp-video"
+          "title": "Yemen Conflict: The Land International Cooperation Forgot",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbzFxX0RFSFFBd1hNSG0zTEhqNlgxdnlwMktvNS1UXzFkMmE5amdNbDFPVGZfYkI3LUZIM09aX2R4akZpZFRVQm9fWUgxaTJMV3h2QmtaUmxneDBpS1BTLTAyNm54WWhIUnlHZk1IUFI4ejBJa0JNS0w1U2lNNlhkcy1UNjE3R3RvSG5uVE16cno4Y3V2LWlvMGVkN2FST3RKYkp3VnlB?oc=5"
+        },
+        {
+          "title": "Yemen's Houthis threaten to strike Saudi Red Sea ports",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDlLb1dLbG5kWDBFblVEVmFaMXI4dEtVQlkwYWNybjJaRkVMUVFqUXlIclJrY0djU0pGMVJNSDU1SXotZ3lDcWl2RXBsN2N5OGNMdjFqMmNLd0RPR09lWVFHbFZYbFNoR1lEWTl4TmZtVmp3ZFBlYWFLcUFxWTd5WENTNmFQdWFhVnhxR3FQN3NqdnNocWQ4cWxMMDgzSklSd0NqUVdvQi1PRGU5RXJzb2lBT1dFZw?oc=5"
         }
       ]
     },
     {
-      "code": "NL",
-      "count": 1,
-      "risk_level": "low",
+      "code": "SA",
+      "count": 2,
+      "risk_level": "medium",
       "articles": [
         {
-          "title": "Biofuel Bunker Snapshot: B30 premiums widen as conventional bunker prices drop",
-          "url": "https://www.hellenicshippingnews.com/biofuel-bunker-snapshot-b30-premiums-widen-as-conventional-bunker-prices-drop/"
+          "title": "Two More Tankers Hit Off Oman, Houthis Threaten Saudi Red Sea Ports",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVWRheEp2TTBZbWE0WkFQTlozZm5mVy1Hc3BuOEVvYzNLdEdTWVFUUHYyUHVONGZ5VVVZTG5HRU45ZW5YQ1YzVFdSaGVud1ZScjB2OTBYVXprcTBoLUZxMkdncS1fN0RBVkJVclhwV3JQUjU5cTAtUVo2MmdNZWtjXzN2RmhPOXZrUE9ZcFdybnl5cG5oemU0VTZabVRkNV9hbHJZa0YxVDFMTF9m?oc=5"
+        },
+        {
+          "title": "Yemen's Houthis threaten to strike Saudi Red Sea ports",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDlLb1dLbG5kWDBFblVEVmFaMXI4dEtVQlkwYWNybjJaRkVMUVFqUXlIclJrY0djU0pGMVJNSDU1SXotZ3lDcWl2RXBsN2N5OGNMdjFqMmNLd0RPR09lWVFHbFZYbFNoR1lEWTl4TmZtVmp3ZFBlYWFLcUFxWTd5WENTNmFQdWFhVnhxR3FQN3NqdnNocWQ4cWxMMDgzSklSd0NqUVdvQi1PRGU5RXJzb2lBT1dFZw?oc=5"
         }
       ]
     },
     {
-      "code": "VN",
+      "code": "FR",
       "count": 1,
       "risk_level": "low",
       "articles": [
         {
-          "title": "The traffic congestion problem is gradually being solved.",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Ndm9IdU9jSktDeWFJQ1RyLVZOSk15QldEVHctZnllVy15Ql9FMmhqeHNvMWdHZFhoODg1UFhCTV9kckpuLTVCQU9lRUY2bWE4d3gyWklCNk5hX3l1ZUdrNTI4ZnpUZHJwbTN6WkNsTHpLdlhHNGQ0Y2VLTQ?oc=5"
+          "title": "A French Patrol Aircraft Warned a Container Ship of an Incoming Sea-Drone Strike, Then Ran the Rescue From the Air",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRm1TNWFRWEJrazhoblNGcWd5S2lyYnZEYWc5VWFBbFBpRm9vVno1RVFBN3V1eXlVWXp2SlliQ0NTN2p5d3FlY3k3Wi1lRE9JcDRGX0JCdDZlekF6ZkZxTGVxYmE3eTlGRHNHdkNTekVockFuZEh6eVBlM1JlVlNpQWxwaHVRUy1NVm1henJZMnRwX0NrTTN5OXlKQ21JT0Nuc1lzR2VnNExuSkF0TzdsRUlvRnE3U2U3bTkyd3NFRmpmWElHU19BRXAzMHl3SWRWb21vNGxKODZYUQ?oc=5"
         }
       ]
     },
@@ -225,12 +210,12 @@
       "risk_level": "low",
       "articles": [
         {
-          "title": "대한항공, APEX 10년 연속 '5성 글로벌 항공사' 선정",
-          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323622"
+          "title": "Vueron Wins Three Awards at Singapore Port Innovation Competition ... Sets Sights on Global Market",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IZnlndWdDX2J5b29JelJaVUItcTBoMy1wTjc2MkN5VGFsUXo4V3gtQWxIYkZodjB6Wmo3Rjg2ckgwWmU3ZHpCN0FQLWpEejN6YXloTW01Z0g?oc=5"
         }
       ]
     }
   ],
-  "total_crisis_countries": 14,
-  "generated_at": "2026-11-23T05:10:02Z"
+  "total_crisis_countries": 13,
+  "generated_at": "2026-11-24T07:56:56Z"
 }
