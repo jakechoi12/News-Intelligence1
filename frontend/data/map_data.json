@@ -2,149 +2,206 @@
   "countries": [
     {
       "code": "KR",
-      "count": 16,
+      "count": 23,
       "risk_level": "high",
       "articles": [
         {
-          "title": "해양수산연수원, 세계풍력기구 ‘올해의 교육팀’ 아시아 TOP 3 선정",
-          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58232"
+          "title": "금융당국·5대 금융, 디지털 뱅크런 첫 모의 합동훈련",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446497"
         },
         {
-          "title": "해수부·한국선급, 겨울철 선원 안전사고 예방 나서",
-          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58231"
+          "title": "금통위 경계 속 국고채 '불 플래트닝'…코스피 급락·外人 매수",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446478"
         },
         {
-          "title": "한국형 위성항법시스템, 본격 제작·조립·시험 절차 돌입",
-          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58230"
-        }
-      ]
-    },
-    {
-      "code": "IR",
-      "count": 13,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "선관위 특검 영장 8명 중 1명만 발부…윗선 수사 차질 불가피",
-          "url": "https://www.mt.co.kr/society/2026/11/24/2026112415411272648"
-        },
-        {
-          "title": "Iran Faces Logistics Crisis Amid US Naval Blockade, Causing 42-Km Traffic Jam at Border",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXTTdrR2tYSXI2X1hWdzZkLW5sUmQ2YmlBYXc5eEtLQVJoXzFqQXZqZEtnWVhOYnFZZThMSk1XUEJGNVdLbG9UV1NSUjRwa1Q1eHdjUmhPNWFmT0w1ZlRSV3pMcTI3aWVrS2hJbFFB?oc=5"
-        },
-        {
-          "title": "Exclusive | U.S. Eyes Iran as Possible Culprit in Dozens of New Cyberattacks Against Ships",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDNLV040WjYxakp4SFpkLW1ZSWo1M3dJOE8xV3pZTmRDZ0EwclVFclVWQlZpazJiRTJwNWtCdmZGeTZkcmJqQUlWbVo5ME92cFZXSUFFOUkyUmp3SldOYmR5S2xXZUVHR1lSZXgzSEFWdHhkTm5HeEM4NVEyc0djNFNrTW9GTFh5WW1j?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "RU",
-      "count": 10,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "실리콘밸리 퍼진 허니팟 공포...\"중국·러시아인과 데이트 안해\"",
-          "url": "https://www.mt.co.kr/world/2026/11/24/2026112415380430793"
-        },
-        {
-          "title": "Why alternative corridors add flexibility but not resilience",
-          "url": "https://container-news.com/why-alternative-corridors-add-flexibility-but-not-resilience/"
-        },
-        {
-          "title": "UN urges probe after Russian ship attacked off Libya",
-          "url": "https://www.hellenicshippingnews.com/un-urges-probe-after-russian-ship-attacked-off-libya/"
-        }
-      ]
-    },
-    {
-      "code": "GB",
-      "count": 10,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "Supply chain conflict fears nearly triple, but few UK firms act, Intact index finds",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTkh4MHJoRzBYdlJjZEMtV05TWGYyczdxUVF6dUJOVjltLWZGeVkxYkZ2ZXM3eWdNLVJHMF9yOXlyNV9jdUM5WHlxeGtueUhkNHQtZXg0SDRNYnE3c29MVzlfWUZ5b2cwVXF2ZndoOGl3NWowOURoRXJhY3FrVE9rWGVSUDNkbmxWSlVGVUk5SXZiVlBhYlNLMmZNWGp3STQ5N2daTTJzaHJ0bnhIcURaVXFfV2U1UFhHZzhpSXZPMldWcFRTaTJCdXpxeGg5bGRZQlhkcXY0VnREWmFVYTJGR0VGWHpZT3M?oc=5"
-        },
-        {
-          "title": "UN urges probe after Russian ship attacked off Libya",
-          "url": "https://www.hellenicshippingnews.com/un-urges-probe-after-russian-ship-attacked-off-libya/"
-        },
-        {
-          "title": "UK agency logs over 30 Iranian attacks in Hormuz in October, a wartime high",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3FoUWYzMXZUdVRCOTBGc1QzWGVWQ2FrQVlhZGg0cXNJa3NKTVFwMmwySEhHNkMzVXBJU250LWx2aXc5NG1Kb2JxNXdnQ1M1TDNnc1FKRTA0aWRwVFA2SVVTTGJBZ29rSGZhZ2ZjRmNMejd5ZVhYSkpaMExYUGdYa205dWlnX1BxU2FrQkNCZWx0eVNWdWRWVDFBOTFKLXFQczZoajNTZVQ5VHM4cFZaYg?oc=5"
+          "title": "S&P500 선물, 기술주 약세 흐름 속 하락…美 국채금리↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446463"
         }
       ]
     },
     {
       "code": "US",
-      "count": 9,
+      "count": 19,
       "risk_level": "high",
       "articles": [
         {
-          "title": "비트코인, 젠슨 황 복귀에도 반등세 주춤…매도세 지속",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446298"
+          "title": "美 휘발유 갤런당 3.61달러로 내려…4개 주는 2달러대 진입",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446472"
         },
         {
-          "title": "BPA, 지속가능경영보고서 미국서 인정받아",
-          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58224"
+          "title": "\"연준만 美증시의 진정한 구원자…백악관 아니다\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446471"
         },
         {
-          "title": "실리콘밸리 퍼진 허니팟 공포...\"중국·러시아인과 데이트 안해\"",
-          "url": "https://www.mt.co.kr/world/2026/11/24/2026112415380430793"
+          "title": "S&P500 선물, 기술주 약세 흐름 속 하락…美 국채금리↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446463"
         }
       ]
     },
     {
-      "code": "CN",
+      "code": "IR",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Saudi-Houthi Fighting Intensifies",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-25/saudi-houthi-fighting-intensifies-video"
+        },
+        {
+          "title": "Washington Post. . Lewis Pugh, the patron of the oceans for the United Nations, swam through the Strait of Hormuz, witnessing attacks on ships. Pugh said the swim’s purpose was to highlight the immense environmental cost of the Iran war. https://wapo.st/4C4",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYUl3TURfLVZLSkw1blpLWGNSZlB4WUJZWFE2V0pLTk01TlVfak9WYlJ4SnJLa0dEdXBiN0N4dGc5V2xNRG53c3JlanFhU1R2NFpMVU9TS01McndKU2s0R1ZqV3NsanBtRUlIYVA1dF8wU3JON2JPYjFfbld2VGNMNWE0dzk2U0h5Q08yWnhkOVo1Y2ppRjhxMTdBYVFRX0lvZXN4MVRxOWlNVWduZGxhTGg0Nm9MTENwR0pzTkRuV19hT3JYNko0?oc=5"
+        },
+        {
+          "title": "Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower injures 11",
+          "url": "https://www.cnbc.com/2026/11/25/us-iran-war-trump-hormuz-houthi-saudi-pif-tower.html"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 13,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Saudi-Houthi Fighting Intensifies",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-25/saudi-houthi-fighting-intensifies-video"
+        },
+        {
+          "title": "Saudi-led coalition says struck Yemen port city, Houthis threaten retaliation",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHg1RUxaQUFZckhKOGtESkpzUkdLMS1DemdfUjJ3al9KaTIwMVR4QUJFNXJVR1dVRXgtLWRUWkcxVEkxMEVmMmtzSHh6MWhRR3ZlT2F5M3U5TXAxSVNUZmd3YUhaVzh0QVNobi1jLU4tNnd3d3h3ZVRPNGtzNTBpaG8tLUJhYmpXWlhzTFZnZGI1S29ucmtLNy1uVkY2dVFIQU51YUtNVXNMVlZHTnVCaHVueEE5UU9QVUtwekV3eVRieTBw0gHaAUFVX3lxTE0zZzdEZlBpTUd0OExDV2UwN2VCcEU4QXRPUXE2ejFNOHZXWnR5aFNSR19VT01Lemh3SWllSHdaQW9mQUJUbXFqTjV3OExBUUVDZHRGTEhvdm0yY2x1RkRmOXBtajRTWmhPNGxKWVZ2THduS0JBLWRQZEhMYjhYbFVhTTkzN0hIZHdfS1p6b1p1d3hvNlp3d1pJSzBocmUxTXpqb3RkOWpfQmVfcFpvZWZfRlhFVHJOa2l6R0lZY3lIYVZRbzUxamZzUmp1SEhndEdIcEF2aTZCdE53?oc=5"
+        },
+        {
+          "title": "Yemen’s Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUFphUGlJSmxoVDdRbjB3SlVJR3ZSOTdoRG5tT3ZhOXpHUEtTTjIzZ3JvU0ZzbDB1TG41YVR2MlcwekRMYlZsc01JcnduSml2dFR3bngzbG00UlVlN3lwcV9CMTlTYWJFYUNkVkRsY20xSjRsZW5Dd3dYbXJBQ3B3ZFhQZnRlMmk4b2Fud3RGRndMVEtvMDBFVXNLeHptd0ozLXRDOTJ4eUlWMEJVYVRPN1o3SHJxakRKZU9vb0QtYw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "'김여정 경고' 하루만에…北, 스위스 외교사무소 대표 추방 통보",
+          "url": "https://www.mt.co.kr/politics/2026/11/25/2026112514322748335"
+        },
+        {
+          "title": "Russia’s Baltic Military Sealift Under Attack Across Two Fronts",
+          "url": "https://www.hellenicshippingnews.com/russias-baltic-military-sealift-under-attack-across-two-fronts/"
+        },
+        {
+          "title": "Russia accuses NATO member Estonia of hostile actions ‘on the verge of unleashing open war’",
+          "url": "https://www.cnbc.com/2026/11/24/russia-estonia-ukraine-war-nato-finland.html"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "ClassNK, IBJ 혁신 기술상 수상",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334155"
+        },
+        {
+          "title": "Declare £10,000+ cash or risk seizure, UK warns travellers",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWDRpZ1RYSGlWZHR6RjkzeE5na0p1SEFZUDA4enpOR1djVDk5RExpV1l6Q2psUWpJM0piV1FRQzFnd2xIdUVGYTh5TDFUYTJYS29FR09vZVRGSmRSN19CWlJLanc3cWNFb3dzcWhCTUVIbFMzODN6a0xzUlFsM0lYbzNCOExjd2d2MXJqX0I3Z2lETVNUYlR0aHN2RVgtZS04a0x0ZlB5U3pyQQ?oc=5"
+        },
+        {
+          "title": "Britain imposes sanctions on Houthi leaders over renewed attacks and torture",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORzhfaUN2MzdsaE1RTHQ0MlowV0lqNkhqbG1PRkFOcElSVE1CQU12TXdaNjhTMEtNcHhEWWluVWxJUnN6OGUzaF9ZNDFLRXVyR3FQeTg3NlNNVUtXQzN3MHRycUR1QjlXUW12RHMzR1VUbjBtTlhQVDVVeXlsVGo4SVF3QjlqWkVmdXBUN2NZZGd1bHZ4X3FkYWdPbE4waHQ3VFVXSjBiU1NOSXhVSkFRajVyM1Y?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "YE",
       "count": 7,
       "risk_level": "high",
       "articles": [
         {
-          "title": "실리콘밸리 퍼진 허니팟 공포...\"중국·러시아인과 데이트 안해\"",
-          "url": "https://www.mt.co.kr/world/2026/11/24/2026112415380430793"
+          "title": "Saudi-Houthi Fighting Intensifies",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-25/saudi-houthi-fighting-intensifies-video"
         },
         {
-          "title": "China Warns Huang Comeback Doesn’t End ‘Malicious’ Risks From US",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-24/china-warns-huang-comeback-doesn-t-end-malicious-risks-from-us"
+          "title": "Saudi-led coalition says struck Yemen port city, Houthis threaten retaliation",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHg1RUxaQUFZckhKOGtESkpzUkdLMS1DemdfUjJ3al9KaTIwMVR4QUJFNXJVR1dVRXgtLWRUWkcxVEkxMEVmMmtzSHh6MWhRR3ZlT2F5M3U5TXAxSVNUZmd3YUhaVzh0QVNobi1jLU4tNnd3d3h3ZVRPNGtzNTBpaG8tLUJhYmpXWlhzTFZnZGI1S29ucmtLNy1uVkY2dVFIQU51YUtNVXNMVlZHTnVCaHVueEE5UU9QVUtwekV3eVRieTBw0gHaAUFVX3lxTE0zZzdEZlBpTUd0OExDV2UwN2VCcEU4QXRPUXE2ejFNOHZXWnR5aFNSR19VT01Lemh3SWllSHdaQW9mQUJUbXFqTjV3OExBUUVDZHRGTEhvdm0yY2x1RkRmOXBtajRTWmhPNGxKWVZ2THduS0JBLWRQZEhMYjhYbFVhTTkzN0hIZHdfS1p6b1p1d3hvNlp3d1pJSzBocmUxTXpqb3RkOWpfQmVfcFpvZWZfRlhFVHJOa2l6R0lZY3lIYVZRbzUxamZzUmp1SEhndEdIcEF2aTZCdE53?oc=5"
         },
         {
-          "title": "China has changed tactics but is still thwarting India's rise, a U.S. panel says",
-          "url": "https://www.cnbc.com/2026/11/24/us-china-thwarting-india-growth.html"
+          "title": "Yemen’s Houthis threaten to target Jeddah and other Saudi Red Sea ports",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUFphUGlJSmxoVDdRbjB3SlVJR3ZSOTdoRG5tT3ZhOXpHUEtTTjIzZ3JvU0ZzbDB1TG41YVR2MlcwekRMYlZsc01JcnduSml2dFR3bngzbG00UlVlN3lwcV9CMTlTYWJFYUNkVkRsY20xSjRsZW5Dd3dYbXJBQ3B3ZFhQZnRlMmk4b2Fud3RGRndMVEtvMDBFVXNLeHptd0ozLXRDOTJ4eUlWMEJVYVRPN1o3SHJxakRKZU9vb0QtYw?oc=5"
         }
       ]
     },
     {
       "code": "IN",
-      "count": 3,
-      "risk_level": "medium",
+      "count": 6,
+      "risk_level": "high",
       "articles": [
         {
-          "title": "지커코리아, 경기 여주에 AS 부품물류센터…7X 인도 맞춰 가동",
-          "url": "https://www.mt.co.kr/industry/2026/11/24/2026112413480953347"
+          "title": "밸류엑스, 인도네시아 법인 출범…AX-DX 시장 본격 진출",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323695"
         },
         {
-          "title": "China has changed tactics but is still thwarting India's rise, a U.S. panel says",
-          "url": "https://www.cnbc.com/2026/11/24/us-china-thwarting-india-growth.html"
+          "title": "Global Rotation on AI Fears Lifts Indian Stocks to Top Spot",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-25/indian-stocks-extend-world-beating-run-as-ai-selloff-resumes"
         },
         {
-          "title": "India seeks to resolve dispute over Scotch tariffs after UK raises concerns",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTGM4TXVhYXh0d3JucXRvNU11U1lVTVhUX3VmeG0xUnpRTXkxVDZTdEZGdkxrUEdkUlY0Ty0xTVR1ckQ0NEhrUWNfRVBtSk8xRWlzN3VnT19EbVpqWFBLZFZzTVVwMDE4ZHZEcXY0X01jbV91OC10a1hLbHZPNHVnZktuR1lHOFk4OWhNYnhrank2ZVJteUx3YnN1Q1hLWXNCcjljcVJZTWR5OXI5MlhIMXBIWHI3QkpOWWtqSW9idHRiY085RlE?oc=5"
+          "title": "India’s Anti-AI Stock Trade Confronts Rich Valuations, Global Tariff Risks",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-11-25/india-s-anti-ai-stock-trade-confronts-rich-valuations-global-tariff-risks"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "올해 최대 효자노선 ’태평양노선‘",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61303"
+        },
+        {
+          "title": "China Halts Critical Minerals Ban to Maintain Truce With US",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRVl4NjNqN2gwZ0daMjNHNG1lRHU3bmVyQUszYk1BN0U1OXgyYkxJdjcwVjZZSHNQZUZ2VWZYM2g1UjRXTjBPSnpuUlZESWNuMkZHd0tpQnZuT2ZTVDNRR3RuYjlpbWsxWFYzQmxWa2ZMWnU5WUkyNnA4LWk0dHExVWdHRWhhd3J5MnIzNTJYT2pSZmZkaF9CVUVlQjd2OEhQeDZvX1VEb1Q2UzRhZ2I4?oc=5"
+        },
+        {
+          "title": "China is back buying US soybeans at harvest, as US wheat exports fall by about a third",
+          "url": "https://www.hellenicshippingnews.com/china-is-back-buying-us-soybeans-at-harvest-as-us-wheat-exports-fall-by-about-a-third/"
         }
       ]
     },
     {
       "code": "JP",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "ClassNK, IBJ 혁신 기술상 수상",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334155"
+        },
+        {
+          "title": "SoftBank drops 15% as Wall Street AI sell-off ripples across Asian tech names",
+          "url": "https://www.cnbc.com/2026/11/25/tech-stocks-softbank-group-advantest-sk-hynix-samsung.html"
+        },
+        {
+          "title": "Japan’s 40-Year Bond Sale Draws Weaker Demand on Risk Off Mood",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-25/japan-40-year-bond-sale-sees-weaker-demand-than-12-month-average-mwvkr2jb"
+        }
+      ]
+    },
+    {
+      "code": "AE",
       "count": 2,
       "risk_level": "medium",
       "articles": [
         {
-          "title": "해양사고 裁決 사례(128)",
-          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58223"
+          "title": "SailGP Launches UAE Team, Aims to Grow to 20 Teams",
+          "url": "https://www.bloomberg.com/news/videos/2026-11-25/sailgp-launches-uae-team-aims-to-grow-to-20-teams-video"
         },
         {
-          "title": "충격! 'KS ERA 54.00 극악 부진' KT 외인 좌완, KBO·NPB 동시 노크한다",
-          "url": "https://www.mt.co.kr/sports/2026/11/24/2026112413093099332"
+          "title": "UAE condemns ‘Houthi attack’ on US warship in Red Sea",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMU5uWUFOWmdiT2tyMjJFeS1ianFSVWVfUE5yNGFyQ0p6bDYxZkRYSkNiSlhIZDlkYzNka29reV9LSnFTemp1OUNfT3B6SUpFdWRlb2U1OW1fSVFRREIwNHpuZFlmd3luRUtGX20zYTBnSHhhVFN0aHBVa2FKZ1lKbkd4b3JlTUY0d2Vud1dHMnBpLW9X?oc=5"
         }
       ]
     },
@@ -154,8 +211,8 @@
       "risk_level": "medium",
       "articles": [
         {
-          "title": "UN urges probe after Russian ship attacked off Libya",
-          "url": "https://www.hellenicshippingnews.com/un-urges-probe-after-russian-ship-attacked-off-libya/"
+          "title": "Black Sea Attacks Threaten Ukraine Grain Exports and 2027 Crops",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTROMm0ycmxRVllqWS1vZHpwSlNLV0VFMjN6SHEyVUs3NkNJMFJ5U0s0RjlIa2U4WGhvZlBSb2o4MFBKWklSLTNvdUp6VFd6NUNxS0VoeXFMWG5OUW9SQk5BNEZpUi1NWUp4WE54SGFqWk1rYmR5MWJOZ1ZFTUFMaVoydGpfWTFreklqRWxlYzZidEc5eEUzdFVQVC1XOGkwZ2l1OVBwTExLdC1JWVdYRFN6MDlYUQ?oc=5"
         },
         {
           "title": "Ukraine Says It Sank Russian Warship in Libyan Port",
@@ -164,58 +221,17 @@
       ]
     },
     {
-      "code": "YE",
-      "count": 2,
-      "risk_level": "medium",
-      "articles": [
-        {
-          "title": "Yemen Conflict: The Land International Cooperation Forgot",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbzFxX0RFSFFBd1hNSG0zTEhqNlgxdnlwMktvNS1UXzFkMmE5amdNbDFPVGZfYkI3LUZIM09aX2R4akZpZFRVQm9fWUgxaTJMV3h2QmtaUmxneDBpS1BTLTAyNm54WWhIUnlHZk1IUFI4ejBJa0JNS0w1U2lNNlhkcy1UNjE3R3RvSG5uVE16cno4Y3V2LWlvMGVkN2FST3RKYkp3VnlB?oc=5"
-        },
-        {
-          "title": "Yemen's Houthis threaten to strike Saudi Red Sea ports",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDlLb1dLbG5kWDBFblVEVmFaMXI4dEtVQlkwYWNybjJaRkVMUVFqUXlIclJrY0djU0pGMVJNSDU1SXotZ3lDcWl2RXBsN2N5OGNMdjFqMmNLd0RPR09lWVFHbFZYbFNoR1lEWTl4TmZtVmp3ZFBlYWFLcUFxWTd5WENTNmFQdWFhVnhxR3FQN3NqdnNocWQ4cWxMMDgzSklSd0NqUVdvQi1PRGU5RXJzb2lBT1dFZw?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "SA",
-      "count": 2,
-      "risk_level": "medium",
-      "articles": [
-        {
-          "title": "Two More Tankers Hit Off Oman, Houthis Threaten Saudi Red Sea Ports",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVWRheEp2TTBZbWE0WkFQTlozZm5mVy1Hc3BuOEVvYzNLdEdTWVFUUHYyUHVONGZ5VVVZTG5HRU45ZW5YQ1YzVFdSaGVud1ZScjB2OTBYVXprcTBoLUZxMkdncS1fN0RBVkJVclhwV3JQUjU5cTAtUVo2MmdNZWtjXzN2RmhPOXZrUE9ZcFdybnl5cG5oemU0VTZabVRkNV9hbHJZa0YxVDFMTF9m?oc=5"
-        },
-        {
-          "title": "Yemen's Houthis threaten to strike Saudi Red Sea ports",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDlLb1dLbG5kWDBFblVEVmFaMXI4dEtVQlkwYWNybjJaRkVMUVFqUXlIclJrY0djU0pGMVJNSDU1SXotZ3lDcWl2RXBsN2N5OGNMdjFqMmNLd0RPR09lWVFHbFZYbFNoR1lEWTl4TmZtVmp3ZFBlYWFLcUFxWTd5WENTNmFQdWFhVnhxR3FQN3NqdnNocWQ4cWxMMDgzSklSd0NqUVdvQi1PRGU5RXJzb2lBT1dFZw?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "FR",
+      "code": "NL",
       "count": 1,
       "risk_level": "low",
       "articles": [
         {
-          "title": "A French Patrol Aircraft Warned a Container Ship of an Incoming Sea-Drone Strike, Then Ran the Rescue From the Air",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRm1TNWFRWEJrazhoblNGcWd5S2lyYnZEYWc5VWFBbFBpRm9vVno1RVFBN3V1eXlVWXp2SlliQ0NTN2p5d3FlY3k3Wi1lRE9JcDRGX0JCdDZlekF6ZkZxTGVxYmE3eTlGRHNHdkNTekVockFuZEh6eVBlM1JlVlNpQWxwaHVRUy1NVm1henJZMnRwX0NrTTN5OXlKQ21JT0Nuc1lzR2VnNExuSkF0TzdsRUlvRnE3U2U3bTkyd3NFRmpmWElHU19BRXAzMHl3SWRWb21vNGxKODZYUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "SG",
-      "count": 1,
-      "risk_level": "low",
-      "articles": [
-        {
-          "title": "Vueron Wins Three Awards at Singapore Port Innovation Competition ... Sets Sights on Global Market",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IZnlndWdDX2J5b29JelJaVUItcTBoMy1wTjc2MkN5VGFsUXo4V3gtQWxIYkZodjB6Wmo3Rjg2ckgwWmU3ZHpCN0FQLWpEejN6YXloTW01Z0g?oc=5"
+          "title": "Tresco Group acquires Green Maritime and sets course for seagoing shipping",
+          "url": "https://www.hellenicshippingnews.com/tresco-group-acquires-green-maritime-and-sets-course-for-seagoing-shipping/"
         }
       ]
     }
   ],
   "total_crisis_countries": 13,
-  "generated_at": "2026-11-24T07:56:56Z"
+  "generated_at": "2026-11-25T06:30:41Z"
 }
