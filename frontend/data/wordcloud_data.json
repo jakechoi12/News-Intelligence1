@@ -1,82 +1,47 @@
 {
   "keywords": [
     {
-      "text": "new tariffs",
-      "count": 42,
+      "text": "strait of",
+      "count": 22,
       "size": 100
     },
     {
-      "text": "tariffs on",
-      "count": 39,
-      "size": 100
-    },
-    {
-      "text": "trading partners",
+      "text": "red sea",
       "count": 20,
       "size": 100
     },
     {
-      "text": "on china",
-      "count": 19,
+      "text": "cma cgm",
+      "count": 20,
       "size": 100
     },
     {
       "text": "houthis threaten",
-      "count": 18,
-      "size": 100
-    },
-    {
-      "text": "apm terminals",
-      "count": 18,
-      "size": 100
-    },
-    {
-      "text": "of rotterdam",
-      "count": 18,
-      "size": 100
-    },
-    {
-      "text": "of hormuz",
-      "count": 17,
-      "size": 100
-    },
-    {
-      "text": "strait of",
       "count": 16,
       "size": 100
     },
     {
-      "text": "new york",
-      "count": 16,
+      "text": "panama canal",
+      "count": 15,
       "size": 100
     },
     {
-      "text": "suez canal",
+      "text": "ras isa",
       "count": 14,
       "size": 100
     },
     {
-      "text": "calls for",
-      "count": 14,
-      "size": 100
-    },
-    {
-      "text": "up to",
+      "text": "peak season",
       "count": 13,
       "size": 100
     },
     {
-      "text": "zim integrated",
-      "count": 12,
+      "text": "black sea",
+      "count": 13,
       "size": 100
     },
     {
-      "text": "hyundai glovis",
-      "count": 12,
-      "size": 100
-    },
-    {
-      "text": "maasvlakte ii",
+      "text": "middle east",
       "count": 12,
       "size": 100
     },
@@ -87,376 +52,111 @@
     },
     {
       "text": "ahead of",
-      "count": 12,
+      "count": 11,
       "size": 100
     },
     {
-      "text": "global maritime",
-      "count": 11,
+      "text": "amazon warehouse",
+      "count": 10,
       "size": 100
+    },
+    {
+      "text": "transit slots",
+      "count": 9,
+      "size": 90
+    },
+    {
+      "text": "in strait",
+      "count": 9,
+      "size": 90
+    },
+    {
+      "text": "threaten saudi",
+      "count": 8,
+      "size": 80
+    },
+    {
+      "text": "strike on",
+      "count": 8,
+      "size": 80
+    },
+    {
+      "text": "in 2027",
+      "count": 8,
+      "size": 80
+    },
+    {
+      "text": "ai data",
+      "count": 8,
+      "size": 80
+    },
+    {
+      "text": "global supply",
+      "count": 7,
+      "size": 70
+    },
+    {
+      "text": "north africa",
+      "count": 7,
+      "size": 70
     },
     {
       "text": "delivery of",
-      "count": 11,
-      "size": 100
+      "count": 7,
+      "size": 70
     },
     {
-      "text": "baltic dry",
-      "count": 11,
-      "size": 100
+      "text": "data centre",
+      "count": 7,
+      "size": 70
     },
     {
-      "text": "attacks on",
-      "count": 11,
-      "size": 100
+      "text": "tariffs on",
+      "count": 7,
+      "size": 70
     },
     {
-      "text": "korean air",
-      "count": 11,
-      "size": 100
-    },
-    {
-      "text": "and statistics",
-      "count": 10,
-      "size": 100
-    },
-    {
-      "text": "norse atlantic",
-      "count": 10,
-      "size": 100
-    },
-    {
-      "text": "in singapore",
-      "count": 10,
-      "size": 100
-    },
-    {
-      "text": "peak season",
-      "count": 10,
-      "size": 100
-    },
-    {
-      "text": "threaten to",
-      "count": 10,
-      "size": 100
+      "text": "suez canal",
+      "count": 7,
+      "size": 70
     },
     {
       "text": "to expand",
-      "count": 10,
-      "size": 100
-    },
-    {
-      "text": "aim to",
-      "count": 10,
-      "size": 100
-    },
-    {
-      "text": "on 14",
-      "count": 10,
-      "size": 100
-    },
-    {
-      "text": "announces new",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "pressure on",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "inland fuel",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "of maritime",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "ocean rates",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "at incheon",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "review of",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "into the",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "eu and",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "of its",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "heathrow expansion",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "baird maritime",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "and maritime",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "glovis opens",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "the holiday",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "los angeles",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "bulk index",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "jeddah and",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "two saudi",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "and what",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "at miami",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "as us",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "한국해양교통안전공단(komsa, 이사장",
       "count": 7,
       "size": 70
     },
     {
-      "text": "maritime executive",
+      "text": "far east",
       "count": 7,
       "size": 70
     },
     {
-      "text": "southern merger",
+      "text": "iran war",
       "count": 7,
       "size": 70
     },
     {
-      "text": "binding global",
+      "text": "for its",
       "count": 7,
       "size": 70
     },
     {
-      "text": "heading into",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "prise global",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "from china's",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "china's grip",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "million teus",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "the world’s",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "section 301",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "the united",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "growth in",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "black sea",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "the most",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "the case",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "to prise",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "set for",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "cost of",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "supply glut prospect",
+      "text": "russian military",
       "count": 6,
       "size": 60
     },
     {
-      "text": "development (unctad",
+      "text": "yemen’s houthis",
       "count": 6,
       "size": 60
     },
     {
-      "text": "financial situation",
+      "text": "trucking firms",
       "count": 6,
       "size": 60
     },
     {
-      "text": "congestion concerns",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "rotterdam authority",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "traffic congestion",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "the international",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "authority advance",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "explores ethanol",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "bunkering trials",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "terminal upgrade",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "prospect offsets",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "disruption fears",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "and development",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "on thanksgiving",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "maersk confirms",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "including china",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "east disruption",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "takes delivery",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "limited impact",
+      "text": "zim integrated",
       "count": 6,
       "size": 60
     },
@@ -466,41 +166,341 @@
       "size": 60
     },
     {
-      "text": "houthi attacks",
+      "text": "and statistics",
       "count": 6,
       "size": 60
     },
     {
-      "text": "after hodeidah",
+      "text": "carbon neutral",
       "count": 6,
       "size": 60
     },
     {
-      "text": "offsets middle",
+      "text": "apm terminals",
       "count": 6,
       "size": 60
     },
     {
-      "text": "threaten saudi",
+      "text": "first carbon",
       "count": 6,
       "size": 60
     },
     {
-      "text": "ships attacked",
+      "text": "kursk region",
       "count": 6,
       "size": 60
     },
     {
-      "text": "tariff impact",
+      "text": "new tariffs",
       "count": 6,
       "size": 60
     },
     {
-      "text": "price ukraine",
+      "text": "over israel",
       "count": 6,
       "size": 60
+    },
+    {
+      "text": "one record",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "baltic dry",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "cape town",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "troops to",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "dry index",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "canal to",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "to saudi",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "in kursk",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "on black",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "says it",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "to ease",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "due to",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "of its",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "msc to",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "hub in",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "maritime executive",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "second auction",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "fuel surcharge",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "record hosting",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "will continue",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "auction for",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "pressure as",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "as chinese",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "66 transit",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "beyond the",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "africa and",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "al jazeera",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "trying to",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "to apply",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "trump on",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "for 66",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "pro-palestinian protesters",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "국립한국해양대학교(총장 류동근)는 11월",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "한국해양교통안전공단(komsa, 이사장",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "cross-border digital",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "usps proposes higher",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "epost international",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "more responsibility",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "surcharge unchanged",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "american automakers",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "saudi-led coalition",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "imo committee meets",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "responsibility for",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "european short-sea",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "traffic congestion",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "borderlands mexico",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "switzerland votes",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "intermodal surges",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "factory activity",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "digital commerce",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "schedules second",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "survive mounting",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "restores karachi",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "targets military",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "protesters block",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "attacks yemen's",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "global maritime",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "outlines supply",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "in cross-border",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "arabia’s jeddah",
+      "count": 4,
+      "size": 40
     }
   ],
-  "total_keywords": 29821,
-  "generated_at": "2026-11-27T06:12:27Z"
+  "total_keywords": 23361,
+  "generated_at": "2026-11-30T05:39:35Z"
 }
