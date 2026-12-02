@@ -1,0 +1,19 @@
+{
+  "executed_at_utc": "2026-12-02T19:39:22Z",
+  "executed_at_kst": "2026-12-03T04:39:22+09:00",
+  "total_collected": 1066,
+  "kr_count": 285,
+  "global_count": 781,
+  "crisis_count": 181,
+  "categories": {
+    "Air": 46,
+    "Ocean": 402,
+    "Crisis": 171,
+    "ETC": 323,
+    "Inland": 30,
+    "Economy": 94
+  },
+  "duration_seconds": 283.79,
+  "success": true,
+  "errors": []
+}

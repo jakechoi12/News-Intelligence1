@@ -3,15 +3,11 @@
     "items": {
       "KOSPI": {
         "name": "KOSPI지수",
-        "current": 5221.17,
-        "previous": 4915.68,
-        "change": 305.49,
-        "change_percent": 6.21,
+        "current": 5348.86,
+        "previous": 5284.58,
+        "change": 64.28,
+        "change_percent": 1.22,
         "data": [
-          {
-            "time": "2026-09-02",
-            "value": 6562.72
-          },
           {
             "time": "2026-09-03",
             "value": 6579.48
@@ -247,20 +243,24 @@
           {
             "time": "2026-11-30",
             "value": 5221.17
+          },
+          {
+            "time": "2026-12-01",
+            "value": 5284.58
+          },
+          {
+            "time": "2026-12-02",
+            "value": 5348.86
           }
         ]
       },
       "KOSDAQ": {
         "name": "KOSDAQ지수",
-        "current": 736.55,
-        "previous": 708.99,
-        "change": 27.56,
-        "change_percent": 3.89,
+        "current": 732.2,
+        "previous": 731.72,
+        "change": 0.48,
+        "change_percent": 0.07,
         "data": [
-          {
-            "time": "2026-09-02",
-            "value": 803.98
-          },
           {
             "time": "2026-09-03",
             "value": 790.21
@@ -496,20 +496,24 @@
           {
             "time": "2026-11-30",
             "value": 736.55
+          },
+          {
+            "time": "2026-12-01",
+            "value": 731.72
+          },
+          {
+            "time": "2026-12-02",
+            "value": 732.2
           }
         ]
       },
       "SP500": {
         "name": "S&P 500",
-        "current": 7344.73,
-        "previous": 7297.49,
-        "change": 47.24,
-        "change_percent": 0.65,
+        "current": 7404.2,
+        "previous": 7344.73,
+        "change": 59.47,
+        "change_percent": 0.81,
         "data": [
-          {
-            "time": "2026-09-02",
-            "value": 7666.6
-          },
           {
             "time": "2026-09-03",
             "value": 7747.71
@@ -753,20 +757,20 @@
           {
             "time": "2026-11-30",
             "value": 7344.73
+          },
+          {
+            "time": "2026-12-01",
+            "value": 7404.2
           }
         ]
       },
       "NASDAQ": {
         "name": "NASDAQ",
-        "current": 24479.21,
-        "previous": 24129.5,
-        "change": 349.71,
-        "change_percent": 1.45,
+        "current": 24800.05,
+        "previous": 24479.21,
+        "change": 320.84,
+        "change_percent": 1.31,
         "data": [
-          {
-            "time": "2026-09-02",
-            "value": 26217.83
-          },
           {
             "time": "2026-09-03",
             "value": 26584.06
@@ -1010,20 +1014,20 @@
           {
             "time": "2026-11-30",
             "value": 24479.21
+          },
+          {
+            "time": "2026-12-01",
+            "value": 24800.05
           }
         ]
       },
       "Nikkei225": {
         "name": "Nikkei 225",
-        "current": 60070.75,
-        "previous": 58711.11,
-        "change": 1359.64,
-        "change_percent": 2.32,
+        "current": 60355.85,
+        "previous": 60070.75,
+        "change": 285.1,
+        "change_percent": 0.47,
         "data": [
-          {
-            "time": "2026-09-02",
-            "value": 64325.64
-          },
           {
             "time": "2026-09-03",
             "value": 64214.48
@@ -1251,6 +1255,10 @@
           {
             "time": "2026-11-30",
             "value": 60070.75
+          },
+          {
+            "time": "2026-12-01",
+            "value": 60355.85
           }
         ]
       }
@@ -1260,15 +1268,11 @@
     "items": {
       "USD": {
         "name": "USD/KRW",
-        "current": 1333.7,
-        "previous": 1341.1,
-        "change": -7.4,
-        "change_percent": -0.55,
+        "current": 1324.7,
+        "previous": 1333.7,
+        "change": -9.0,
+        "change_percent": -0.67,
         "data": [
-          {
-            "time": "2026-09-02",
-            "value": 1370.3
-          },
           {
             "time": "2026-09-03",
             "value": 1369.4
@@ -1508,20 +1512,20 @@
           {
             "time": "2026-12-01",
             "value": 1333.7
+          },
+          {
+            "time": "2026-12-02",
+            "value": 1324.7
           }
         ]
       },
       "EUR": {
         "name": "EUR/KRW",
-        "current": 1451.87,
-        "previous": 1466.9,
-        "change": -15.03,
-        "change_percent": -1.02,
+        "current": 1438.69,
+        "previous": 1451.87,
+        "change": -13.18,
+        "change_percent": -0.91,
         "data": [
-          {
-            "time": "2026-09-02",
-            "value": 1588.52
-          },
           {
             "time": "2026-09-03",
             "value": 1586.59
@@ -1761,20 +1765,20 @@
           {
             "time": "2026-12-01",
             "value": 1451.87
+          },
+          {
+            "time": "2026-12-02",
+            "value": 1438.69
           }
         ]
       },
       "JPY": {
         "name": "JPY/KRW",
-        "current": 835.39,
-        "previous": 840.92,
-        "change": -5.53,
-        "change_percent": -0.66,
+        "current": 823.82,
+        "previous": 835.39,
+        "change": -11.57,
+        "change_percent": -1.38,
         "data": [
-          {
-            "time": "2026-09-02",
-            "value": 855.21
-          },
           {
             "time": "2026-09-03",
             "value": 862.15
@@ -2014,20 +2018,20 @@
           {
             "time": "2026-12-01",
             "value": 835.39
+          },
+          {
+            "time": "2026-12-02",
+            "value": 823.82
           }
         ]
       },
       "CNY": {
         "name": "CNY/KRW",
-        "current": 199.92,
-        "previous": 201.24,
-        "change": -1.32,
-        "change_percent": -0.66,
+        "current": 199.28,
+        "previous": 199.92,
+        "change": -0.64,
+        "change_percent": -0.32,
         "data": [
-          {
-            "time": "2026-09-02",
-            "value": 204.08
-          },
           {
             "time": "2026-09-03",
             "value": 203.79
@@ -2267,6 +2271,10 @@
           {
             "time": "2026-12-01",
             "value": 199.92
+          },
+          {
+            "time": "2026-12-02",
+            "value": 199.28
           }
         ]
       }
@@ -2378,5 +2386,5 @@
       }
     }
   },
-  "generated_at": "2026-12-01T13:37:04Z"
+  "generated_at": "2026-12-02T19:39:22Z"
 }

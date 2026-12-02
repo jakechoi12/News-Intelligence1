@@ -1,0 +1,263 @@
+{
+  "countries": [
+    {
+      "code": "KR",
+      "count": 13,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "범죄 징후 포착부터 실종자 수색까지…AI가 바꾸는 도시 안전",
+          "url": "https://www.mt.co.kr/tech/2026/12/03/2026113013224784961"
+        },
+        {
+          "title": "삼성화재, 상담 위탁사 해킹에 고객정보 18건 유출",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447697"
+        },
+        {
+          "title": "벌써 산타 모자 쓰고 미모 뽐낸 이다현... 日도 주목, 크리스마스 특집서 꺼낸 '서울 강남의 추억'",
+          "url": "https://www.mt.co.kr/sports/2026/12/03/2026120223363774767"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Flexe Spot Warehousing Index Now Live on FreightWaves SONAR",
+          "url": "https://www.freightwaves.com/news/flexe-spot-warehousing-index-now-live-on-freightwaves-sonar"
+        },
+        {
+          "title": "이민장벽 탓… 美 인구, 236년 만에 꺾이나",
+          "url": "https://www.mt.co.kr/world/2026/12/03/2026120219512063631"
+        },
+        {
+          "title": "Titans of Business Mourn Warren Buffett",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/titans-of-business-mourn-warren-buffett-video"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "이란군 \"자국 에너지 인프라 공격 시 역내 모든 기반 시설 파괴\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447732"
+        },
+        {
+          "title": "Iran Seeks to Expand Scope of Its Strait of Hormuz Attacks",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbnU2VUNZak4xQkpoOVBMZm9STE92aXpGMHk2aFlkWXd4ak81UXE5dTdIWEhOeURELTRCQmozbll5VExzQzFiSGZWc0dlZnoyaVp0dmlWV0d3RnoyLWJ4dG9kSjI5aTF1RV82VWpSVUxqa3g0RFItaTNZdmxjVktvX2dkTVo5MXRSMWFzY204aHhqN1oyNTFlVl9Zd2ZzUQ?oc=5"
+        },
+        {
+          "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+          "url": "https://www.hellenicshippingnews.com/senate-democrats-move-to-curb-iran-war-funds-as-oil-slips-past-u-s-blockade/"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "US Warns Russia’s War in Ukraine Is at Risk of Expanding",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/us-warns-russia-s-war-in-ukraine-is-at-risk-of-expanding-video"
+        },
+        {
+          "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+          "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
+        },
+        {
+          "title": "Assessing Russia’s Arctic ambition",
+          "url": "https://container-news.com/assessing-russias-arctic-ambition/"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "US Warns Russia’s War in Ukraine Is at Risk of Expanding",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/us-warns-russia-s-war-in-ukraine-is-at-risk-of-expanding-video"
+        },
+        {
+          "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+          "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
+        },
+        {
+          "title": "International Cargo Logistics £1 million investment in facility expansion",
+          "url": "https://aircargoweek.com/international-cargo-logistics-1-million-investment-in-facility-expansion/"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+          "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
+        },
+        {
+          "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
+          "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+        },
+        {
+          "title": "美국무 \"트럼프, 북미 정상회담 간절하진 않아…잡힌 일정 없다\"",
+          "url": "https://www.mt.co.kr/world/2026/12/03/2026120301052983773"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "'일면식 없는 20대 女 강제추행' 축구계 발칵, 42세 코치 체포... 日 1부리그 구단 이 무슨 추태인가",
+          "url": "https://www.mt.co.kr/sports/2026/12/03/2026120217072639332"
+        },
+        {
+          "title": "벌써 산타 모자 쓰고 미모 뽐낸 이다현... 日도 주목, 크리스마스 특집서 꺼낸 '서울 강남의 추억'",
+          "url": "https://www.mt.co.kr/sports/2026/12/03/2026120223363774767"
+        },
+        {
+          "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+          "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Houthis strike Saudi Red Sea ports and target Ras Tanura oil refinery in escalating attacks on kingdom's energy infrastructure",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xM2pEczVUdmIwdXhaY3VHc05nSWk4QmYtOGljaDlfbFR2SU5nWUFGNzZ3NzRYRzlkY0Y0ZVlhRTlHMGNuRWR2MkFqMTRib241dTRNOU8wV1M3bVlPcXdLc1lvYnltV09aZ3BiUVpfT0FoSUZuX0VLdA?oc=5"
+        },
+        {
+          "title": "Four Vessels Attacked in Strait of Hormuz as Saudi-Houthi Conflict Escalates",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORkZSYlpHUV9xdG9wS3Q2N19GLThYRWYyN05vR0wwNTBvNEhicy04ZFBQZFZ0RnZhd2U4UTFSbWpiRjhBaHkxcjI1RTlHWmlQVWxtVzd3d3I5M1lZTkJDbDB4elk1TV9fVjU2NTdhb1I1YmcxT3VIUmFkZDlGcjlQcFJ3M1NMN2FkUWdYTkhyNzhIQktXWFRPRXFGNjVLa0RDMkZza0VPR1dfUQ?oc=5"
+        },
+        {
+          "title": "Four vessels hit in Hormuz as Houthis threaten Saudi ports",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlhya3FNcTZZRk9DdkJ0QzJ1M3RZTGRKNlJzSzNDMW45M1pkaElOQVBhS2w0cExEQl8wRHIyZkx0cF9WTGVuYlg4MWJrQm5pYnBNdEZlLUJRdmpYbmhUY3p6eXlvemNPdjhvYUVxbFY1enFwMloyTkFFR0h6a0FPLUtqSmFfOFR5UXhienhjaWE2NEZKb3cwUW9jV1VVcFZsT0h3?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "US Warns Russia’s War in Ukraine Is at Risk of Expanding",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/us-warns-russia-s-war-in-ukraine-is-at-risk-of-expanding-video"
+        },
+        {
+          "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+          "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
+        },
+        {
+          "title": "Ukraine strikes Russian military logistics hubs and chemical plant",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON2VZV3paa0hCQTZfaFptdDBDeVhFcmctSV94WV82cDUtaHc5NzY5YUVrX1Y3Q295MEo2Q0tyd0dQRzh2R2wwYXNMVGRnNDZZTmE3MUhyV2t5U0VSdE9UVVVmSUlNenNhYTdFNHpXZmxjZzBIT20zVmg4Y2ZYWlpzcmxEOTk1d0ZqdjMyMkQtWE9OeGs5TTNGbklYNWhhUDFlbmM2TTR6QVRfZEFNUllycEdIMmNGaTgtZFE?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "[채권-마감] 外人 3년 선물 두 달 만에 최대 순매도…커브 스티프닝",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447720"
+        },
+        {
+          "title": "엑스포라인, 의료기기 박람회 물류",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61335"
+        },
+        {
+          "title": "Vietnam Airlines and ECS Group Strengthen Cargo Growth in Korea",
+          "url": "https://aircargoweek.com/vietnam-airlines-and-ecs-group-cargo-growth-korea/"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Air France KLM Martinair Cargo introduce goSAF to support customer’s ESG reporting",
+          "url": "https://aircargoweek.com/air-france-klm-martinair-cargo-introduce-gosaf-to-support-customers-esg-reporting/"
+        },
+        {
+          "title": "Tug strike threatens vessel movements at French ports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWlJYVZUZmFVTHRIVlRLSjg5Unl3NXdsa2QwQ2xOTXVPZUVLLTdBM0VndXRyUGwxbjFQTTVQM0lzUHIwMG85THNwWEFqcW1hQnVkSXB0MXpMNDlUNlNac3g2NVFnWlFVN3VFZjg0d1EyN19VSTUzOFJMZFRrNnQzMms3QlI0ZkY5WjA0?oc=5"
+        },
+        {
+          "title": "French ports brace for open-ended tugboat strike",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CVmh6bGV1Z3hxbmJxWGxSUFVKbjQxYjd1bnFDNTZ6UHMyaHNYd0lNSEdxOUd0cldhY0N3V2phTmVZQWVJckVXbmpsUkhMcUtLVWxFbnhXeDNsdEdqbWpGQzRXcEt2UnJxN0pZc3NZOW5YTWVteENKbVNTaw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Coalition Destroys 5 Targets at Ras Isa Port in 24-Strike Yemen Operation",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42RnlmdGl3ZHM5a2c5Q0lZWDJmT19LN2pCengxRm1ac01fZHFudl85RDlCTmI2SmlvRnBnU2xLSkFhYTRaSlRiU2ZWb3N3djZGMFNOVk9MNVlYSS1Ld0RwWFBwOVVhWFR0cXdkYm85NXpUMVh0d3Z2LTIxTQ?oc=5"
+        },
+        {
+          "title": "Houthis warn of strikes on Saudi Red Sea Ports after Riyadh attacks Yemen's Ras Isa Port",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRVZOXzEzSFlyZ283ZnJ1RktGMzEweHBLVmQ4Nnd1UE9CVVQzYng3a21aRVduSkxIcV9zR3R0aHpPVUxxcFBQR296TE1SU21MSGFoNXEzbmpxdmtXU3d2NUJ2X2x2NWVCMC1XRFJoWlJsLTBuSXRqSlZHUUdoRWkyeHdXcElOQTFSSEtMTVUxd3RLcnpCNl8td1h2WHRqRzBCMTBmQ01DZU5Sakdka1FFVlBhakVxZlFIWmFOcElrTVhVcmhac09WelF1S0Rwd2ptdTZDUFlWeWtYampSRFJaMmd3?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Dimerco warns Taiwan-US AI air cargo boom unlikely to repeat in 2027",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0M3NDhJcGF0UUk0eXlwWXFweDFBX1Q3UWNzWm5ET09kbGVxOFlZdTd3UGZORW05Y002VERJZXoxdUEyYS16MVNYSnlObUUtN0s3emYxYzNldVpRZjJaZkRNSWo0OFU2Vk1LX2F4X3JhUDFvRm9icjc1SnpMaG4xcU9XR2pjQXJfUktHUUFIWUFFZXlEWHVWM25tZUpiaDdfRVZZOGNDX0J5blJuTEhBZHJjN0tiWTR5NFYzOA?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Vietnam Airlines and ECS Group Strengthen Cargo Growth in Korea",
+          "url": "https://aircargoweek.com/vietnam-airlines-and-ecs-group-cargo-growth-korea/"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Eight air charters support urgent facility restart",
+          "url": "https://aircargoweek.com/eight-air-charters-support-urgent-facility-restart/"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 15,
+  "generated_at": "2026-12-02T19:38:54Z"
+}
