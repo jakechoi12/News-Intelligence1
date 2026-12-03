@@ -1,0 +1,244 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "(보)[시사금융용어] 포고(FOGO)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447999"
+        },
+        {
+          "title": "허쉬, 단백질 바 기업 '빌트 브랜즈' 32억 달러에 인수…주가는 하락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447998"
+        },
+        {
+          "title": "트럼프 \"엔비디아 조사, 엄정하되 간결하게 진행돼야\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447985"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 13,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Latest Oil Market News and Analysis for Dec. 4",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4"
+        },
+        {
+          "title": "The Commodity View: Oil stabilises, while diesel, iron ore and metals fall",
+          "url": "https://www.hellenicshippingnews.com/the-commodity-view-oil-stabilises-while-diesel-iron-ore-and-metals-fall/"
+        },
+        {
+          "title": "\"4050 요구 강하다\" 정년 '65세' 법안 발의...청년 고용은 위축 우려",
+          "url": "https://www.mt.co.kr/economy/2026/12/04/2026120319255061505"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Angry US senators attack Jensen Huang over security risks, his affairs",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWM3am1Idi1zeXJzQWlpQURIVS1CQ1FqcEtjQlRNTS1aODlaYUFzWHZMZ3o0SEdMdF9QWUtob1A0MGE2eDNqSzladHI5S2gzVmxVekQ5NnpmczBmeWMxS3RmSWFGME5MRldId3pyRTFDdzMzMlN3YV8tOWVQNjM3OTdzTThDZS1jVUlfbXBzZktqZjNhcUhlUTg5c2R4ZDBnUkRtN2U1aWJSa2FTelZnaGsteGVtTXZPcjdPMTFFSTc3UW5sLThjS2NnbV9GRzNEWUHSAdIBQVVfeXFMUExiQjFfTFM4VDFLWUwxemNQTWNjaDFzR182MEtmeEdQenFLYkcyM00yRXNSZkVmT0drakw5N095MzZjSkNuTHB3U191alRoc0xGODc4LVZRaDNKTno0YXdBX1ZQOVR0SVVEZU1UZUFWNVpzV3pvNmk2UTkxdXZLMGxBTlBvYW41ZFFGenFiaW1fd0s4QzVKd2hoVDVOdzUybXNFcGhiTWkwMGZYaUpMOXJtM3pWTUNlNFJhakVvUXJ3M2VfZlJveWdkZktrc3BKdnhn?oc=5"
+        },
+        {
+          "title": "China seeks to regulate relationships between humans and robots",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Shadow Fleet Tankers Divert Around Great Britain to Avoid the English Channel",
+          "url": "https://www.hellenicshippingnews.com/shadow-fleet-tankers-divert-around-great-britain-to-avoid-the-english-channel/"
+        },
+        {
+          "title": "Liverpool wins ad hoc port calls as carriers seek alternatives to congestion-hit gateways",
+          "url": "https://theloadstar.com/liverpool-wins-ad-hoc-port-calls-as-carriers-seek-alternatives-to-congestion-hit-gateways/"
+        },
+        {
+          "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
+          "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "한국성장금융, 내년 2조 이상 출자 확대…성장·기술혁신에 집중",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447954"
+        },
+        {
+          "title": "맵퍼스·한국교통안전공단, AI 기반 화물차 안전운전 캠페인 진행",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323877"
+        },
+        {
+          "title": "해수부, 선박 사이버 위협 대응·관·군 합동훈련",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58330"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "비트코인도 6만달러 붕괴...\"금융시장 폭락 시작\" 부자 아빠의 경고",
+          "url": "https://www.mt.co.kr/world/2026/12/04/2026120405460444485"
+        },
+        {
+          "title": "Cancer care may face disruption due to trade margin caps: AHPI",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZWxiM0FrcVJrRkpmMjcteW9uRlFNNUlSem1lNDB2OERDemIyR0pHU3BoZWlyM21UN0V4M052SGlfaDVwWUQwRU5nd1NvMFJrdXdkQUR3OWdCc3BvTXpuREJEUFpNM2UtLUgzYWVWcHdmUXA5WXBaVzhNVzItaGxzNGRPbU5JOVFqVlFjUUdZV1gzby16Z2tnWElySjl6YThRTGtucHBRSmdmV2JqYUtLNWs1cTdyenZlRllrVzlDeTdHSkQ5VnRiTtIBzgFBVV95cUxPZ3gtZUxNNnd6cFRnanFkZHE1Z1ZwYVdPaUVHVmkzcWxrczM1bHNYNURYVUJ4ZndpZGp4SjJuQnZtVjFBVE1XZUhYNkFIN1hRc3FzRk4wZEVDb1J6TUZxMEV6M0EtdmFzeS13cEhnMHlEOFhFUXQtRkhJSTBUM3VwWlJvTWdOSmZnejNMZFhHUjdBbDRnQkJSUEdlek0yV25YOHdtTEFBOGE4WmlxV2l4ZXl1cDduMmZIWWtPWHNGQnM1VUx3OXRxd2JvU3AyQQ?oc=5"
+        },
+        {
+          "title": "WCAworld returns to India as members meet in New Delhi",
+          "url": "https://aircargoweek.com/wcaworld-returns-to-india-as-members-meet-in-new-delhi/"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "The Commodity View: Oil stabilises, while diesel, iron ore and metals fall",
+          "url": "https://www.hellenicshippingnews.com/the-commodity-view-oil-stabilises-while-diesel-iron-ore-and-metals-fall/"
+        },
+        {
+          "title": "Four Syrian Officers Reportedly Killed In Houthi Strike On Saudi Port, I24NEWS Learns",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0JfekhiTXR0MFdNVU9vOHlGd1Rwc1N5RVJmc3haMGxQNnladjZrM09jQzNwLXo5eVZEbU5kSElhUnJaczhjS2dRT2VrT3Ixc01DdVhpcFVyMHpOOHNGWUVjM0tSZTd4NzRkblZrOURSZzZLNnhPT2pBeFJtYW55c0hjLWMtd09vU3FxY0VFSHZ4QzQ1S2xCdlM4ZW9sZFp0ZVQ3V2ZYQnZVNl92N3FLdmt3Nmpua0EwRVRYc202cTdjS1ROVVdHWWNTVDBObFdSdTdSVzRhc0g?oc=5"
+        },
+        {
+          "title": "Houthis strike Saudi Red Sea ports and target Ras Tanura oil refinery in escalating attacks on kingdom's energy infrastructure",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xM2pEczVUdmIwdXhaY3VHc05nSWk4QmYtOGljaDlfbFR2SU5nWUFGNzZ3NzRYRzlkY0Y0ZVlhRTlHMGNuRWR2MkFqMTRib241dTRNOU8wV1M3bVlPcXdLc1lvYnltV09aZ3BiUVpfT0FoSUZuX0VLdA?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "[고래사냥] '성호전자·태성·애경케미칼'! 내일장 고래 종목은?!",
+          "url": "https://www.mt.co.kr/stock/2026/12/04/2026120406197034646"
+        },
+        {
+          "title": "Tariffs, tariffs and more tariffs: will air trade lanes be redirected again?",
+          "url": "https://aircargoweek.com/tariffs-tariffs-and-more-tariffs-will-air-trade-lanes-be-redirected-again/"
+        },
+        {
+          "title": "Dimerco warns Taiwan-US AI air cargo boom unlikely to repeat in 2027",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0M3NDhJcGF0UUk0eXlwWXFweDFBX1Q3UWNzWm5ET09kbGVxOFlZdTd3UGZORW05Y002VERJZXoxdUEyYS16MVNYSnlObUUtN0s3emYxYzNldVpRZjJaZkRNSWo0OFU2Vk1LX2F4X3JhUDFvRm9icjc1SnpMaG4xcU9XR2pjQXJfUktHUUFIWUFFZXlEWHVWM25tZUpiaDdfRVZZOGNDX0J5blJuTEhBZHJjN0tiWTR5NFYzOA?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Shadow Fleet Tankers Divert Around Great Britain to Avoid the English Channel",
+          "url": "https://www.hellenicshippingnews.com/shadow-fleet-tankers-divert-around-great-britain-to-avoid-the-english-channel/"
+        },
+        {
+          "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
+          "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+        },
+        {
+          "title": "Zelensky Warns of Imminent Russian Strikes and Deadly Air Defense Shortages",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YSmF6cmswZURZajQyVzI5TkYyeFVZbGYtdFNRcXZkWmRoYVliV19WckotbEdDZEd5RUZYSjZCalhGR2RYSmlmTENzQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
+          "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+        },
+        {
+          "title": "'It used to be against my morals': The young defence entrepreneurs",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Threat to bridges: Ukraine prepares for a transport crisis",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1lUME1MWnpRWWdMblZfOGdrMHdIVmxBREFwOVJvTEY3UV9sRjRXR2Q1ajMzWktzV3A0aW5pSjZKQWFwaWMyX19wUVBJZVNmdHEyamJYUEdzZzkwTXFUdVQ4VFdIUnQxNlNKZ1dUcHhwYXJSaFVkR3BIOUcxTmdUdzUtTTVWWVF4bWRPSXRkRU9kRkh2?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Air France KLM Martinair Cargo introduce goSAF to support customer’s ESG reporting",
+          "url": "https://aircargoweek.com/air-france-klm-martinair-cargo-introduce-gosaf-to-support-customers-esg-reporting/"
+        },
+        {
+          "title": "Tug strike threatens vessel movements at French ports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWlJYVZUZmFVTHRIVlRLSjg5Unl3NXdsa2QwQ2xOTXVPZUVLLTdBM0VndXRyUGwxbjFQTTVQM0lzUHIwMG85THNwWEFqcW1hQnVkSXB0MXpMNDlUNlNac3g2NVFnWlFVN3VFZjg0d1EyN19VSTUzOFJMZFRrNnQzMms3QlI0ZkY5WjA0?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "MR2 markets are finding their floor",
+          "url": "https://www.hellenicshippingnews.com/mr2-markets-are-finding-their-floor/"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "\"엔화 더 떨어졌다\"...美日 재무 '공조' 의지에도 160엔대, 왜?",
+          "url": "https://www.mt.co.kr/world/2026/12/04/2026120406133925927"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
+          "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 14,
+  "generated_at": "2026-12-03T23:14:19Z"
+}
