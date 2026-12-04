@@ -1,0 +1,232 @@
+{
+  "countries": [
+    {
+      "code": "CN",
+      "count": 17,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[중국증시-마감] 미·중 갈등 심화 우려에 하락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448130"
+        },
+        {
+          "title": "아시아 증시, AI 수익성 우려에 일제히 하락 전환",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448104"
+        },
+        {
+          "title": "Air freight’s new growth engine has a Washington problem",
+          "url": "https://theloadstar.com/air-freights-new-engine-has-a-washington-problem/"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 15,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "코스닥 이어 코스피도 매도 사이드카…외인 1조 순매도 돌변",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448113"
+        },
+        {
+          "title": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448108"
+        },
+        {
+          "title": "아시아 증시, AI 수익성 우려에 일제히 하락 전환",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448104"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[亞증시-종합] 오픈AI 쇼크에 일제히 급락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448138"
+        },
+        {
+          "title": "[중국증시-마감] 미·중 갈등 심화 우려에 하락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448130"
+        },
+        {
+          "title": "[도쿄증시-마감] 오픈AI발 매도세에 6만선 깨져",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448129"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[외환-마감] 연저점 봤지만…막판 '外銀 매수 공세'에 1,320원대로 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448134"
+        },
+        {
+          "title": "[도쿄증시-마감] 오픈AI발 매도세에 6만선 깨져",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448129"
+        },
+        {
+          "title": "AI 우려에 증시 급락부터 삼성 낸드 1위까지 이시각 주요뉴스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448120"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "금감원 \"대출중개법인도 내부통제·IT 보안 강화해야\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448112"
+        },
+        {
+          "title": "학생 사망 소문에 번진 유혈사태… 인도네시아 파푸아 62명 숨져",
+          "url": "https://www.mt.co.kr/world/2026/12/04/2026120419575695356"
+        },
+        {
+          "title": "India Provides Tax Certainty to Calm Tiger Global Fallout",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-eases-tax-rule-in-relief-to-tiger-global-pe-investments"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "세계 항만 ‘컨’물동량 2달 연속 감소세",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334323"
+        },
+        {
+          "title": "Jobs Data Key for Fed Rate Path",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-data-key-for-fed-rate-path-video"
+        },
+        {
+          "title": "Shipping lines use Liverpool amid UK port congestion",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmZOM28yM3ZtZGJYZy00bkdJMmo1Nl85eHQydHVKLUtLVkpBVUxRWHNacHU0Z01UUjlFSjJkX1Axa0FMa29WbnRKcFVWSFduZUc1NTFENnBkdDNQSE9IbUdMQmsxUFFNUnBST2NNN2k5eUNSUzVxWHFWNm5ySkF4Mno0OTlONVNGd1VYS0FGZzM5bk9YdXc?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[亞증시-종합] 오픈AI 쇼크에 일제히 급락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448138"
+        },
+        {
+          "title": "[도쿄증시-마감] 오픈AI발 매도세에 6만선 깨져",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448129"
+        },
+        {
+          "title": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448108"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "아시아 증시, AI 수익성 우려에 일제히 하락 전환",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448104"
+        },
+        {
+          "title": "Tariffs, tariffs and more tariffs: will air trade lanes be redirected again?",
+          "url": "https://aircargoweek.com/tariffs-tariffs-and-more-tariffs-will-air-trade-lanes-be-redirected-again/"
+        },
+        {
+          "title": "Dimerco warns Taiwan-US AI air cargo boom unlikely to repeat in 2027",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0M3NDhJcGF0UUk0eXlwWXFweDFBX1Q3UWNzWm5ET09kbGVxOFlZdTd3UGZORW05Y002VERJZXoxdUEyYS16MVNYSnlObUUtN0s3emYxYzNldVpRZjJaZkRNSWo0OFU2Vk1LX2F4X3JhUDFvRm9icjc1SnpMaG4xcU9XR2pjQXJfUktHUUFIWUFFZXlEWHVWM25tZUpiaDdfRVZZOGNDX0J5blJuTEhBZHJjN0tiWTR5NFYzOA?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Four Syrian Officers Reportedly Killed In Houthi Strike On Saudi Port, I24NEWS Learns",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0JfekhiTXR0MFdNVU9vOHlGd1Rwc1N5RVJmc3haMGxQNnladjZrM09jQzNwLXo5eVZEbU5kSElhUnJaczhjS2dRT2VrT3Ixc01DdVhpcFVyMHpOOHNGWUVjM0tSZTd4NzRkblZrOURSZzZLNnhPT2pBeFJtYW55c0hjLWMtd09vU3FxY0VFSHZ4QzQ1S2xCdlM4ZW9sZFp0ZVQ3V2ZYQnZVNl92N3FLdmt3Nmpua0EwRVRYc202cTdjS1ROVVdHWWNTVDBObFdSdTdSVzRhc0g?oc=5"
+        },
+        {
+          "title": "Houthis strike Saudi Red Sea ports and target Ras Tanura oil refinery in escalating attacks on kingdom's energy infrastructure",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xM2pEczVUdmIwdXhaY3VHc05nSWk4QmYtOGljaDlfbFR2SU5nWUFGNzZ3NzRYRzlkY0Y0ZVlhRTlHMGNuRWR2MkFqMTRib241dTRNOU8wV1M3bVlPcXdLc1lvYnltV09aZ3BiUVpfT0FoSUZuX0VLdA?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "'It used to be against my morals': The young defence entrepreneurs",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Threat to bridges: Ukraine prepares for a transport crisis",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1lUME1MWnpRWWdMblZfOGdrMHdIVmxBREFwOVJvTEY3UV9sRjRXR2Q1ajMzWktzV3A0aW5pSjZKQWFwaWMyX19wUVBJZVNmdHEyamJYUEdzZzkwTXFUdVQ4VFdIUnQxNlNKZ1dUcHhwYXJSaFVkR3BIOUcxTmdUdzUtTTVWWVF4bWRPSXRkRU9kRkh2?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Germans Face Biggest Increase in Energy Bills Since 2022",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/germans-face-biggest-increase-in-energy-bills-since-2022"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Three Russian Ships Crossed the Strait of Gibraltar With No AIS",
+          "url": "https://www.hellenicshippingnews.com/three-russian-ships-crossed-the-strait-of-gibraltar-with-no-ais/"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
+          "url": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLVRhR2JVYU0tdGpCejJuZDJUZVVSODZOMWtnVWJRc2lSNlI0a0YwSWpCN1l4SEhaWDFycGc3c3BRQ1NqbkQzbF9vRTNRcnFFNng3S3ZQZ0lFRDh3SXJxNU9TcFZWUWR6RG5scXd5TENLV0NaV2NUMU5aWHE0ODZHZ2I3Y2p1Rm91Wmh0czFzT25WQ2MtRHMtQ1R6TzNjOS12YWJjcklEcV9adG5VeTc2SQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 14,
+  "generated_at": "2026-12-04T12:27:32Z"
+}
