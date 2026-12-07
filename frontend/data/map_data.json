@@ -1,184 +1,221 @@
 {
   "countries": [
     {
-      "code": "CN",
-      "count": 17,
+      "code": "US",
+      "count": 15,
       "risk_level": "high",
       "articles": [
         {
-          "title": "[중국증시-마감] 미·중 갈등 심화 우려에 하락",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448130"
+          "title": "[외환] 비트코인發 리스크오프에도 연저점 경신",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448335"
         },
         {
-          "title": "아시아 증시, AI 수익성 우려에 일제히 하락 전환",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448104"
+          "title": "대만 증시만 유독 낙폭 확대…\"대만 기업들, AI 서버 출하 중단\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448332"
         },
         {
-          "title": "Air freight’s new growth engine has a Washington problem",
-          "url": "https://theloadstar.com/air-freights-new-engine-has-a-washington-problem/"
+          "title": "월가 전문가 \"매파 연준에 시장 변동성 확대…긴축 지속 의문\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448330"
         }
       ]
     },
     {
       "code": "KR",
-      "count": 15,
+      "count": 13,
       "risk_level": "high",
       "articles": [
         {
-          "title": "코스닥 이어 코스피도 매도 사이드카…외인 1조 순매도 돌변",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448113"
+          "title": "LG 계열사 해킹 정황…LG CNS \"클라우드PC 접속 중단\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448337"
         },
         {
-          "title": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448108"
+          "title": "52시간제에 제조업 고용·매출 위축…KDI \"유연근로 활용 촉진\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448324"
         },
         {
-          "title": "아시아 증시, AI 수익성 우려에 일제히 하락 전환",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448104"
+          "title": "美 지수선물, AI 투자 우려·연준 금리 결정 앞두고 약세",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448317"
         }
       ]
     },
     {
       "code": "IR",
-      "count": 14,
+      "count": 11,
       "risk_level": "high",
       "articles": [
         {
-          "title": "[亞증시-종합] 오픈AI 쇼크에 일제히 급락",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448138"
+          "title": "프랑스가 디폴트 빠지는 시나리오…\"아르헨이 유력한 도화선\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448329"
         },
         {
-          "title": "[중국증시-마감] 미·중 갈등 심화 우려에 하락",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448130"
+          "title": "Iran war threatens Gulf oil shipments as regional diplomatic efforts intensify",
+          "url": "https://www.hellenicshippingnews.com/iran-war-threatens-gulf-oil-shipments-as-regional-diplomatic-efforts-intensify/"
         },
         {
-          "title": "[도쿄증시-마감] 오픈AI발 매도세에 6만선 깨져",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448129"
-        }
-      ]
-    },
-    {
-      "code": "US",
-      "count": 14,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "[외환-마감] 연저점 봤지만…막판 '外銀 매수 공세'에 1,320원대로 상승",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448134"
-        },
-        {
-          "title": "[도쿄증시-마감] 오픈AI발 매도세에 6만선 깨져",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448129"
-        },
-        {
-          "title": "AI 우려에 증시 급락부터 삼성 낸드 1위까지 이시각 주요뉴스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448120"
-        }
-      ]
-    },
-    {
-      "code": "IN",
-      "count": 9,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "금감원 \"대출중개법인도 내부통제·IT 보안 강화해야\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448112"
-        },
-        {
-          "title": "학생 사망 소문에 번진 유혈사태… 인도네시아 파푸아 62명 숨져",
-          "url": "https://www.mt.co.kr/world/2026/12/04/2026120419575695356"
-        },
-        {
-          "title": "India Provides Tax Certainty to Calm Tiger Global Fallout",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-eases-tax-rule-in-relief-to-tiger-global-pe-investments"
-        }
-      ]
-    },
-    {
-      "code": "GB",
-      "count": 7,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "세계 항만 ‘컨’물동량 2달 연속 감소세",
-          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334323"
-        },
-        {
-          "title": "Jobs Data Key for Fed Rate Path",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-data-key-for-fed-rate-path-video"
-        },
-        {
-          "title": "Shipping lines use Liverpool amid UK port congestion",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdmZOM28yM3ZtZGJYZy00bkdJMmo1Nl85eHQydHVKLUtLVkpBVUxRWHNacHU0Z01UUjlFSjJkX1Axa0FMa29WbnRKcFVWSFduZUc1NTFENnBkdDNQSE9IbUdMQmsxUFFNUnBST2NNN2k5eUNSUzVxWHFWNm5ySkF4Mno0OTlONVNGd1VYS0FGZzM5bk9YdXc?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "JP",
-      "count": 6,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "[亞증시-종합] 오픈AI 쇼크에 일제히 급락",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448138"
-        },
-        {
-          "title": "[도쿄증시-마감] 오픈AI발 매도세에 6만선 깨져",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448129"
-        },
-        {
-          "title": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448108"
-        }
-      ]
-    },
-    {
-      "code": "TW",
-      "count": 3,
-      "risk_level": "medium",
-      "articles": [
-        {
-          "title": "아시아 증시, AI 수익성 우려에 일제히 하락 전환",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448104"
-        },
-        {
-          "title": "Tariffs, tariffs and more tariffs: will air trade lanes be redirected again?",
-          "url": "https://aircargoweek.com/tariffs-tariffs-and-more-tariffs-will-air-trade-lanes-be-redirected-again/"
-        },
-        {
-          "title": "Dimerco warns Taiwan-US AI air cargo boom unlikely to repeat in 2027",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0M3NDhJcGF0UUk0eXlwWXFweDFBX1Q3UWNzWm5ET09kbGVxOFlZdTd3UGZORW05Y002VERJZXoxdUEyYS16MVNYSnlObUUtN0s3emYxYzNldVpRZjJaZkRNSWo0OFU2Vk1LX2F4X3JhUDFvRm9icjc1SnpMaG4xcU9XR2pjQXJfUktHUUFIWUFFZXlEWHVWM25tZUpiaDdfRVZZOGNDX0J5blJuTEhBZHJjN0tiWTR5NFYzOA?oc=5"
+          "title": "Refiners: after the feast, prepare for challenges ahead",
+          "url": "https://www.hellenicshippingnews.com/refiners-after-the-feast-prepare-for-challenges-ahead/"
         }
       ]
     },
     {
       "code": "SA",
-      "count": 2,
-      "risk_level": "medium",
+      "count": 11,
+      "risk_level": "high",
       "articles": [
         {
-          "title": "Four Syrian Officers Reportedly Killed In Houthi Strike On Saudi Port, I24NEWS Learns",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0JfekhiTXR0MFdNVU9vOHlGd1Rwc1N5RVJmc3haMGxQNnladjZrM09jQzNwLXo5eVZEbU5kSElhUnJaczhjS2dRT2VrT3Ixc01DdVhpcFVyMHpOOHNGWUVjM0tSZTd4NzRkblZrOURSZzZLNnhPT2pBeFJtYW55c0hjLWMtd09vU3FxY0VFSHZ4QzQ1S2xCdlM4ZW9sZFp0ZVQ3V2ZYQnZVNl92N3FLdmt3Nmpua0EwRVRYc202cTdjS1ROVVdHWWNTVDBObFdSdTdSVzRhc0g?oc=5"
+          "title": "Yemen's Houthi Rebels Attack Saudi Capital's Landmark Tower, Red Sea Power Plant",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlYWd0SnMwNDg4TzdEZzNmMU5rZ3NBU0ZObDZkM2hneXJaNFpGdEJZV0cyZ2ZoQ0N6UlNScWpfTVlHbEYxQUhJODdwem1jUjNqbXNYaHFFQWRselpqVk5VamJxUUJUNzhUSjRNZ0pn?oc=5"
         },
         {
-          "title": "Houthis strike Saudi Red Sea ports and target Ras Tanura oil refinery in escalating attacks on kingdom's energy infrastructure",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xM2pEczVUdmIwdXhaY3VHc05nSWk4QmYtOGljaDlfbFR2SU5nWUFGNzZ3NzRYRzlkY0Y0ZVlhRTlHMGNuRWR2MkFqMTRib241dTRNOU8wV1M3bVlPcXdLc1lvYnltV09aZ3BiUVpfT0FoSUZuX0VLdA?oc=5"
+          "title": "Houthis strike Saudi skyscraper, Red Sea power plant",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1JrLVhOeG1CZFZ1ZEJobzNlWkRQb3k2TE1pbUViQTNCakhLSE00NDBPU1lnWXBWenh6c3Fob0tpd2FxTVdacnlwRHkzWkw3ellXZkxubWx4dTNLaU42X2w0VWoxUUdFN2VPWVhkZzVZVVluNDRGV3VyOWp0RXRBbWlfVlhsUWJBazdFdWtyMzJHc2ZIZkg5RjdKWUZkN3JEMUpF?oc=5"
+        },
+        {
+          "title": "Houthis Hit Saudi Farasan Island Port And Attack Its Power Plant Twice",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV0lNaklmYk9xQ3JwaHROdG0teVd4X1JKdFZyN2doZG84WXZZM05KdGtGejczRk04ODBaeVdJUnB6bGpDTFpmRHhpckhnakV6OFZpdGhnVHFVamw3STVwaw?oc=5"
         }
       ]
     },
     {
-      "code": "UA",
+      "code": "CN",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "China’s Copper Spread Flares Again in Warning of Tight Market",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market"
+        },
+        {
+          "title": "China’s 2026 seaborne thermal coal imports head for 286 Mt as winter restocking falls short",
+          "url": "https://www.hellenicshippingnews.com/chinas-2026-seaborne-thermal-coal-imports-head-for-286-mt-as-winter-restocking-falls-short/"
+        },
+        {
+          "title": "Kennedy threatens to strip Lutnick of export controls over China chip scrutiny",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOXZZNVpuUG9mdWMzdHhCS2Jfanh1Y1NKamsyOUtxMVhJODEwcUFwek9lc2kza2xOemlRaTVPZWgxVlp5c1F5ZnNjb25uQm9IVGZyamRuaTBiT1FlWmc3eVNaOFA1bF9sdTNLSGxjb2NjckNrcDJPXzJidXZTaWhZRkNvWjROb2tGVTNKT1NNSXgyUFdtT0hiQWo3V1huNkpFM3h3d2hpWjNwZw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Tankers: VLCC Rates Trending Downwards",
+          "url": "https://www.hellenicshippingnews.com/tankers-vlcc-rates-trending-downwards/"
+        },
+        {
+          "title": "NATO Explains Benefits For Ukraine Of Strikes On Russian Military Logistics",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTFJZnJxN3MwS0dXR0hxMWRXemY1Rk95NV9tdHIwMGV3ZnMyOHdlelh6UnZLWjlfMkZJV2lpeXZ5M3A3WnF0bEs4djBxT1Bra2FKVUtCQUpXeDdNbWE1TmszZXgyQTFRNmU2YVpQSENhS2RCTHU0N09PQXlIemZNem1zckF0T2hGeG51WTNTQUdtblhFb09VbXVsZw?oc=5"
+        },
+        {
+          "title": "Business secretary warns against laws to slow AI development",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "India tightens customs warehouse licensing and mandates electronic cargo tracking from January",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTFctcHJDZHRQanhnUDR0NUlDWnk2emxMNXBoUDBlSTVOOUlOYVZwcWdzWkhXYzVncS0zRjlZSVJWLVBiUUI4WWpTNUxaNXo2NUVOWUktZDB3VnVYLUNnYjJfclNnODBzOUh5MFRrel9HZ0hPTmN4T0pmV29tTE1hRkh2QTJhOHROTXhJM2ZneHZPRkZYaHFiNDZSUG9oQ2F2cnhpWThDbUU1UkVwRUc4a0h4R2VhdHFFa0l6Tm1tYlZsQ2toV3c?oc=5"
+        },
+        {
+          "title": "IMO Net Zero Delay Raises Fears of Fragmented Shipping Regulations",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd1pnTXZja2FkMkw4TkpyMmNpcnd5TlRxcEljcnBsQUNZTDdIbWFnYUhURjJ4YWNxdGJMNHJhM1JsNjk1UW1lY3ctYnl6VXVuV2tWSGMwREd5Z3NuNjZaWlR0Vnc2TmRyM3RULVNoU2pmZ3NRcFZFeWsxTGxHeVFtWEFfY2x2V0hHUlZkMkpNamNoRGQycHY1RjJ0RjQ0RENRYjNDSg?oc=5"
+        },
+        {
+          "title": "싸이터, 내년 운항선 사이버보안 시장 공략 나선다",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323888"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "NATO Explains Benefits For Ukraine Of Strikes On Russian Military Logistics",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTFJZnJxN3MwS0dXR0hxMWRXemY1Rk95NV9tdHIwMGV3ZnMyOHdlelh6UnZLWjlfMkZJV2lpeXZ5M3A3WnF0bEs4djBxT1Bra2FKVUtCQUpXeDdNbWE1TmszZXgyQTFRNmU2YVpQSENhS2RCTHU0N09PQXlIemZNem1zckF0T2hGeG51WTNTQUdtblhFb09VbXVsZw?oc=5"
+        },
+        {
+          "title": "Russia claims strike on cargo ship in Odessa port",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSFVOUFAwSHlFZHMxN2hZeG9QbnRZTlQyQ19qUmNMZlpLS2RPZS1NWUxRM0FRVENEODFqT2JyTEkzbmRzbDBPbGdkR2RZNE56NHdKOGZ3dWVaNm9EaXRUeVNrdkoxR3VmckpyWmYzQWQzYnN2RDRRanpOZWdhQkVxaHJKa3Bza01PaC1GQ1dvekZZcGhTYXpQVVFR?oc=5"
+        },
+        {
+          "title": "Russian Military Supplies Face New Disruptions as Ukrainian Drones Strike Railway Locomotives",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSXNLQ3U0eTUtTnBlVFJvRnhkeS1ldkl4b3JkdkVhOG9Ccm1uZGFWN2U3c3gtZFdQbE9DX2s4bWR2RjUyYkxzcU1CUTVGX3lJdzNOZWFTUkx3dHVTLTFvWTBDNXRPRG9WRzgxdDhFTFFkeFBERGxUdGxkX3kxYzFIcG5DWmMzSmoxdXYxd0VsTVRKd05HOV9wS2MweHl6emVfRU51MzhGTnEweTBoVW9XN0szNV93RWluYTUxMHBBNFVjSV9DWEZkZTR6OUFuTnJVbHd6WUQ3cw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "TW",
       "count": 2,
       "risk_level": "medium",
       "articles": [
         {
-          "title": "'It used to be against my morals': The young defence entrepreneurs",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss"
+          "title": "대만 증시만 유독 낙폭 확대…\"대만 기업들, AI 서버 출하 중단\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448332"
         },
         {
-          "title": "Threat to bridges: Ukraine prepares for a transport crisis",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1lUME1MWnpRWWdMblZfOGdrMHdIVmxBREFwOVJvTEY3UV9sRjRXR2Q1ajMzWktzV3A0aW5pSjZKQWFwaWMyX19wUVBJZVNmdHEyamJYUEdzZzkwTXFUdVQ4VFdIUnQxNlNKZ1dUcHhwYXJSaFVkR3BIOUcxTmdUdzUtTTVWWVF4bWRPSXRkRU9kRkh2?oc=5"
+          "title": "Nvidia delays quarterly filing; identifies ‘material weaknesses in internal control’; re-evaluates ‘certain shipments of controlled products’",
+          "url": "https://theloadstar.com/nvidia-delays-quarterly-filing-identifies-material-weaknesses-in-internal-control-and-re-evaluates-certain-shipments-of-controlled-products/"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "프랑스가 디폴트 빠지는 시나리오…\"아르헨이 유력한 도화선\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448329"
+        },
+        {
+          "title": "CMA CGM drops Huelva from weekly ALGOM service",
+          "url": "https://container-news.com/cma-cgm-drops-huelva-from-weekly-algom-service/"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "日 11월 외환보유액 1조1천684억 달러…전월 대비 감소(상보)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448309"
+        },
+        {
+          "title": "Tankers: VLCC Rates Trending Downwards",
+          "url": "https://www.hellenicshippingnews.com/tankers-vlcc-rates-trending-downwards/"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "New plan seeks to manage trade surpluses, mitigate trade risks",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbl9CVVY2SVFYbmZwbEpGWVd1V2g4TjVtc2xSdkIzRTUyQkowQkJNY0UtbG91UElEU0ZJN2s1TVRUbGF6aGlPMVEwMWNsd002aGtrN2phYllfU2VFbkQ5TE5WQ3c5UHRMZENPMDJueUthZlp2Zm54N05tSTRSZjJHTFdzRlZXQjRIWlJZc3BEejJDeTh5TlpsR2l3Q2g5LWs3TGdOaVV2RHJBMzRzZXJIaHJyTy1UZVhTWUVXcDRWengwczBURUtoX01R?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Yemen's Houthi Rebels Attack Saudi Capital's Landmark Tower, Red Sea Power Plant",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlYWd0SnMwNDg4TzdEZzNmMU5rZ3NBU0ZObDZkM2hneXJaNFpGdEJZV0cyZ2ZoQ0N6UlNScWpfTVlHbEYxQUhJODdwem1jUjNqbXNYaHFFQWRselpqVk5VamJxUUJUNzhUSjRNZ0pn?oc=5"
         }
       ]
     },
@@ -188,45 +225,34 @@
       "risk_level": "low",
       "articles": [
         {
-          "title": "Germans Face Biggest Increase in Energy Bills Since 2022",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/germans-face-biggest-increase-in-energy-bills-since-2022"
+          "title": "How importers are using stablecoins to pay suppliers on time",
+          "url": "https://theloadstar.com/how-importers-are-using-stablecoins-to-pay-suppliers-on-time/"
         }
       ]
     },
     {
-      "code": "RU",
+      "code": "NL",
       "count": 1,
       "risk_level": "low",
       "articles": [
         {
-          "title": "Three Russian Ships Crossed the Strait of Gibraltar With No AIS",
-          "url": "https://www.hellenicshippingnews.com/three-russian-ships-crossed-the-strait-of-gibraltar-with-no-ais/"
+          "title": "Biofuel Bunker Snapshot: B30-VLSFO premium over VLSFO widens on the week",
+          "url": "https://www.hellenicshippingnews.com/biofuel-bunker-snapshot-b30-vlsfo-premium-over-vlsfo-widens-on-the-week/"
         }
       ]
     },
     {
-      "code": "SG",
+      "code": "UA",
       "count": 1,
       "risk_level": "low",
       "articles": [
         {
-          "title": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
-          "url": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html"
-        }
-      ]
-    },
-    {
-      "code": "FR",
-      "count": 1,
-      "risk_level": "low",
-      "articles": [
-        {
-          "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLVRhR2JVYU0tdGpCejJuZDJUZVVSODZOMWtnVWJRc2lSNlI0a0YwSWpCN1l4SEhaWDFycGc3c3BRQ1NqbkQzbF9vRTNRcnFFNng3S3ZQZ0lFRDh3SXJxNU9TcFZWUWR6RG5scXd5TENLV0NaV2NUMU5aWHE0ODZHZ2I3Y2p1Rm91Wmh0czFzT25WQ2MtRHMtQ1R6TzNjOS12YWJjcklEcV9adG5VeTc2SQ?oc=5"
+          "title": "NATO Explains Benefits For Ukraine Of Strikes On Russian Military Logistics",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTFJZnJxN3MwS0dXR0hxMWRXemY1Rk95NV9tdHIwMGV3ZnMyOHdlelh6UnZLWjlfMkZJV2lpeXZ5M3A3WnF0bEs4djBxT1Bra2FKVUtCQUpXeDdNbWE1TmszZXgyQTFRNmU2YVpQSENhS2RCTHU0N09PQXlIemZNem1zckF0T2hGeG51WTNTQUdtblhFb09VbXVsZw?oc=5"
         }
       ]
     }
   ],
-  "total_crisis_countries": 14,
-  "generated_at": "2026-12-04T12:27:32Z"
+  "total_crisis_countries": 16,
+  "generated_at": "2026-12-07T05:42:13Z"
 }
