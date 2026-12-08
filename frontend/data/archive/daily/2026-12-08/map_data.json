@@ -1,0 +1,229 @@
+{
+  "countries": [
+    {
+      "code": "KR",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[외환-마감] FOMC 경계·外人 달러선물 대규모 매수에 1,320원대…5.80원↑",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448592"
+        },
+        {
+          "title": "기고/진도권역 여객선, 항구적 안전관리 방안을 검토해야 할 때",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334362"
+        },
+        {
+          "title": "해운항만학술단체협, 공동학술대회 성료",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334356"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Attacks on Ukraine's warehouses, logistics facilities surge in 2026, business register shows",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM2lVeWJKbE1YVEFITzJxc2xsY0h0R0ZLenp1cE1EU0gwT3FVLTNPcEdxaV9SMGltMTFvTEhOUE5Wc3F6R3BrdkUyVnRBX2dQdmItbHE2YzRTLWc5Ymo3MTB2QjJYazg1QXdaNzA5VzczQWNDNWhyUDJ2WHpGUVlZS1RjaHV0YzdNd21TV2dQc0tWdzlHa0tqZXMzdUU2eVJYd0g0bXE0UWF2YXhud3VGTVoyeGxzR185WkE?oc=5"
+        },
+        {
+          "title": "UK e-commerce warehouse faces uncertain future after NIMBY pushback",
+          "url": "https://www.freightwaves.com/news/uk-e-commerce-warehouse-faces-uncertain-future-after-nimby-pushback"
+        },
+        {
+          "title": "UK e-commerce warehouse faces uncertain future after NIMBY pushback",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHJ5NmxwOXBrMnE3dVVTZ2FJbjhWZGRxekw4QU1xRTUzOGw0SXRkdEZXLXluM1ZUaXMtZlNCdHB3cUxKSmlWQ1djRTVvY1BUM01QY0dLcy1ncEpnMHNMYTQxcFE1ZWhqczVlb3p0OV81T1lYR1R3UGZkT0FLM1hLN0lYdmt3QW1TSG0wXzlWUmtRR1F6YnBDSGJ5TnZGN0FvWE04?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+          "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html"
+        },
+        {
+          "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+          "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html"
+        },
+        {
+          "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+          "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Asia Alts: GCC Investment in China Private Equity Rises",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/asia-alts-gcc-investment-in-china-private-equity-rises-video"
+        },
+        {
+          "title": "China's export machine is still humming, so what of the US trade war?",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1k0eFh3SkM0TGYzZ01qcnI2MVR6bGt0N0RVSmtpM0RmcGRVVHdxYmt1OWtXYk1TNVZ0QklfRDBIMFVweWlrNzR3cWR5cE4tajZNaHFZdlFXNWk4QWIyeGFTd0tMYmhrbUtkRmEyQklqc3kwa2ZEcWJob0x1SWZWZ1dFeDJtQjVyNmtYMWpuTjBRSkRQRXpKQkNqSzFoeTFH?oc=5"
+        },
+        {
+          "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "ABS-CBN News. . Houthis strike Saudi skyscraper, Red Sea power plant. #ANCHeadlines",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0xDQzBaTTdqTE5aNnN3Mmt5eEtuUGxpYm1zcmNZZlBzdlBRM3NmUzktRTg3MXc4VnFoVkY3UU9vclpwemtSSmlNWTBqSi03OFozN1pDUTZJOWpHclNBUGhvSGd1WndSWnVTNHJLUDlETHN0cFFjTVlIT2pGZ1c1cy1icHpScVNGcjA2aTF5b1hZOHZVVnhIc1NXRnpYU1dqNWdCZ1ZiOXVaZ0pGSVJ3TXcyUWxXVFgzbXBBYUs1aE1lRlk?oc=5"
+        },
+        {
+          "title": "Houthis Hit Saudi Farasan Island Port And Attack Its Power Plant Twice",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV0lNaklmYk9xQ3JwaHROdG0teVd4X1JKdFZyN2doZG84WXZZM05KdGtGejczRk04ODBaeVdJUnB6bGpDTFpmRHhpckhnakV6OFZpdGhnVHFVamw3STVwaw?oc=5"
+        },
+        {
+          "title": "Houthi attack on Saudi Farasan Island power plant results in no injuries, Saudi-led coalition says",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XclZhQkMwaE1WcEh6N05NY0J0VVByN0NSUFpTMVFvb1B5RHhDYnBPWUpxMmhMVDFQcFExY0VhX2V2aTkwYU0yZkx1UFFWVE80dHh4dTVPcGNQcmFo?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[도쿄증시-마감] 하락 후 반등…소프트뱅크그룹 '껑충'",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448587"
+        },
+        {
+          "title": "인천공항, 10년 연속 ‘亞 최고 공항상’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61395"
+        },
+        {
+          "title": "반도체 고점론 막아준 순환매…코스피 5300 회복",
+          "url": "https://www.mt.co.kr/stock/2026/12/08/2026120817134965070"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "The limits of economic warfare against Russia",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zd2hCQnc3alloV1BacUc2T1piZXNGWEU2QVZzWXZQNnR1NDc4c1BWbXVoVFR0QnFLTFpobU5uZm5ZY3NybkRXX0QxVnpUQ3lvNzQyLTJOREJOT2daZ3VSMHJTczRLQV9vLVNwSUFlbTJWamhWdXc?oc=5"
+        },
+        {
+          "title": "What a wartime closure of the Gulf of Finland would mean for container networks",
+          "url": "https://container-news.com/what-a-wartime-closure-of-the-gulf-of-finland-would-mean-for-container-networks/"
+        },
+        {
+          "title": "Russia Claims Drone Strike On Cargo Ship Carrying Military Cargo At Ukraine’s Odesa Port",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjhRUFYtcXhWS192SmV2VGV2THFia2lxNTFzbzl6enp5NkcycDhtcXJJTXEtSXpESTFCVUp3cUM0dC11aldTWVhFWWdDRjZwQ19ZcU90SUJFS3F5RFBtZzAyU1dfZDh3ZW5QYzBNNWlIWHhXRHZVa2paT1FVVG5EZVdWcGR3QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+          "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html"
+        },
+        {
+          "title": "Centre overhauls customs warehousing rules, tightens licensing and tracking",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2xZMkNVVHlOR1h6NmkweEdYMWdLTXZhYmptSUlpVEZ4cVZheGhOMHYyaUNjeWk0dW8yM2xWQ3F3NXEzZGhCUXZEZldiUFozdmkzcjM5QU9ZSWtiQm1CRDZqUTV0cTNjM0ZiTnNCU2FJeTNnVTVjaXlBU3lsbHQ2OExRNWF5TWdLZTRXRnJNV1dGSFZGLWx1NmVPbmZ0VmZPQTF2dUhYWUNIZzNneFFiaW16WGthZw?oc=5"
+        },
+        {
+          "title": "IISc survey to help ease traffic congestion in Bengaluru South Corporation limits",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOXy1HYy0xZWlUUFJoZV95dTEtZHd3Z0VnNkgwcTBvU3JrR2VLZTB1NEtyZ0FyQ3dQWjFvMUhYSnU4dTdXYW9pOHNISTJkOUtxelBxODhXYXdUaVRQTzJWNWxLQTBreE5LZEhNTEdBY014UURZUTk5MEwybEtjalFYZ2doMHhybHhvcHVXRkhFVS1HbUVhQ2EyU21mS3h1NHE5cmlGRk1sRzMtcWxHOHVjSzdYcFcwSmQ2RFV5bGdfYTh2Sy02OWxhc0xIMXczdEtQVjFYaEtEVjd3Q0XSAegBQVVfeXFMUGEyZWw5c2NOcEF4eXE0QjNUWk9PeTAxc1VnTDF5YmJHNnJibnhXNmpQNGxXVW4xN2gxbXh0TkxiaGVucWZubGI5LVM1aDRxX2FzX3dEMjVuQWwyY3NnS1JTMzFqRzRndVA2aFRuVHVXRHViX3pGWEF0OURUeXhtNjZTdVMzZzQxUHJRV0xZN3BRR3plVWtFZDg2TWtfYTRtN0VJVG52SHN3N2lOVVQwY1V3c0Vsbml4RWxPdnY4SE1SRElEQkFFTDJFNVZvYTVIblpESDFYbVVYYlF5WEt4X2h3bHV1SHY1aA?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Attacks on Ukraine's warehouses, logistics facilities surge in 2026, business register shows",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM2lVeWJKbE1YVEFITzJxc2xsY0h0R0ZLenp1cE1EU0gwT3FVLTNPcEdxaV9SMGltMTFvTEhOUE5Wc3F6R3BrdkUyVnRBX2dQdmItbHE2YzRTLWc5Ymo3MTB2QjJYazg1QXdaNzA5VzczQWNDNWhyUDJ2WHpGUVlZS1RjaHV0YzdNd21TV2dQc0tWdzlHa0tqZXMzdUU2eVJYd0g0bXE0UWF2YXhud3VGTVoyeGxzR185WkE?oc=5"
+        },
+        {
+          "title": "Russia Claims Drone Strike On Cargo Ship Carrying Military Cargo At Ukraine’s Odesa Port",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjhRUFYtcXhWS192SmV2VGV2THFia2lxNTFzbzl6enp5NkcycDhtcXJJTXEtSXpESTFCVUp3cUM0dC11aldTWVhFWWdDRjZwQ19ZcU90SUJFS3F5RFBtZzAyU1dfZDh3ZW5QYzBNNWlIWHhXRHZVa2paT1FVVG5EZVdWcGR3QQ?oc=5"
+        },
+        {
+          "title": "NATO Explains Benefits For Ukraine Of Strikes On Russian Military Logistics",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTFJZnJxN3MwS0dXR0hxMWRXemY1Rk95NV9tdHIwMGV3ZnMyOHdlelh6UnZLWjlfMkZJV2lpeXZ5M3A3WnF0bEs4djBxT1Bra2FKVUtCQUpXeDdNbWE1TmszZXgyQTFRNmU2YVpQSENhS2RCTHU0N09PQXlIemZNem1zckF0T2hGeG51WTNTQUdtblhFb09VbXVsZw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "로테르담항, 수소배관 화재로 터미널 마비",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61402"
+        },
+        {
+          "title": "Hydrogen pipeline fire shuts down port activity at Maasvlakte",
+          "url": "https://theloadstar.com/hydrogen-pipeline-fire-shuts-down-port-activity-at-maasvlakte/"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "UAE owns one of the world’s biggest fleets as Hormuz closure redraws global shipping",
+          "url": "https://www.hellenicshippingnews.com/uae-owns-one-of-the-worlds-biggest-fleets-as-hormuz-closure-redraws-global-shipping/"
+        },
+        {
+          "title": "Hong Kong-flagged vessel carrying 23 Indian seafarers attacked in UAE port, all crew safe: Shipping Minister",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcTZNaGtVeVhnZGVOcjQxMjdCdUVrYmNOYlFvS29id2pCekdQeWk2WXA0d2czcmpEcTNxZGtiRjRwZ2JyVUxlQTVrbTFBRVQ2S3NFUzN4dmZuU3k3elAzVG5lU283YVE0SkowUF92SDhLY1lSVzByOHgzOFFqODJycTNwSUZ6ZUtDTlBkWlpMeFh0VmY3akZIdFZIdDBiMlQtV3l5ZW15b3VNQU5xQV9ESjFLMVFFcjJWMjB3RG1qeGJtTGllZlNCQ25LTGo5cXR6ZzcyTzM1V1VIbDBpQWV5Uzhhb1Y?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "[도쿄증시-마감] 하락 후 반등…소프트뱅크그룹 '껑충'",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448587"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "European harbour masters urge resolution as French tug crews vote on strike",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbndpS3NNM0RZZjFod0NPOUplQzY4bnJIdUV4Y0ZFdVlfNldyTjRlNENkMDJ1ektqVlppN3lkVHdwOVFkUU9KMHFod3dBVVBPcU5COHNCSWFtMlJyaF82NUVnRy04cXUtS214VzQ4YXNuR3VsdTlIeDdETWIzNVZBTWdEVE9UNTVUbUZWMGN6QWRaOU5zcXNr0gGkAUFVX3lxTE40XzFKNEdPM2RvYUNUNkNUVEhUZ3p6aTd6VTBWZlRvZkxTZ3RTelpzNnlXdHBWT0NMbWVpRmNYSHA2MGpLYlQ3SFZXX1Y4THdEZjJfWHJsV0hqSDRTczVrUFRVbHhiQUsybjByYi0xX1VKWnZTZ1l6WUdLcXhSRkIzWGpBOWpVV2FGaWV0dVM4TGlfS0ZpOTZPNm1hWG4tTUpHaVRL?oc=5"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 13,
+  "generated_at": "2026-12-08T09:23:30Z"
+}
