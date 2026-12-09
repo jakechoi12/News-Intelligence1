@@ -1,0 +1,262 @@
+{
+  "countries": [
+    {
+      "code": "KR",
+      "count": 16,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "국내 ‘컨’항만 생산성 5분기 연속 하락세",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334391"
+        },
+        {
+          "title": "KMI “해운·물류·해사 융합연구 본격화”",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334388"
+        },
+        {
+          "title": "국토부, 10일 철도노조 파업 대비 비상수송대책 점검회의 개최",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448806"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "중국화운, PVG-DFW 주3편 화물노선",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61431"
+        },
+        {
+          "title": "中, 美 정보기관 AI 기업 지원 보도에 \"심각한 우려\"",
+          "url": "https://www.mt.co.kr/world/2026/12/09/2026120917074658480"
+        },
+        {
+          "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+          "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[도쿄증시-마감] FOMC 관망세 속 장 내내 약세",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448816"
+        },
+        {
+          "title": "JP모건 \"美 증시 AI 불확실성 여전…신중한 태도 유지해야\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448798"
+        },
+        {
+          "title": "대웅제약, 美 바이오기업과 항암 신약 공동개발",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448785"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[기고] 법인 빌려 입점한 K뷰티, 세금까지 빌릴 수는 없다",
+          "url": "https://www.mt.co.kr/industry/2026/12/09/2026120912272918530"
+        },
+        {
+          "title": "그린컨티뉴, '2027 어스샷 상' 한국 후보 선정…식물성 가죽 기술력",
+          "url": "https://www.mt.co.kr/industry/2026/12/09/2026120910454316646"
+        },
+        {
+          "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "국회에 발목 잡힌 조각투자…상품확대 2028년으로 밀리나",
+          "url": "https://www.mt.co.kr/stock/2026/12/09/2026120915064115755"
+        },
+        {
+          "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+          "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+        },
+        {
+          "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+          "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Russia Claims Drone Strike On Cargo Ship Carrying Military Cargo At Ukraine’s Odesa Port",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjhRUFYtcXhWS192SmV2VGV2THFia2lxNTFzbzl6enp5NkcycDhtcXJJTXEtSXpESTFCVUp3cUM0dC11aldTWVhFWWdDRjZwQ19ZcU90SUJFS3F5RFBtZzAyU1dfZDh3ZW5QYzBNNWlIWHhXRHZVa2paT1FVVG5EZVdWcGR3QQ?oc=5"
+        },
+        {
+          "title": "Russian Military Supplies Face New Disruptions as Ukrainian Drones Strike Railway Locomotives",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSXNLQ3U0eTUtTnBlVFJvRnhkeS1ldkl4b3JkdkVhOG9Ccm1uZGFWN2U3c3gtZFdQbE9DX2s4bWR2RjUyYkxzcU1CUTVGX3lJdzNOZWFTUkx3dHVTLTFvWTBDNXRPRG9WRzgxdDhFTFFkeFBERGxUdGxkX3kxYzFIcG5DWmMzSmoxdXYxd0VsTVRKd05HOV9wS2MweHl6emVfRU51MzhGTnEweTBoVW9XN0szNV93RWluYTUxMHBBNFVjSV9DWEZkZTR6OUFuTnJVbHd6WUQ3cw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+          "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
+        },
+        {
+          "title": "Russia Claims Drone Strike On Cargo Ship Carrying Military Cargo At Ukraine’s Odesa Port",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjhRUFYtcXhWS192SmV2VGV2THFia2lxNTFzbzl6enp5NkcycDhtcXJJTXEtSXpESTFCVUp3cUM0dC11aldTWVhFWWdDRjZwQ19ZcU90SUJFS3F5RFBtZzAyU1dfZDh3ZW5QYzBNNWlIWHhXRHZVa2paT1FVVG5EZVdWcGR3QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "AI Fears Hammer Tech Stocks, Threaten Bitcoin's Future, Power India's Comeback Rally",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/insight-with-haslinda-amin-12-9-2026-video"
+        },
+        {
+          "title": "Beyond flowers: Kenya’s air cargo carriers look east",
+          "url": "https://aircargoweek.com/beyond-flowers-kenyas-air-cargo-carriers-look-east/"
+        },
+        {
+          "title": "Hong Kong-flagged vessel carrying 23 Indian seafarers attacked in UAE port, all crew safe: Shipping Minister",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcTZNaGtVeVhnZGVOcjQxMjdCdUVrYmNOYlFvS29id2pCekdQeWk2WXA0d2czcmpEcTNxZGtiRjRwZ2JyVUxlQTVrbTFBRVQ2S3NFUzN4dmZuU3k3elAzVG5lU283YVE0SkowUF92SDhLY1lSVzByOHgzOFFqODJycTNwSUZ6ZUtDTlBkWlpMeFh0VmY3akZIdFZIdDBiMlQtV3l5ZW15b3VNQU5xQV9ESjFLMVFFcjJWMjB3RG1qeGJtTGllZlNCQ25LTGo5cXR6ZzcyTzM1V1VIbDBpQWV5Uzhhb1Y?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+          "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+        },
+        {
+          "title": "Saudi-Led Coalition Strikes on Yemen’s Ports Are Threatening Food and Fuel Supplies",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSjRvLXlMSURyUkl3M1g3d2FEcVdSWTZfS1VfWXZQVGw0RTh1dVB5Yk5JQ3k2aEQwdF9GNXQybHZWQlFoSnp1SFV5NFQtZUJzdDJuNExZLXBSY1lWUU9uTVdKMWpUeUJ3ZE1qSTJyM1JjY3hrRFpINE9LRkFhUkJvVU9ycWpzZ2xRNVVFWTNB?oc=5"
+        },
+        {
+          "title": "ABS-CBN News. . Houthis strike Saudi skyscraper, Red Sea power plant. #ANCHeadlines",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0xDQzBaTTdqTE5aNnN3Mmt5eEtuUGxpYm1zcmNZZlBzdlBRM3NmUzktRTg3MXc4VnFoVkY3UU9vclpwemtSSmlNWTBqSi03OFozN1pDUTZJOWpHclNBUGhvSGd1WndSWnVTNHJLUDlETHN0cFFjTVlIT2pGZ1c1cy1icHpScVNGcjA2aTF5b1hZOHZVVnhIc1NXRnpYU1dqNWdCZ1ZiOXVaZ0pGSVJ3TXcyUWxXVFgzbXBBYUs1aE1lRlk?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "[도쿄증시-마감] FOMC 관망세 속 장 내내 약세",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448816"
+        },
+        {
+          "title": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/the-asia-trade-12-9-2026-video"
+        },
+        {
+          "title": "Airport congestion forces air cargo detours – from Brazil to Asia",
+          "url": "https://theloadstar.com/airport-congestion-forces-air-cargo-detours-from-brazil-to-asia/"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Taiwan's National Sun Yat-sen University Semiconductor College Invests NT$400 Million (approx. $12.1 Million) to Move into Kaohsiung Port Warehouse 6, Training 200 AI Packaging and Testing Talents Annually",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zYUxyNll1eld5TXFQdGc4bVZ6V0x4Z2tVdGp0WUdTTEpHSHVnRV9MQlBEdkJJblV2VGphZHpfaXFIS1Qta1RyY2p5RWVCb0Rra2tOTWZTWnNsazh3TFJsRmVkRWtRdkZLWGFJYTJwanpqOUVuTmc?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "German exports fall more than expected in October",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSm1rRVlURXY0V3kwdGE1Q2JtcWZfU21qYlV3bzExYUhEa1hUVXhzaEJGalRkZC10SUpVSTE3VDRfM0FxWHFLNXo1S1dVOXZNejdPYWJRU0NqZHRqdXRxR213M2pXZUlCaW13MjFVU2t6UEM0QkttU2Z2RzJ6cE0xS3lQcjFtMTg5eFpDZHRnNGxhR1ZuUkRzU09R?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "로테르담항, 수소배관 화재로 터미널 마비",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61402"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Saudi-Led Coalition Strikes on Yemen’s Ports Are Threatening Food and Fuel Supplies",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSjRvLXlMSURyUkl3M1g3d2FEcVdSWTZfS1VfWXZQVGw0RTh1dVB5Yk5JQ3k2aEQwdF9GNXQybHZWQlFoSnp1SFV5NFQtZUJzdDJuNExZLXBSY1lWUU9uTVdKMWpUeUJ3ZE1qSTJyM1JjY3hrRFpINE9LRkFhUkJvVU9ycWpzZ2xRNVVFWTNB?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Hong Kong-flagged vessel carrying 23 Indian seafarers attacked in UAE port, all crew safe: Shipping Minister",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcTZNaGtVeVhnZGVOcjQxMjdCdUVrYmNOYlFvS29id2pCekdQeWk2WXA0d2czcmpEcTNxZGtiRjRwZ2JyVUxlQTVrbTFBRVQ2S3NFUzN4dmZuU3k3elAzVG5lU283YVE0SkowUF92SDhLY1lSVzByOHgzOFFqODJycTNwSUZ6ZUtDTlBkWlpMeFh0VmY3akZIdFZIdDBiMlQtV3l5ZW15b3VNQU5xQV9ESjFLMVFFcjJWMjB3RG1qeGJtTGllZlNCQ25LTGo5cXR6ZzcyTzM1V1VIbDBpQWV5Uzhhb1Y?oc=5"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 16,
+  "generated_at": "2026-12-09T09:00:55Z"
+}
