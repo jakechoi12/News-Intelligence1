@@ -1,0 +1,267 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 18,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[외환-마감] FOMC 불확실성 해소 후 양방향 수급…1,320원대 초반",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449039"
+        },
+        {
+          "title": "[중국증시-마감] 美 기술 규제 속 반도체주 강세에 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449035"
+        },
+        {
+          "title": "엔스케일, 자금 문제로 앤트로픽용 데이터센터 공사 중단",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449000"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 15,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "KMI, ‘대한민국 공공브랜드 대상’ 최우수상 수상",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323951"
+        },
+        {
+          "title": "UPA, ’26년 한국안전학회 안전경영대상서 우수상 수상",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58370"
+        },
+        {
+          "title": "김여정, 한미 NCG 반발…\"국가수반 위임, 핵보유 의지 재천명\"",
+          "url": "https://www.mt.co.kr/politics/2026/12/10/2026121020462143911"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 12,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[중국증시-마감] 美 기술 규제 속 반도체주 강세에 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449035"
+        },
+        {
+          "title": "India eases state refiners’ chartering of Chinese, Hong Kong ships amid Middle East war",
+          "url": "https://www.hellenicshippingnews.com/india-eases-state-refiners-chartering-of-chinese-hong-kong-ships-amid-middle-east-war/"
+        },
+        {
+          "title": "China’s policy-driven stockbuilding may borrow demand from 2027",
+          "url": "https://www.hellenicshippingnews.com/chinas-policy-driven-stockbuilding-may-borrow-demand-from-2027/"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[중국증시-마감] 美 기술 규제 속 반도체주 강세에 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449035"
+        },
+        {
+          "title": "Yemen’s impact on the war between the United States and Iran",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkdmYzczSmxYTE5TWXIzdWJSUkh4amJTTk5xY2lxMHJ6N3RqaUhwT3RQYVFYLUNQLXA4THJxb1A2WGx0dWJ3MU96WkF4b2lfUEpuc0o0UWFzdjNRcUFDOEhZV3gtUHNDM0k5TVBLQTNlMHc0QllpdHhRWDE3X3Z1bklwVXQ0aURZREFLTTVmbFZGcGVHSmozajhockw0YW5PTmxkbDZTMDJhOFFQZ0pFTlFVRnR5UUl4ajlWNlRhN1Y?oc=5"
+        },
+        {
+          "title": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages",
+          "url": "https://www.hellenicshippingnews.com/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Putin Moves to Revive Grain Exports Curbed by Black Sea Attacks",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/putin-moves-to-revive-grain-exports-curbed-by-black-sea-attacks"
+        },
+        {
+          "title": "푸틴 \"우크라 종전 협상, 도네츠크 완전 점령 후 고려 가능\"",
+          "url": "https://www.mt.co.kr/world/2026/12/10/2026121020240439162"
+        },
+        {
+          "title": "Putin Insists Russian Fuel Shortages Won’t Become Critical",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/putin-insists-russian-fuel-shortages-won-t-become-critical"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "푸틴 \"우크라 종전 협상, 도네츠크 완전 점령 후 고려 가능\"",
+          "url": "https://www.mt.co.kr/world/2026/12/10/2026121020240439162"
+        },
+        {
+          "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Ukraine's 7th Air Assault Corps strikes Russian military logistics hub in Zaporizhzhia Oblast – video",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcE5ySkJHdXpLbVRCaHhGR3lVTUI3SVZ5akFZanlfc1F4cGEzeGM5SXhaR041ZFgzbXk5TnF0aTBTd2YwdEUtcWU3MENRR2std0NMbXR4MEc0LXkyajNIcGVQTXRxN3VXcjhEQ0NfUlZZd1FfcHA2X3RqVjRrSURnQ09IUTctaEwwS2VqOFdGNTg?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Ukraine's 7th Air Assault Corps strikes Russian military logistics hub in Zaporizhzhia Oblast – video",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcE5ySkJHdXpLbVRCaHhGR3lVTUI3SVZ5akFZanlfc1F4cGEzeGM5SXhaR041ZFgzbXk5TnF0aTBTd2YwdEUtcWU3MENRR2std0NMbXR4MEc0LXkyajNIcGVQTXRxN3VXcjhEQ0NfUlZZd1FfcHA2X3RqVjRrSURnQ09IUTctaEwwS2VqOFdGNTg?oc=5"
+        },
+        {
+          "title": "Ukraine's 7th Air Assault Corps strikes Russian military logistics hub in Zaporizhzhia Oblast – video",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LaHFyNWpQSHBheWNLTnJXd3lVLUs0YVRaczFDYU9pLVlMaHVaY3NNSURRSGI0NWQzd09YUjZ6QVVLcXdlQU9NYzl6aTl1VWdpU0hZazJoVmNHRi02dEpwYndQOHnSAXBBVV95cUxOcUNQdDQyWTJiSzdod21EOHdWV3dJN1pJaUR3b25pS1JLMzJlWkF3Y2laMEJrVXBpZGdUOEpuNUZVQndtTTdzODB1b0JRZi1CM1diX2hReTBOb0c3VE5RRC1fblF6TmxrNWdfa0h2QnhM?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "India eases state refiners’ chartering of Chinese, Hong Kong ships amid Middle East war",
+          "url": "https://www.hellenicshippingnews.com/india-eases-state-refiners-chartering-of-chinese-hong-kong-ships-amid-middle-east-war/"
+        },
+        {
+          "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+          "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
+        },
+        {
+          "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Yemen’s impact on the war between the United States and Iran",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkdmYzczSmxYTE5TWXIzdWJSUkh4amJTTk5xY2lxMHJ6N3RqaUhwT3RQYVFYLUNQLXA4THJxb1A2WGx0dWJ3MU96WkF4b2lfUEpuc0o0UWFzdjNRcUFDOEhZV3gtUHNDM0k5TVBLQTNlMHc0QllpdHhRWDE3X3Z1bklwVXQ0aURZREFLTTVmbFZGcGVHSmozajhockw0YW5PTmxkbDZTMDJhOFFQZ0pFTlFVRnR5UUl4ajlWNlRhN1Y?oc=5"
+        },
+        {
+          "title": "Saudi-Led Coalition Strikes on Yemen’s Ports Are Threatening Food and Fuel Supplies",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSjRvLXlMSURyUkl3M1g3d2FEcVdSWTZfS1VfWXZQVGw0RTh1dVB5Yk5JQ3k2aEQwdF9GNXQybHZWQlFoSnp1SFV5NFQtZUJzdDJuNExZLXBSY1lWUU9uTVdKMWpUeUJ3ZE1qSTJyM1JjY3hrRFpINE9LRkFhUkJvVU9ycWpzZ2xRNVVFWTNB?oc=5"
+        },
+        {
+          "title": "Conflict in Yemen and the Red Sea | Global Conflict Tracker",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wLVlLT0hRb1JoS2NYWXdlLWtBdlJHVjBfUFMzLW04cU9ENTE3VVlwUW5IdHRqdDhfTmFqZ1FiRnBRcDU3a3NUajF4Ny1Wb1UxN2lqR091Q1BETVNSZm5maTVEeGhLM3VySUZuRVc5Yw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages",
+          "url": "https://www.hellenicshippingnews.com/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/"
+        },
+        {
+          "title": "UAE construction tender price inflation to hit 8% in 2026 amid supply chain disruptions: JLL",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaWpFQ2NBQ3NFUG03LU5Na3ZxSGNZRG1fN1RNZVl3czJrUE5vLW04UTllVm0zMUM1MWM3SnNzNl9ndFlVVHF3azlOS1ViTExScjBhbXRzakZ2MFBNSjg0SzBLcGRTZDh3MVNtLXZ2UXJpZUNXNXFHYXEtcy1YTDhSanFnaGsyTVprRHZaMWNzbDNaTE9xWk0xOFktdFJqNTNTMG50YVZqSzF5YXpRbUg4UGpaRjE4T29QLWNfUlZBdTdjY1pGa0x3RHBuakE0NGFjNW5V?oc=5"
+        },
+        {
+          "title": "Hong Kong-flagged vessel carrying 23 Indian seafarers attacked in UAE port, all crew safe: Shipping Minister",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcTZNaGtVeVhnZGVOcjQxMjdCdUVrYmNOYlFvS29id2pCekdQeWk2WXA0d2czcmpEcTNxZGtiRjRwZ2JyVUxlQTVrbTFBRVQ2S3NFUzN4dmZuU3k3elAzVG5lU283YVE0SkowUF92SDhLY1lSVzByOHgzOFFqODJycTNwSUZ6ZUtDTlBkWlpMeFh0VmY3akZIdFZIdDBiMlQtV3l5ZW15b3VNQU5xQV9ESjFLMVFFcjJWMjB3RG1qeGJtTGllZlNCQ25LTGo5cXR6ZzcyTzM1V1VIbDBpQWV5Uzhhb1Y?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Thyssenkrupp sees improved steel outlook, but calls for further policy support",
+          "url": "https://www.hellenicshippingnews.com/thyssenkrupp-sees-improved-steel-outlook-but-calls-for-further-policy-support/"
+        },
+        {
+          "title": "[종목상담 주식민원처리반] 유리기판 커팅 및 용접 기술력 보유 '한빛레이저'",
+          "url": "https://www.mt.co.kr/stock/2026/12/10/2026121018267079926"
+        },
+        {
+          "title": "German exports fall more than expected in October",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSm1rRVlURXY0V3kwdGE1Q2JtcWZfU21qYlV3bzExYUhEa1hUVXhzaEJGalRkZC10SUpVSTE3VDRfM0FxWHFLNXo1S1dVOXZNejdPYWJRU0NqZHRqdXRxR213M2pXZUlCaW13MjFVU2t6UEM0QkttU2Z2RzJ6cE0xS3lQcjFtMTg5eFpDZHRnNGxhR1ZuUkRzU09R?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Intermittent Hormuz Attacks and Houthi Blockade of Saudi Ships to Persist Next Year: Windward",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcldtbkhNbDQ3Vnl6QV9UX3AweVQ5OTVBZzZCWjRUNDIxcGMwUnJNM0xZUHBFaHNxbTRFSUtRZ0dIMlZBUmF4SzVxQ0M0NnVFZTkxOVlZWmpfN0RCOHBCbzJMV3AzdmwzclEzSmxnUFZhanZmY3p3VFJLYW1zdWFzdDdJUTk0MDlzTUM0VkczZmRNcDJldXp3cnE4dTdadlNxRzQ4dUNZY2RVWDhVVXRUMGZ5cmxzdlNNRVBlNVVfNFJqZVVvWWhsZG5pM0wxUThpX0E?oc=5"
+        },
+        {
+          "title": "Saudi-Led Coalition Strikes on Yemen’s Ports Are Threatening Food and Fuel Supplies",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSjRvLXlMSURyUkl3M1g3d2FEcVdSWTZfS1VfWXZQVGw0RTh1dVB5Yk5JQ3k2aEQwdF9GNXQybHZWQlFoSnp1SFV5NFQtZUJzdDJuNExZLXBSY1lWUU9uTVdKMWpUeUJ3ZE1qSTJyM1JjY3hrRFpINE9LRkFhUkJvVU9ycWpzZ2xRNVVFWTNB?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+          "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html"
+        },
+        {
+          "title": "European harbour masters urge resolution as French tug crews vote on strike",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbndpS3NNM0RZZjFod0NPOUplQzY4bnJIdUV4Y0ZFdVlfNldyTjRlNENkMDJ1ektqVlppN3lkVHdwOVFkUU9KMHFod3dBVVBPcU5COHNCSWFtMlJyaF82NUVnRy04cXUtS214VzQ4YXNuR3VsdTlIeDdETWIzNVZBTWdEVE9UNTVUbUZWMGN6QWRaOU5zcXNr0gGkAUFVX3lxTE40XzFKNEdPM2RvYUNUNkNUVEhUZ3p6aTd6VTBWZlRvZkxTZ3RTelpzNnlXdHBWT0NMbWVpRmNYSHA2MGpLYlQ3SFZXX1Y4THdEZjJfWHJsV0hqSDRTczVrUFRVbHhiQUsybjByYi0xX1VKWnZTZ1l6WUdLcXhSRkIzWGpBOWpVV2FGaWV0dVM4TGlfS0ZpOTZPNm1hWG4tTUpHaVRL?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "대한항공 통합 다음날 일본행 띄우는 트리니티..독과점 방지 장치 시험대",
+          "url": "https://www.mt.co.kr/industry/2026/12/10/2026121014133840152"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "로테르담항, 수소배관 화재로 터미널 마비",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61402"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 15,
+  "generated_at": "2026-12-10T12:30:14Z"
+}
