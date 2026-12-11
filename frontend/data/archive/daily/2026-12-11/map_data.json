@@ -1,0 +1,251 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 23,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449260"
+        },
+        {
+          "title": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449259"
+        },
+        {
+          "title": "[중국증시-마감] 美 AI 자금 우려·반도체 규제 경계에 하락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449255"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "국제유가, 美·이란 갈등 완화 기대에 2%대 하락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449225"
+        },
+        {
+          "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVRqY09mRE90SU5sVFV4OTdwakVvUlA4dkIwRUtzaXlTTkZqX3pYaFVycjV1RFFMS2lXSUJTaVc1cloxV0daN05GaFo3QS1uWE1Mcm9KZG1OSlN2WUxTaHdrbUx2Vk9jNTYzbWNNQ3VSS3RJWXBZVTE1UTNxaVJOMzdtWDQ1YkxzOVJodVJkSlZPYzhvd2J0aGZURUdSdG1OVnQ5dDVUZlhjdWY5QW1TcTlvQWplZw?oc=5"
+        },
+        {
+          "title": "U.S. Wants Shipowners To Take Greater Risks In Hormuz, But Iran Has Attacked More Than 130 Vessels This Year",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EanpTbG1ud2J0YmFjOEJjbzBaNE1KMmp3VmxrTDZCYlJaZjhQTEU1WnNIWHBTaVczX1luMmFIYmsxSmNJUmxPazRMak5oRXN5UmkwTS1wT0R2OEJ4UURnLUZtckRGWFl3VGFHUnkwVHk2T3RTWUFiblJKTmg4blk?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 13,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "최태원 \"메모리 반도체 수요 앞으로도 견조할 수밖에 없어\"(종합)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449227"
+        },
+        {
+          "title": "최태원 \"AI 수요에 문제없다…투자 후 리턴 제때 돌아오는 것에 의구심\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449219"
+        },
+        {
+          "title": "인핸스 AI 운영체제, 한국정보통신기술협회 GS인증 1등급 획득",
+          "url": "https://www.mt.co.kr/future/2026/12/11/2026121111121576837"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 12,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[중국증시-마감] 美 AI 자금 우려·반도체 규제 경계에 하락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449255"
+        },
+        {
+          "title": "세계금협회 \"내년 금값 최대 20% 상승 가능…中 수요가 변수\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449250"
+        },
+        {
+          "title": "China’s Solar Power Industry Learns to Live With Supply Glut",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/china-s-solar-power-industry-learns-to-live-with-supply-glut"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "North Europe and UK Port Congestion: What You Should Do Now",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01T2g2VC1MejNyZmhsbGcxRUJEVHZnN09EbUlBbXpvbGZfRWdXTUlLY202eXpjY2ZHc2JXNWs2cWNLZEhrTWUxNzl3M2hVU3FMR0xRamdLMXhpaWdPOXd0QktGeFYta1lGVG02ZWhscWU4SlVLTGs3MU9TNA?oc=5"
+        },
+        {
+          "title": "엔비디아 흔들리는데 금리 인상까지…AI 생태계 돈줄 마르나",
+          "url": "https://www.mt.co.kr/world/2026/12/11/2026121115043937421"
+        },
+        {
+          "title": "Corn Prices Fall as USDA Cuts Ukraine Exports, 11 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDEyNEY2bi1OMWEtWWZrYVJIWlg0Um85ei05TnY4aHByVnFNTV80OVlwLXFBcXI2d1ZDZVBETndOY1BmeGFxZl9EdkgxLXNhSXFnTWRFSUFyMXZNbFdXSmRZd1RLMnVXc3dWYU10ZFJpcHZvalhwYjBLSnFBaV90NXNjMlRwYUQxTkZETkQ3SVpjU0trMzI0aA?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "India to broaden crude supply options as Hormuz risks reshape oil diplomacy",
+          "url": "https://www.hellenicshippingnews.com/india-to-broaden-crude-supply-options-as-hormuz-risks-reshape-oil-diplomacy/"
+        },
+        {
+          "title": "Ukrainian drones strike Russia’s Ust-Luga port again. A chemical plant in Veliky Novgorod catches fire.",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa0Q2MlZZWkNMNE1iRmNsRk05NkpHWktycmN5RFc2X2FDNnc0dWVMQzhWdGxqb1FmMVpIUHAyOGF1TGhqbDBCZjh4RkVRNDlKVWpsOVlYLXFJempVYlhaSWlpZGhhV216ZGJkeTQ5eTVZc2ZpalB2dnRaVi1PMXo0QTBZNGk2eFJuNnZ1SGU0Q2J0UHF1V0RIOTNtT19fa3lnczBrN2xNYUV0VU9TbTR2TXp5LUp6X1lrcGNpU0YwVm0yZDAxZjlQOHp2bVVDOWkyUjFjd9IB2gFBVV95cUxQdTQwdlJWM0ZNWURlLS1SVDd5N0NfcnhUQzhqOGRnbVdNTllwcWllZmptS2NMOUw4Ym8xTl9JVFdlQm1qXzQ0LU9tSkZUSDcwOW9MZ0JjbzBWRW1xSUVXVnVqWmY0LVcxSzVLNWtibjh5SHIydmtCempieHhkcEJvV01aem1US2o4M1hDZmVGT0JHeURCTzdPalp0Z0JGUjJUNXhDSVc0NmFaMXF2MG9WQVJ5YjRZUEpBWndFQmt3X3pzYXFCWGlEY0JFUzY4SDVCbUh6WERGTGlnUQ?oc=5"
+        },
+        {
+          "title": "Russia reports strikes near the port of Ust-Luga and on an explosives plant in Novgorod – photos, video",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaTdFUk9aZHN3TkxlOXBvVTkwX0ljdWRhT2Z0dXd2VmJPOXlFb1hNWjBfSERrTUFuMk5JdFJzSWF4cy1kdEU1Nzg3Z19mZ0JINDBFYzd1ZFVkWjQ2SzJzOXJqazVOSmplTE5ONlRhQmhSRTgzMEdfYkl4N3drSjcwRzdxcDRyalJ1X01xM2l4bVBfTy1SdXN0YTVVZ2UtZzJtcXVUbE82QW9fb09JZkNaSmh5cFZMbHpyS1MwS0hybjNab05ZWENQOXliM2MwUjlueGfSAdcBQVVfeXFMT2NjVnhoUjlNSTVIQV9SOElaeVAzQmZSTFpQMzd0UkJFQ0FBejZfbFUtMkUwZ1RyNVAwQXpyUjZJdnUtOVNQSWEwZWhnNkpWS1N6bGppdGN0c2xXbEFEczd5blJUSU5xNVdZel9VMjR3VDZ5ZTlIWWJGV2NLRTRaeHM2a2NrNWlQbDFnRzJoa2puOUJJdGlnVlpPbG5USHNybFJSS2lyd0szcEQ4Q1Y3LWJfSjRwdXlGc0hqczhGblZNRTRyTGdRY0FxY2EtT2hHbVBOMG5BZHM?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Corn Prices Fall as USDA Cuts Ukraine Exports, 11 Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDEyNEY2bi1OMWEtWWZrYVJIWlg0Um85ei05TnY4aHByVnFNTV80OVlwLXFBcXI2d1ZDZVBETndOY1BmeGFxZl9EdkgxLXNhSXFnTWRFSUFyMXZNbFdXSmRZd1RLMnVXc3dWYU10ZFJpcHZvalhwYjBLSnFBaV90NXNjMlRwYUQxTkZETkQ3SVpjU0trMzI0aA?oc=5"
+        },
+        {
+          "title": "Ukraine adopts new Customs Code in key step toward EU membership",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFZnbkwzMHNXN2JFaDd2RTQyd2JFYXA4ODdqZjhKY3ktTU9GdVNtTjU3WUpGaVdOTjdmbE50STB1TnFUOWFEYzA3clZQbllnc0pWaUNxdUlLcDVjWEpISENmZF80VzZtX1llLU1NRmhnOGV3cW5PWXJtZWJWNXNudWkyT3hYZW5NV2tuU09EY3RYancyc1l0adIBkgFBVV95cUxPR3ZocXpZNXVDVmRhenBFc2tiWmg1QzdUWE5feWxDMDlXSGdxbWdtRE1YcmxkaDVQTU95akctNENoSFJudHMxSXpqdExYdFRpRk9qRzN1Wmg2M0RORk1qaVBQZDJWeW1meGJaTTZwWWFxTkxLaXIxa1U0RTRFb1VjY3hhcXEwOWlYdHNPSVk4SGZYQQ?oc=5"
+        },
+        {
+          "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "국제유가, 美·이란 갈등 완화 기대에 2%대 하락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449225"
+        },
+        {
+          "title": "India to broaden crude supply options as Hormuz risks reshape oil diplomacy",
+          "url": "https://www.hellenicshippingnews.com/india-to-broaden-crude-supply-options-as-hormuz-risks-reshape-oil-diplomacy/"
+        },
+        {
+          "title": "I went inside an Amazon warehouse to see how robots and humans process online orders",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSksxSWRaRjBzMDlOYXc1OWRmNmtBSVE0TzFRblUxYWZBZnZwNEtKelFlUkNPVXNOWm14WDNKY3NiYktYUEFSeWhRX09MeEFNaC16bDUycUJXVHFhNk1qSGZZVU51U2FEZno5eXVVYU5jOTF5YlI4Nkt2VUNUVXJLYTNOS2dMaUpHalFpV2dwbHVpcjlzLVZoNE1WZ9IBogFBVV95cUxQSWFPbmZXbUJlUlBIbTc2OExJOGNXLUp6T1lLc2stWDJpWHRLc0VTYnNtRzk1eS0ybDg0bm8yUFdONXZ4VVJqSmE5cGtLUzFsZU80aGdhQVp6X2YwMnFyRVVwbVpPdEFEcDhLczJEOEtlR1c0RnFTTXFUbEk1dXIyTnVCWW1ocHBXQjZrLWJHNDdQX0I2cHhCdUtCWVR5ek9fZGc?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449260"
+        },
+        {
+          "title": "[도쿄증시-마감] 미국발 AI 투자 불안에 닛케이 4% 가까이 급락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449252"
+        },
+        {
+          "title": "Despite Iran war disruption, Japan doubles down on Middle East crude",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemVHWW44bk1YRFZXOXN1SmFwNUx0WUZTX1hYV1hUT3lsUFZvSEQ0Si1aaXg5TWl2OVU4YkMyZFAwQ0JzZjZPdmMyZ0ladlNnQVFhMnRrbTFkQTVFeFg2bXZzS3hySWJMSXZQNzE2NUNCanVXd0hNQnNJYVVWLU1yUld5b05XeEt0bEdnWWRmb0JDRlhnSGdySWZLSENsTGwxaGRTMUdmU2RPRXNoa3piUzJkOVPSAcIBQVVfeXFMT0dSZkk3Yi00SFNHT1hFdnhxYkhpZVdNdmlNNTU1b2lWY1g4dC1UUVNydl82WEpFYWpURHc3al9acXFLTkxSYk00dGN6MUdHeGN3aXhwM1ZPclpOb1o4Mm9ia2Fvdmg4NUJNYTdhbzV5MnFKQkl1OUZNMXJNbmxLa0Z4NUx1UXJscjA3OW9nQWZUVkVwemp3U1gwdmxtYWNDREh0b01ZTTFqUEptSzJnNWdQMmU1VjZaQWtjbXVxY1B0eFE?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449260"
+        },
+        {
+          "title": "대만 가권지수, AI 투자 우려에 5% 넘게 급락(상보)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449236"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Yemen’s impact on the war between the United States and Iran",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkdmYzczSmxYTE5TWXIzdWJSUkh4amJTTk5xY2lxMHJ6N3RqaUhwT3RQYVFYLUNQLXA4THJxb1A2WGx0dWJ3MU96WkF4b2lfUEpuc0o0UWFzdjNRcUFDOEhZV3gtUHNDM0k5TVBLQTNlMHc0QllpdHhRWDE3X3Z1bklwVXQ0aURZREFLTTVmbFZGcGVHSmozajhockw0YW5PTmxkbDZTMDJhOFFQZ0pFTlFVRnR5UUl4ajlWNlRhN1Y?oc=5"
+        },
+        {
+          "title": "Conflict in Yemen and the Red Sea | Global Conflict Tracker",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wLVlLT0hRb1JoS2NYWXdlLWtBdlJHVjBfUFMzLW04cU9ENTE3VVlwUW5IdHRqdDhfTmFqZ1FiRnBRcDU3a3NUajF4Ny1Wb1UxN2lqR091Q1BETVNSZm5maTVEeGhLM3VySUZuRVc5Yw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Saudi enemy airstrikes target Dhamar customs office",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GTXBSVWxGTUxEbzhZQXFVN3N6UFpCLU9abGZnM2F0dlV6dzZIWE5IVGZ0TDBmUWpwNU53QndHaVBuOTFtSU1WRnBCajBjMDA?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Nvidia’s China problem: A map through the indictments",
+          "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "German exports fall more than expected in October",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSm1rRVlURXY0V3kwdGE1Q2JtcWZfU21qYlV3bzExYUhEa1hUVXhzaEJGalRkZC10SUpVSTE3VDRfM0FxWHFLNXo1S1dVOXZNejdPYWJRU0NqZHRqdXRxR213M2pXZUlCaW13MjFVU2t6UEM0QkttU2Z2RzJ6cE0xS3lQcjFtMTg5eFpDZHRnNGxhR1ZuUkRzU09R?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "로테르담항, 수소배관 화재로 터미널 마비",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61402"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 15,
+  "generated_at": "2026-12-11T13:10:44Z"
+}
