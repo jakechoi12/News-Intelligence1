@@ -1,0 +1,240 @@
+{
+  "countries": [
+    {
+      "code": "KR",
+      "count": 17,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "'트럼프 10조원 추가 청구서'에 산업장관 긴급 방미…\"타당성 따질 것\"",
+          "url": "https://www.mt.co.kr/world/2026/12/16/2026121602175111209"
+        },
+        {
+          "title": "'코리아 엑소더스'인가…주식 던지고 달러 사는 외국인",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449721"
+        },
+        {
+          "title": "'대충격' 10대 女 유망주 상대로 범죄 혐의→뻔뻔히 현장 복귀라니, 도대체 무슨 일이... 유럽 축구계 '발칵'",
+          "url": "https://www.mt.co.kr/sports/2026/12/16/2026121517541792583"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[외환-마감] 外人 역대급 달러선물 매수·숏커버…1,340원대로 급등",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449733"
+        },
+        {
+          "title": "[중국증시-마감] 경제지표 실망감에 약세",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449732"
+        },
+        {
+          "title": "'트럼프 10조원 추가 청구서'에 산업장관 긴급 방미…\"타당성 따질 것\"",
+          "url": "https://www.mt.co.kr/world/2026/12/16/2026121602175111209"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[중국증시-마감] 경제지표 실망감에 약세",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449732"
+        },
+        {
+          "title": "US–China trade truce faces growing pressure as G20 leaders meet in Florida",
+          "url": "https://aircargoweek.com/us-china-trade-truce-620-meeting-florida/"
+        },
+        {
+          "title": "반도체 이어 AI학습 데이터 기업도…서지AI, 中 판매 단계적 중단",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449702"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "'대충격' 10대 女 유망주 상대로 범죄 혐의→뻔뻔히 현장 복귀라니, 도대체 무슨 일이... 유럽 축구계 '발칵'",
+          "url": "https://www.mt.co.kr/sports/2026/12/16/2026121517541792583"
+        },
+        {
+          "title": "Mis-sold car finance scheme scrapped - what happens now?",
+          "url": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+          "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+          "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html"
+        },
+        {
+          "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+          "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html"
+        },
+        {
+          "title": "Mercuria Loses Key Tanker Rates Ruling Despite Court Rebuke of Baltic CEO",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[亞증시-종합] 오라클 실적 발표에도 AI 과잉투자 우려 지속…臺 2%대 ↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449737"
+        },
+        {
+          "title": "[도쿄증시-마감] AI·은행주 약세에 하루 만에 반락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449707"
+        },
+        {
+          "title": "Dukascopy Japan Reports Nearly Four-Hour MT4 Trading Disruption",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGhfbE9Bbkd1Z2ltMFhIQlpPd0ZrS0lxbnVaZzBwcS1yM2FQMHExYUR5TVlmUFFtTFdBWnFtd0ttYU9nd2VvaDBTM2lTUDBsYVpiUzZZVlVoZnNLdk9iUXJJd2RkempsWjV2ZGw4RWIwOExBWXpiR3BEbm4tQVdzNy1rTEQwSTAwNzNfN29OaGVxSGdyZTF2WWV5YWVBYWlSaTExNQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Saudi crude oil production drops in November, OPEC report says",
+          "url": "https://www.hellenicshippingnews.com/saudi-crude-oil-production-drops-in-november-opec-report-says/"
+        },
+        {
+          "title": "Saudi Arabia launches fresh strike on Yemen’s Ras Isa oil port",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelZISGRLUzI5ZDlybGlnVHJVSENHTUpRb1dyMVNaeWlIXzd1TXZzWVlUWEFQZjgyNlRQWkc3UWxub3VYdEY1MEhjZjJvUF9STU9QZ3FKbUFKVGkwUHBhQVhuRWtWTGpucnNyVEEwVjZsaHBWMDA2bGFpRFB2aHppcHZGVEU1QVRnOE5LZUtzWGlGOGJzY1FJNWFvc2FQUQ?oc=5"
+        },
+        {
+          "title": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclZwS25jdnBQLURYOUd5QXVicjJPN0FycUR6SEJNcnRLdnpHSUktZC1heU9icXBwcFBPZHFfZFdhT3NSZVpJaXBzdzFJdW1yVnpDTXRqdW91dDdLOHhfTmZ2bzMzcThSdXpOR1p1UkxrLWNaZmxVZFRteUhFZXFfVUF6WURoX28wVzFJSG1rTUxhQ0lhTm1USUVmVHF5Mlc3RDVkQ3g4QUFRTWpCZUYzSWpYdEphcG5OSk9DZl9jcEFydw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "흑해지역 상선 잇단 피격…해상운송 '불안'",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61487"
+        },
+        {
+          "title": "Ukraine Strikes Russian Logistics Hubs and Drone Control Centers Across Three Regions",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhjZlE5U3Jkd2NNbFBoMFd6WjJaOVh2Sm0wOGJkZzZWZjFqTGFQM0IxaFU4YTdYYmZETnNnbW1OeGl1WkNSN1NaV0pBOFV6R0ZCTEFMZlNvMXI3UV81OW9pSzRHeHY3NkQxRkEyb3c1WVAwZkRSTzN6LWJvQUNlcEZhX3I3VEJIZ1hFc2ducnBCVXR0Z0pZT2xtN2RXVVRFR2JpLXJpUTZ4OXVlTkVMMUhIQ1F4RDZ3OVY3ZXRYOGF1aVo3TlljMkJYdVo?oc=5"
+        },
+        {
+          "title": "Ukrainian forces strike Russian logistics at three locations",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV2IxZXl0U250TE9wQjJ4MlRaUUFOUVRtV0lULXhYQVVtTVhWS3hpVEdWaXdDYS1QZ0p4U004WlQxcG9VZW5nWGMzWnc4OWg0d1FLVUpkajd1QmtNaFAzbTJOZ0R6MUtJSG8zbzltekEzMXBsQXFZSFhyTDN6NEljWndyLVQwM2hSSmxhbDczNFkyc3RZdFUyTlRwalV3UG00bnpoNTJFNFd1RjA3WnZZ0gG0AUFVX3lxTE5wa09NRnpIbDhxekNaVGJrY3drZ3BTc09fWV9kRWxlOFZKclJ4OEx1ejRpUjEtWTlneHRYNUZYcXZOXzBlRGdtZWVRTDJES2dPX01wSjRac2F2TlhqRjhrYmU1RnFCendUczdWaThlckdQakpPTHpKZm9kUG9ja3FybU1wdTBEb0hPZEM1MWdWa21YdjlYSkV2Q2lmWVFzYThmbElMMUtVY3BTcGpnRjlwWXpqYw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "'코리아 엑소더스'인가…주식 던지고 달러 사는 외국인",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449721"
+        },
+        {
+          "title": "IndiGo’s largest airline cancels flights amid Microsoft outage",
+          "url": "https://aircargoweek.com/indigos-cancels-flights-microsoft-outage/"
+        },
+        {
+          "title": "Should India's bank customers be worried about their money?",
+          "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+          "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html"
+        },
+        {
+          "title": "Ukraine Strikes Russian Logistics Hubs and Drone Control Centers Across Three Regions",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhjZlE5U3Jkd2NNbFBoMFd6WjJaOVh2Sm0wOGJkZzZWZjFqTGFQM0IxaFU4YTdYYmZETnNnbW1OeGl1WkNSN1NaV0pBOFV6R0ZCTEFMZlNvMXI3UV81OW9pSzRHeHY3NkQxRkEyb3c1WVAwZkRSTzN6LWJvQUNlcEZhX3I3VEJIZ1hFc2ducnBCVXR0Z0pZT2xtN2RXVVRFR2JpLXJpUTZ4OXVlTkVMMUhIQ1F4RDZ3OVY3ZXRYOGF1aVo3TlljMkJYdVo?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "하파그로이드, 25척 규모 ‘New ZIM’ 설립 추진",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58404"
+        },
+        {
+          "title": "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
+          "url": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027/"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "[亞증시-종합] 오라클 실적 발표에도 AI 과잉투자 우려 지속…臺 2%대 ↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449737"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "제주 드림타워 복합리조트, 1만원 크리스마스 케이크 7종 출시",
+          "url": "https://www.mt.co.kr/culture/2026/12/15/2026121517190915843"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Saudi Arabia launches fresh strike on Yemen’s Ras Isa oil port",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelZISGRLUzI5ZDlybGlnVHJVSENHTUpRb1dyMVNaeWlIXzd1TXZzWVlUWEFQZjgyNlRQWkc3UWxub3VYdEY1MEhjZjJvUF9STU9QZ3FKbUFKVGkwUHBhQVhuRWtWTGpucnNyVEEwVjZsaHBWMDA2bGFpRFB2aHppcHZGVEU1QVRnOE5LZUtzWGlGOGJzY1FJNWFvc2FQUQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 14,
+  "generated_at": "2026-12-15T17:57:48Z"
+}
