@@ -1,0 +1,233 @@
+{
+  "countries": [
+    {
+      "code": "KR",
+      "count": 17,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "해기사협회, 선원관리 전문서적 발간",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334501"
+        },
+        {
+          "title": "긴박하게 돌아가는 한은 분위기…블라인드에 지방이전 성토 글만 수십개",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449931"
+        },
+        {
+          "title": "한은 이전 논란부터 삼전 DX부문 임원 연봉 동결까지 이시각 주요뉴스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449926"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 12,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "\"전 세계 AI 사이버 공격 피해, 악화일로…1년 새 7배 폭증\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449938"
+        },
+        {
+          "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+          "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+        },
+        {
+          "title": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/byd-warns-of-hit-from-higher-uk-tariffs-on-chinese-evs"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "\"전 세계 AI 사이버 공격 피해, 악화일로…1년 새 7배 폭증\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449938"
+        },
+        {
+          "title": "피치 \"美·이란 긴장 완화로 지정학 위험 줄어들 것\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449925"
+        },
+        {
+          "title": "반도체 두고 우려 쏟아졌던 금통위…\"사이클 조정 가능성 모니터링해야\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449924"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[중국증시-마감] 미·중 정상회담 속 하락…반도체주 ↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449951"
+        },
+        {
+          "title": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/byd-warns-of-hit-from-higher-uk-tariffs-on-chinese-evs"
+        },
+        {
+          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "BPA, 항만검수원 안전 위한 발광 안전밴드 시범 도입",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324097"
+        },
+        {
+          "title": "BPA, 「발광밴드」로 항만검수원 안전 지킨다",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334483"
+        },
+        {
+          "title": "CBIC simplifies Customs Warehousing Procedures under MOOWR Scheme; Provides Major Relief to Importers under India–UK CETA",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVnZ4czJEX053cDZQTHZrVXV6Z3YtSGVobWhqQzJKZ0VVdl9NTXJSTzRnNjI5bm1yLUdYclBRUTRWTllaaE5CMTI4eUpiVEkza3RRejBNR1VFam1Raml1UGU0TlNEdHVqQm5GRUhyaFhWT1ZJU0hrSmRqaDRfcWlnSXZVcE9MTmZIektraFhyNmZvT2VpQkgwVzRwQ0k4RFZuc2NEOEFtblRpcUZsSThGTGY4VW9PTm9sajhqOHJ5ZW4wNm55VV9BUlliU3Bla2h1cldYZm5pVWUxckV4?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "피치 \"美·이란 긴장 완화로 지정학 위험 줄어들 것\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449925"
+        },
+        {
+          "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+          "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html"
+        },
+        {
+          "title": "Iran War Anxiety Sends Global Container Shipping Rates Soaring",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclZwS25jdnBQLURYOUd5QXVicjJPN0FycUR6SEJNcnRLdnpHSUktZC1heU9icXBwcFBPZHFfZFdhT3NSZVpJaXBzdzFJdW1yVnpDTXRqdW91dDdLOHhfTmZ2bzMzcThSdXpOR1p1UkxrLWNaZmxVZFRteUhFZXFfVUF6WURoX28wVzFJSG1rTUxhQ0lhTm1USUVmVHF5Mlc3RDVkQ3g4QUFRTWpCZUYzSWpYdEphcG5OSk9DZl9jcEFydw?oc=5"
+        },
+        {
+          "title": "Saudi crown prince urges G20 to secure key shipping lanes as Houthi threats mount",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc1I5ZE5XYXpuMWRDMnVvcVdmWUhNaExkc1JhUHZleTlheW1oekx2Ylo3QUpuRlBFTEtYbVpHdnBQTklZSlFNN2NhWVhaTW5aZWNHVjd1NHhKQ3lnTlN4STkyMmtoRG5rYTM2VDk4OHVqOENOM1RaY09jYUNPdnNqVjlkLXF6MWd2aEROdEJ1MXdfdDZKSjYxN3RVZUp4SWdDMmMxd25qSFZYZkVrdlFDNFlvcENXY19HaUZmTg?oc=5"
+        },
+        {
+          "title": "Shafaq News..Saudi-led Coalition foils Houthi drone attack on Riyadh",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVptRXVOclJaM2g3Z2tTcDAweDJLU2NwNTdVWnNfX1VoREN1TVpKOUlpTDFpWXdRUHpfNG5zSWtaclFlbVdJYVQyZHFCZzItMFdoNUs3QzVySzA1azlvbTJiWUhTUDdQQS0tVVUxcXlNZHZTMHI5Smhjc092MjR2NHZwemQ3VVVVYzkyWU0yV2RqY2c?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObnh2d2xZd3B0MHEySW53VDZkVHktNXlNVlJwaHh1ejl3azI5ei02eUtnTHF4NTVUVFZFZzlYNXJjVkctcUVGREtUamJYVUFSWkpjWTluYWp5ZzJPd0dKdkJSd3lWLUlkcG9maFBSUlhvUFk4MFItR2U4TU51YUtadmw4Y1FxdmZrZEF3LV9YZkE3a2dfRC1RVE1PS1VKVmdHbnZUV2VYMTBOQjVURFpPd1I0eUdnajlZaHNaaGprUzNzV0hBYzJRZUdsNGpUZkl4Z19jYThNWHBVYlRuaWJlYVE4dkVnMFnSAewBQVVfeXFMUHVvZGhYaUpkVmltQzBwdThFYXJMWGpNcWV5clhWeElGZUg1RjluMHh4RmI5al84NE93RHVaOVpndm1MNXZhUUpBaWpFMDRRUmR6R3J0VVJ4cURwUnRKMm95b2VCU2NEYzFzdjJTSXdYU0xnYWtTeVRWdUVUQTB4UnEzLU1USFNPYlZyMnE1Tnh5aTZYS3VFVF9QdVcyeE5nYmNxSU90T3pWSkhIZnRLUkFsZGlzbnJnUGZTZjNycVc1WWxfY0ExdlJwMXFnSGxsNzM4Wk1zVFp6TXFJUkNsVU9qZHNXbXA4eXlteko?oc=5"
+        },
+        {
+          "title": "흑해지역 상선 잇단 피격…해상운송 '불안'",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61487"
+        },
+        {
+          "title": "Ukraine Strikes Russian Logistics Hubs and Drone Control Centers Across Three Regions",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhjZlE5U3Jkd2NNbFBoMFd6WjJaOVh2Sm0wOGJkZzZWZjFqTGFQM0IxaFU4YTdYYmZETnNnbW1OeGl1WkNSN1NaV0pBOFV6R0ZCTEFMZlNvMXI3UV81OW9pSzRHeHY3NkQxRkEyb3c1WVAwZkRSTzN6LWJvQUNlcEZhX3I3VEJIZ1hFc2ducnBCVXR0Z0pZT2xtN2RXVVRFR2JpLXJpUTZ4OXVlTkVMMUhIQ1F4RDZ3OVY3ZXRYOGF1aVo3TlljMkJYdVo?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Dukascopy Japan Reports Nearly Four-Hour MT4 Trading Disruption",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGhfbE9Bbkd1Z2ltMFhIQlpPd0ZrS0lxbnVaZzBwcS1yM2FQMHExYUR5TVlmUFFtTFdBWnFtd0ttYU9nd2VvaDBTM2lTUDBsYVpiUzZZVlVoZnNLdk9iUXJJd2RkempsWjV2ZGw4RWIwOExBWXpiR3BEbm4tQVdzNy1rTEQwSTAwNzNfN29OaGVxSGdyZTF2WWV5YWVBYWlSaTExNQ?oc=5"
+        },
+        {
+          "title": "Japan’s LNG-backed shipping strategy raises concerns over net-zero progress",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR2dPRFRHemV3TWIxcnBiU3Y4OXpQdEhvcHAwRDFqRFBlWFZoVmlDWnljUU5nY1UtNjBYZ1VidzFyUF8xSU9RYkg4b3d2ODcyZlloNFZLVndwR1dPX2FHTHluc09kVWpkS3M3cEVWYlRWQnVsWlhYOC1EQlNpUmE3YWJIdnA5TTRJQklzNmpzSndnaTMydGhQQ2ViQzNQZ2VZWXBXUl9tb2o3bXNlZWk0R25vWEF6X1VWRElXS2tCZ1FxODN2TU16SG8xR1d1dlQ4?oc=5"
+        },
+        {
+          "title": "ANA, 국내선 항공화물 운영 전면 중단",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61499"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+          "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+        },
+        {
+          "title": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObnh2d2xZd3B0MHEySW53VDZkVHktNXlNVlJwaHh1ejl3azI5ei02eUtnTHF4NTVUVFZFZzlYNXJjVkctcUVGREtUamJYVUFSWkpjWTluYWp5ZzJPd0dKdkJSd3lWLUlkcG9maFBSUlhvUFk4MFItR2U4TU51YUtadmw4Y1FxdmZrZEF3LV9YZkE3a2dfRC1RVE1PS1VKVmdHbnZUV2VYMTBOQjVURFpPd1I0eUdnajlZaHNaaGprUzNzV0hBYzJRZUdsNGpUZkl4Z19jYThNWHBVYlRuaWJlYVE4dkVnMFnSAewBQVVfeXFMUHVvZGhYaUpkVmltQzBwdThFYXJMWGpNcWV5clhWeElGZUg1RjluMHh4RmI5al84NE93RHVaOVpndm1MNXZhUUpBaWpFMDRRUmR6R3J0VVJ4cURwUnRKMm95b2VCU2NEYzFzdjJTSXdYU0xnYWtTeVRWdUVUQTB4UnEzLU1USFNPYlZyMnE1Tnh5aTZYS3VFVF9QdVcyeE5nYmNxSU90T3pWSkhIZnRLUkFsZGlzbnJnUGZTZjNycVc1WWxfY0ExdlJwMXFnSGxsNzM4Wk1zVFp6TXFJUkNsVU9qZHNXbXA4eXlteko?oc=5"
+        },
+        {
+          "title": "Ukraine Strikes Russian Logistics Hubs and Drone Control Centers Across Three Regions",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhjZlE5U3Jkd2NNbFBoMFd6WjJaOVh2Sm0wOGJkZzZWZjFqTGFQM0IxaFU4YTdYYmZETnNnbW1OeGl1WkNSN1NaV0pBOFV6R0ZCTEFMZlNvMXI3UV81OW9pSzRHeHY3NkQxRkEyb3c1WVAwZkRSTzN6LWJvQUNlcEZhX3I3VEJIZ1hFc2ducnBCVXR0Z0pZT2xtN2RXVVRFR2JpLXJpUTZ4OXVlTkVMMUhIQ1F4RDZ3OVY3ZXRYOGF1aVo3TlljMkJYdVo?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "하파그로이드, 25척 규모 ‘New ZIM’ 설립 추진",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58404"
+        },
+        {
+          "title": "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
+          "url": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027/"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Yemen’s Civil War and the Houthis’ Growing Threat to the Bab el-Mandeb Strait",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUVSemhVWllTdkhIRXA5a1VfUlFhRHg2UDl5NVVBUGl2Qm5nbUJ6SUpIUXhnRjhuOGl0dHk2TTRxWkdQLVNBZDU5elJEY2hjdXJLemRiUzVfOHp3OVFFSE1ZQWFDTG1yYTNBZTdoOTRhLUh4eUM4RHhoLXJVUjZiQURnVDdBVGJ4UzZRd3pXZ1E2N2wyWkJIem9YZzdaQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "LNG Bunker Snapshot: Rotterdam’s LNG bunker premium narrows by $28/mt",
+          "url": "https://www.hellenicshippingnews.com/lng-bunker-snapshot-rotterdams-lng-bunker-premium-narrows-by-28-mt/"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 13,
+  "generated_at": "2026-12-16T10:50:11Z"
+}
