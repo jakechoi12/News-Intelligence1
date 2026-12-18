@@ -2,172 +2,134 @@
   "countries": [
     {
       "code": "US",
-      "count": 16,
+      "count": 23,
       "risk_level": "high",
       "articles": [
         {
-          "title": "美 노동소득 비중 '사상 최저'…\"주가 급락, 침체 뇌관 될 수도\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450098"
+          "title": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450326"
         },
         {
-          "title": "예측 플랫폼, \"비트코인, 10만달러보다 2만5천달러 먼저 간다\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450088"
+          "title": "지역 연은이 제시한 '석유 부족' 시나리오…\"근원 PCE 4% 급등\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450325"
         },
         {
-          "title": "10년 국채선물 반빅 하락…증시 강세·美 금리 참고",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450084"
+          "title": "[외환] 美 반도체주 급등·마 오퍼 우위…1,330원대로 하락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450313"
         }
       ]
     },
     {
       "code": "KR",
-      "count": 13,
+      "count": 18,
       "risk_level": "high",
       "articles": [
         {
-          "title": "이주열·이창용·신현송…한은 지방이전에 '3代 총재' 결집",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450086"
+          "title": "나스닥100 선물, 마이크론 시간외 급락에 하락…美 국채금리↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450326"
         },
         {
-          "title": "한은 부서장도 지방이전 반대 성명…\"논의 즉각 중단 요구\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450073"
+          "title": "자사주 소각이 外人 매도 부를까…삼전닉스 효과에 채권시장도 설왕설래",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450324"
         },
         {
-          "title": "“내항선원 비과세 확대 꼭 이룰 것”",
-          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334509"
-        }
-      ]
-    },
-    {
-      "code": "GB",
-      "count": 12,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "Port of Leith moves closer to commercial-scale green hydrogen and e-methanol production",
-          "url": "https://container-news.com/port-of-leith-moves-closer-to-commercial-scale-green-hydrogen-and-e-methanol-production/"
-        },
-        {
-          "title": "OPINION: Ukraine Is Going to Win the War: Here’s How",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10aS0zdnZvcVkxVFJuaE1GOU85dHJUUGtPdnBnR1pRQ25VVzZLbWtpem9Pd0N2RHAzSlBFeXlJMFFsekhPZ2trY0ZXZnRTTHM?oc=5"
-        },
-        {
-          "title": "Russian oil output faces further decline; sanctions squeeze producers",
-          "url": "https://www.hellenicshippingnews.com/russian-oil-output-faces-further-decline-sanctions-squeeze-producers/"
-        }
-      ]
-    },
-    {
-      "code": "IN",
-      "count": 8,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/drought-risks-hit-india-bank-stocks-as-nifty-s-record-bid-stalls"
-        },
-        {
-          "title": "Fresh Ship Attacks Rock UAE! Fujairah Faces New Threat As Gulf Shipping Crisis Explodes",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNmJhZEIycm96YkZCQzY4dUpWSGx1amQ3bHlzWHRrMUtXOENPOE9aU0FEZVplN0Z3SzFkU2ladDFYZmlYaXlRODR2WVNKRzNueFVzaUVDVElvdmVYVjFrM3J6LWxKZFBORDA1eThNZkdBVTVnR3R6QThUNGRRdUJSZTFFVWREdlJpWnAyQW1KdHEzTVczUkFxMlU3aWI2U3JfejNVTHk4bDAzMUtpWHpuejBGMk1WTjd1N0R6dGkyWEdEaGM3cWxvWnptRlZzWUgwUEhhTlRkcEl1dHViUVBPSlRzRDZuMEZVZlhudDROR2NIckJHeWt5VmtkONIBgAJBVV95cUxQRGsxMEY2TG5iUGg0Q3BiTFdQN2xESEdKc2ZWcTVPMTdYc1lkZFpOSGNLdWdGOTZ6Ul9VZE1QOUI4VHg2M2ZDdFZNODF4dnNCbnFMSmVlemIxaWwwekxTbkNJWi1IMHNnRTNGQm9GcVV6WmJaTC16RjN0OV9PTEVXRTNEVmt3MkZ3bmpwYW01ZG5Dd08teXJqR1c3VEsxUkwtbXo3Z2Rxb0NkRE5RNzNsdTM1OTU1QnZBeUpVN0lmajRULXlrZlhOZHdpbUVJNnFmUHFvOTFIYUNJclljVXlCbUcybHNvS0lkcUlyaVlsdi1tQVNCQnd4dGdLQTdfUEtT?oc=5"
-        },
-        {
-          "title": "BPA, 항만검수원 안전 위한 발광 안전밴드 시범 도입",
-          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324097"
+          "title": "월가 \"아시아, AI發 금융위기 위협…韓·대만 우려\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450309"
         }
       ]
     },
     {
       "code": "IR",
-      "count": 6,
+      "count": 10,
       "risk_level": "high",
       "articles": [
         {
-          "title": "Strait of Hormuz Watch: Iran Proposes Reopening Plan, Shipping Attacks Continue",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMzdGVkRCRkxtektNWVpJYUlyU2dMRFBSeVNxOVNsaHlDblpiblVTQ2d1SWotMmhUSk52YlNoalZKaGJkV1N4LUdjbXFFLVN4dk9JX1dYYnhZbHU1anY4QjBMNFF4N1JpVHNHNGUxcjk0YzRfSHFjWExic3NLTFFiVUhRVVhZaW1iZEt4eldXVFBfMnlaSmw0T1BMMnhfOGM2WmpROTF0OTZuc2t1Z1llRklEaVRwQ3FPT0tPdGo4Z052c3ZvQTMyVnRrVk9xM1JKRGJsUjhVMA?oc=5"
+          "title": "지역 연은이 제시한 '석유 부족' 시나리오…\"근원 PCE 4% 급등\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450325"
         },
         {
-          "title": "Tankers Struck Off Iraq and Near Hormuz as Iran Accelerates Attacks",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRk9RRWs1SjlRbktIdUo1Nk5TcTIxRDV5ZFprMERXYkNISjBwTHZnbFBDUEtmdUFybUlwV0M3Zk1WNTRPdF91TjZXRVBWV1RMbERhUTRUbWRORTVSc3p4VUlpeTNHT2Zfa2JxNnEydGhVNU9xUW9JTlZvRDd1OW5UZzhMRGVMMHBRV3NlVGVlXzJXcUk1QkhPY2tGSktRNl9mTUlxaVViN2F6Zw?oc=5"
+          "title": "Oil Extends Rally as Iran Steps Up Attacks on Shipping",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnJfWENLRC1GX0NpQS15S0dfWWFOeXJScy1FNWZBamZhd2lLUXcybm9HTDFER241V0M5Zlk0bTVKVGF5SndLWHJValRoY21MVVVVdXR3dHIzdGEzQWxNZERIYzd0NVloYXMzczh0emZGRy10T2xXdE1ZcTBXLV8yWDBrZ1huUHpXMWFBeW5RbmFCTDIyUDZ3a2Y5b0RINmhYVXNfNmlEOG1TLXozTkpaTmx2X0FMTmtfcEZ2akZrUmJrS2Vh?oc=5"
         },
         {
-          "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "SA",
-      "count": 6,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "Saudi-linked tanker sunk in Gulf of Aden attack, four crew missing",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmJvcWpxcGVMU0dhcE9kVEhfMEF2bXczVGVKcmg3dDZ0WTg2WUpTVUtXZTFEY0RMV0xidkFhdE5iSWcxYUF0c2pfd1VacEVrY2t4X29fZTFwRzVSaWlZdmRtNHlUNmtpVmV4YVh6VUhrQ2wybzQ4Y2RpSDcwaG9ZNlNkb2ZZZEg1Zk15aEd6T3NtWWRGLUctSzJfdS03WjlrM0tF?oc=5"
-        },
-        {
-          "title": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclZwS25jdnBQLURYOUd5QXVicjJPN0FycUR6SEJNcnRLdnpHSUktZC1heU9icXBwcFBPZHFfZFdhT3NSZVpJaXBzdzFJdW1yVnpDTXRqdW91dDdLOHhfTmZ2bzMzcThSdXpOR1p1UkxrLWNaZmxVZFRteUhFZXFfVUF6WURoX28wVzFJSG1rTUxhQ0lhTm1USUVmVHF5Mlc3RDVkQ3g4QUFRTWpCZUYzSWpYdEphcG5OSk9DZl9jcEFydw?oc=5"
-        },
-        {
-          "title": "Saudi crown prince urges G20 to secure key shipping lanes as Houthi threats mount",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc1I5ZE5XYXpuMWRDMnVvcVdmWUhNaExkc1JhUHZleTlheW1oekx2Ylo3QUpuRlBFTEtYbVpHdnBQTklZSlFNN2NhWVhaTW5aZWNHVjd1NHhKQ3lnTlN4STkyMmtoRG5rYTM2VDk4OHVqOENOM1RaY09jYUNPdnNqVjlkLXF6MWd2aEROdEJ1MXdfdDZKSjYxN3RVZUp4SWdDMmMxd25qSFZYZkVrdlFDNFlvcENXY19HaUZmTg?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "UA",
-      "count": 5,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "OPINION: Ukraine Is Going to Win the War: Here’s How",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10aS0zdnZvcVkxVFJuaE1GOU85dHJUUGtPdnBnR1pRQ25VVzZLbWtpem9Pd0N2RHAzSlBFeXlJMFFsekhPZ2trY0ZXZnRTTHM?oc=5"
-        },
-        {
-          "title": "Russian oil output faces further decline; sanctions squeeze producers",
-          "url": "https://www.hellenicshippingnews.com/russian-oil-output-faces-further-decline-sanctions-squeeze-producers/"
-        },
-        {
-          "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-          "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
-        }
-      ]
-    },
-    {
-      "code": "RU",
-      "count": 5,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "Russian oil output faces further decline; sanctions squeeze producers",
-          "url": "https://www.hellenicshippingnews.com/russian-oil-output-faces-further-decline-sanctions-squeeze-producers/"
-        },
-        {
-          "title": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObnh2d2xZd3B0MHEySW53VDZkVHktNXlNVlJwaHh1ejl3azI5ei02eUtnTHF4NTVUVFZFZzlYNXJjVkctcUVGREtUamJYVUFSWkpjWTluYWp5ZzJPd0dKdkJSd3lWLUlkcG9maFBSUlhvUFk4MFItR2U4TU51YUtadmw4Y1FxdmZrZEF3LV9YZkE3a2dfRC1RVE1PS1VKVmdHbnZUV2VYMTBOQjVURFpPd1I0eUdnajlZaHNaaGprUzNzV0hBYzJRZUdsNGpUZkl4Z19jYThNWHBVYlRuaWJlYVE4dkVnMFnSAewBQVVfeXFMUHVvZGhYaUpkVmltQzBwdThFYXJMWGpNcWV5clhWeElGZUg1RjluMHh4RmI5al84NE93RHVaOVpndm1MNXZhUUpBaWpFMDRRUmR6R3J0VVJ4cURwUnRKMm95b2VCU2NEYzFzdjJTSXdYU0xnYWtTeVRWdUVUQTB4UnEzLU1USFNPYlZyMnE1Tnh5aTZYS3VFVF9QdVcyeE5nYmNxSU90T3pWSkhIZnRLUkFsZGlzbnJnUGZTZjNycVc1WWxfY0ExdlJwMXFnSGxsNzM4Wk1zVFp6TXFJUkNsVU9qZHNXbXA4eXlteko?oc=5"
-        },
-        {
-          "title": "흑해지역 상선 잇단 피격…해상운송 '불안'",
-          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61487"
+          "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+          "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
         }
       ]
     },
     {
       "code": "CN",
-      "count": 4,
-      "risk_level": "medium",
+      "count": 10,
+      "risk_level": "high",
       "articles": [
         {
-          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+          "title": "\"AI는 축복이자 저주\"…2027년 세계 경제의 위험은",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450285"
         },
         {
-          "title": "Middle East gas disruptions and tight seaborne supply lift coal prices",
-          "url": "https://www.hellenicshippingnews.com/middle-east-gas-disruptions-and-tight-seaborne-supply-lift-coal-prices/"
+          "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+          "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories"
         },
         {
-          "title": "Nvidia to halt China AI chip shipments?",
-          "url": "https://aircargoweek.com/nvidia-to-halt-china-ai-chip-shipments/"
+          "title": "DW News. . Is the end of dollar-based oil trade imminent? For decades, the petrodollar has helped the US reinforce its position as the world's economic superpower. But years of trade wars with the US and the crisis in the Strait of Hormuz have raised questions about its future. China and its non-western allies are taking note – and taking advantage. Beijing is expanding the use of the petroyuan, developing a payment system that parallels that of the petrodollar – and might even be more attractive to oil buyers. In this latest Dominomics, we look at what an increase in petroyuan trades could mean for China and how a decline of the petrodollar could affect the US economy and financial influence. #dwbusiness #dominomics",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMjdPM3owcnBmNzh1alZacU5sZ2lmcTRhMkdGMFJpdjZsTnA1VU5CcE5TcjVKQmNXdnhzN0VadzM5dG1QNG14cXAwVW1pQWdaN2FOR1RTMmE4WmVwNmVTOURpZmFsYVVra1ByZzNUVFZ1MHlHRnF3aXVsVENaN210M0kyT2UxWE54cHFVLTc0bmk4VGhCQ3BScjVUbXVUTF91ZFlUdVYyYlBxaEZwelpzSTVKSnE1cVpyWjdCV0tSaVV0R19NTS1KRF90dlh3T0dacWJXOVpjUXVBT1U1ZFlfU2RnUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "어피닛, 인도 계열사 현지서 '365억' 규모 첫 상장 채권 발행",
+          "url": "https://www.mt.co.kr/future/2026/12/18/2026121808544423738"
+        },
+        {
+          "title": "\"오늘 한은 이전하면 내일은 금리도 마음대로\"…팀·부장급도 집단반발",
+          "url": "https://www.mt.co.kr/economy/2026/12/18/2026121810070417667"
+        },
+        {
+          "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+          "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Airlines cannot buy fuel that does not exist",
+          "url": "https://aircargoweek.com/airlines-cannot-buy-fuel-that-does-not-exist/"
+        },
+        {
+          "title": "Airlines face SAF premium as direct procurement comes under scrutiny",
+          "url": "https://aircargoweek.com/airlines-face-saf-premium-procurement-scrutiny/"
+        },
+        {
+          "title": "BYD warns of hit from higher UK tariffs on Chinese EVs",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qMTN1R2ZlUWltMTNKR2tRcW52RVNSN09MU1MxSUdJWGlCdFp2d0RxQ21kWGxaX1NvX2E5SmhQM195bXhQRjBXbXRtWWFUU2pkN1BaRTU0cERGOHh3OEpjODIyZks0SElSbGdzZTJDQkFlWjV4TEVJVEtn?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "GEODIS and sennder launch electric freight corridor between Belgium and Germany",
+          "url": "https://container-news.com/geodis-and-sennder-launch-electric-freight-corridor-between-belgium-and-germany/"
+        },
+        {
+          "title": "ZIM union chief warns sale to German carrier could weaken Israel’s maritime independence",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TdHVlOHA1OS1sV2hxeTY1RlVuWHFQV29PWmt5dm9EQjUya2N6Mm13MElPZ0pUMG16ZENNbmFRTEVBQ3RZX2NLUjJDcmR1bHh2ZEZXdEhsd3RkUQ?oc=5"
+        },
+        {
+          "title": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency",
+          "url": "https://www.freightwaves.com/news/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-files-for-insolvency"
         }
       ]
     },
@@ -177,8 +139,8 @@
       "risk_level": "medium",
       "articles": [
         {
-          "title": "Japan’s 20-Year Bond Sale Sees Weaker Demand on Lower Yields",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-20-year-bond-sale-demand-weaker-than-12-month-average"
+          "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs"
         },
         {
           "title": "Dukascopy Japan Reports Nearly Four-Hour MT4 Trading Disruption",
@@ -191,17 +153,77 @@
       ]
     },
     {
-      "code": "YE",
+      "code": "SA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Houthi Threats Cut Ships Waiting Off Jeddah Port by 40%, but the Port Keeps Working",
+          "url": "https://www.hellenicshippingnews.com/houthi-threats-cut-ships-waiting-off-jeddah-port-by-40-but-the-port-keeps-working/"
+        },
+        {
+          "title": "Saudi-linked tanker sunk in Gulf of Aden attack, four crew missing",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmJvcWpxcGVMU0dhcE9kVEhfMEF2bXczVGVKcmg3dDZ0WTg2WUpTVUtXZTFEY0RMV0xidkFhdE5iSWcxYUF0c2pfd1VacEVrY2t4X29fZTFwRzVSaWlZdmRtNHlUNmtpVmV4YVh6VUhrQ2wybzQ4Y2RpSDcwaG9ZNlNkb2ZZZEg1Zk15aEd6T3NtWWRGLUctSzJfdS03WjlrM0tF?oc=5"
+        },
+        {
+          "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "EU reiterates goal to halt all Russian oil imports by end-2027",
+          "url": "https://www.hellenicshippingnews.com/eu-reiterates-goal-to-halt-all-russian-oil-imports-by-end-2027/"
+        },
+        {
+          "title": "Flying the Slim Corridor: The Cost of Rerouting Cargo Around Closed Airspace",
+          "url": "https://aircargoweek.com/cost-of-rerouting-cargo-closed-airspace/"
+        },
+        {
+          "title": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObnh2d2xZd3B0MHEySW53VDZkVHktNXlNVlJwaHh1ejl3azI5ei02eUtnTHF4NTVUVFZFZzlYNXJjVkctcUVGREtUamJYVUFSWkpjWTluYWp5ZzJPd0dKdkJSd3lWLUlkcG9maFBSUlhvUFk4MFItR2U4TU51YUtadmw4Y1FxdmZrZEF3LV9YZkE3a2dfRC1RVE1PS1VKVmdHbnZUV2VYMTBOQjVURFpPd1I0eUdnajlZaHNaaGprUzNzV0hBYzJRZUdsNGpUZkl4Z19jYThNWHBVYlRuaWJlYVE4dkVnMFnSAewBQVVfeXFMUHVvZGhYaUpkVmltQzBwdThFYXJMWGpNcWV5clhWeElGZUg1RjluMHh4RmI5al84NE93RHVaOVpndm1MNXZhUUpBaWpFMDRRUmR6R3J0VVJ4cURwUnRKMm95b2VCU2NEYzFzdjJTSXdYU0xnYWtTeVRWdUVUQTB4UnEzLU1USFNPYlZyMnE1Tnh5aTZYS3VFVF9QdVcyeE5nYmNxSU90T3pWSkhIZnRLUkFsZGlzbnJnUGZTZjNycVc1WWxfY0ExdlJwMXFnSGxsNzM4Wk1zVFp6TXFJUkNsVU9qZHNXbXA4eXlteko?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "UA",
       "count": 2,
       "risk_level": "medium",
       "articles": [
         {
-          "title": "Indian Onion Exports to the Gulf Face Shipping Delays and Rising Competition from Yemen",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUHF1eGxleGxHMm52SmlRellFUnVieHR6NFVPaC1pc2tqSnFITDlRemNsUk4yWmJuMHZ4a3pabDFaZzZIcTc5SmdOWUZaNjQ1U18tQlktQVZjS2lxQ3hSaFk0cnJNX0xEV2J5QWpmTXZwTWZwdXRrX0E3dzNERmtPRXlwMWNBMGY4My1KR09kaFZkY0V5VFhwNzdqWmY2UEtibFdobjJQRF9UekpTRkpUaGJncmdHNlM0YjZ1RXNRMWo1cWZPMDBmcDNsaC00WVZrbEE?oc=5"
+          "title": "OPINION: Ukraine Is Going to Win the War: Here’s How",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10aS0zdnZvcVkxVFJuaE1GOU85dHJUUGtPdnBnR1pRQ25VVzZLbWtpem9Pd0N2RHAzSlBFeXlJMFFsekhPZ2trY0ZXZnRTTHM?oc=5"
         },
         {
-          "title": "Yemen’s Civil War and the Houthis’ Growing Threat to the Bab el-Mandeb Strait",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUVSemhVWllTdkhIRXA5a1VfUlFhRHg2UDl5NVVBUGl2Qm5nbUJ6SUpIUXhnRjhuOGl0dHk2TTRxWkdQLVNBZDU5elJEY2hjdXJLemRiUzVfOHp3OVFFSE1ZQWFDTG1yYTNBZTdoOTRhLUh4eUM4RHhoLXJVUjZiQURnVDdBVGJ4UzZRd3pXZ1E2N2wyWkJIem9YZzdaQQ?oc=5"
+          "title": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObnh2d2xZd3B0MHEySW53VDZkVHktNXlNVlJwaHh1ejl3azI5ei02eUtnTHF4NTVUVFZFZzlYNXJjVkctcUVGREtUamJYVUFSWkpjWTluYWp5ZzJPd0dKdkJSd3lWLUlkcG9maFBSUlhvUFk4MFItR2U4TU51YUtadmw4Y1FxdmZrZEF3LV9YZkE3a2dfRC1RVE1PS1VKVmdHbnZUV2VYMTBOQjVURFpPd1I0eUdnajlZaHNaaGprUzNzV0hBYzJRZUdsNGpUZkl4Z19jYThNWHBVYlRuaWJlYVE4dkVnMFnSAewBQVVfeXFMUHVvZGhYaUpkVmltQzBwdThFYXJMWGpNcWV5clhWeElGZUg1RjluMHh4RmI5al84NE93RHVaOVpndm1MNXZhUUpBaWpFMDRRUmR6R3J0VVJ4cURwUnRKMm95b2VCU2NEYzFzdjJTSXdYU0xnYWtTeVRWdUVUQTB4UnEzLU1USFNPYlZyMnE1Tnh5aTZYS3VFVF9QdVcyeE5nYmNxSU90T3pWSkhIZnRLUkFsZGlzbnJnUGZTZjNycVc1WWxfY0ExdlJwMXFnSGxsNzM4Wk1zVFp6TXFJUkNsVU9qZHNXbXA4eXlteko?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "월가 \"아시아, AI發 금융위기 위협…韓·대만 우려\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450309"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "U.S. and Vietnam Announce Substantially Concluded Trade Agreement; TPEB Spot Rates Fall About 18% Since Mid-November",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUDZ4SUtleW5KN3VybS1sdWtUZldPdmxPXzd2UGFPTVdSdER6RjJnODVia3Q4aTJNTXktQml6YW1jRXZCZXVRT2pFZ29nM182VWdCdWx3M2M1WWxwcTRENTAyUEVVZmRKNV9QNXhpTk9kaTI5b1o0Q2JTb3lJMy1ZR3RsV0FtbjUzbkc3U2RuTi04VlhWOHpaWWFDd1V1T1lLaVpsVkxBZ1lSWU5xTzBKdE5GNE1GZ2tMNHV2LUtUbm1wRjBIX29XVGxtMzJwdXFIZUNmNkV3QXlOZTdB?oc=5"
         }
       ]
     },
@@ -217,28 +239,17 @@
       ]
     },
     {
-      "code": "FR",
+      "code": "YE",
       "count": 1,
       "risk_level": "low",
       "articles": [
         {
-          "title": "Small parcel tax the death warrant for French cargo airport",
-          "url": "https://theloadstar.com/small-parcel-tax-the-death-warrant-for-french-cargo-airport/"
-        }
-      ]
-    },
-    {
-      "code": "DE",
-      "count": 1,
-      "risk_level": "low",
-      "articles": [
-        {
-          "title": "하파그로이드, 25척 규모 ‘New ZIM’ 설립 추진",
-          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58404"
+          "title": "Yemen’s Civil War and the Houthis’ Growing Threat to the Bab el-Mandeb Strait",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUVSemhVWllTdkhIRXA5a1VfUlFhRHg2UDl5NVVBUGl2Qm5nbUJ6SUpIUXhnRjhuOGl0dHk2TTRxWkdQLVNBZDU5elJEY2hjdXJLemRiUzVfOHp3OVFFSE1ZQWFDTG1yYTNBZTdoOTRhLUh4eUM4RHhoLXJVUjZiQURnVDdBVGJ4UzZRd3pXZ1E2N2wyWkJIem9YZzdaQQ?oc=5"
         }
       ]
     }
   ],
-  "total_crisis_countries": 14,
-  "generated_at": "2026-12-17T04:15:37Z"
+  "total_crisis_countries": 15,
+  "generated_at": "2026-12-18T03:36:10Z"
 }
