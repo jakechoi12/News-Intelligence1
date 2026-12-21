@@ -1,0 +1,270 @@
+{
+  "countries": [
+    {
+      "code": "SA",
+      "count": 16,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Houthis strike Saudi gas facility, threaten ports",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmlrZUxzdWY5Nk16M2JVNzY1ZXduSG9VNE0tTjM2WV9tN21MdUlwMnZZUnNLN0pNNzlvWEJsQWgxam1QTVJTREVWVlFXQlJ6azJ6QnBKVGlqRUlyd2d2Vmh0OUlaT0FZY2RnWFhpMkNYS3RSbTFGbWwtUkFwVEpsZTdOMHh1a1ZoOXdWSkZn0gGWAUFVX3lxTE04SE56Vy1jSF9URDFtMC1CRUJMVUhhY1RUTWZ3d0dPRWUxVDRoRUE4SGNNdjluRllwZWkxNjAzSzhJSWtSSWxtWmVrVU5GcE5ZUVVUY0VLZ1BpYVRoV1RmdTBRUGpfZklvR25zYkFBWjM2NFZOekNjZDJpNzBqS0dCZUU4cW9LZzhNWm5WNDhGZ2RGMVltQQ?oc=5"
+        },
+        {
+          "title": "Latest Oil Market News and Analysis for Dec. 21",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21"
+        },
+        {
+          "title": "Houthis strike Saudi Arabia's industrial port",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUlxeHh1bHZxeUdQY1Q3RTBVSFhIQTFuSE80Z1pKZ19NRHUxRUZCRXo4am80NGoydUNyRU12MTBGMFFqVVBseUUtZVFYZVdEN2hIdFlUb3lGNXNMWm4wcGZEM3lXTTVQVlVfWEwwMU84N25nQ1psZjNBSXVMRTRnLWRIbDN5MFpfbXU4NUJIR0hNRmFL?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 15,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[2027년 글로벌 원자재 전망] 공급 과잉에 유가 하락…金 장기적 반등 기대",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450609"
+        },
+        {
+          "title": "BCA \"연준, 1~2차례 인상 뒤 정책 전환…장기 금리 하락\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450605"
+        },
+        {
+          "title": "국채선물 하락 출발…美증시 산타랠리 속 코스피 주시",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450596"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 15,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "인천해사고·KR, 해기교육 협력 업무협약",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58438"
+        },
+        {
+          "title": "KIC, 재난·재해 구호금 1억원 사전 기탁…이재민 신속 지원",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450585"
+        },
+        {
+          "title": "조정희 KMI원장-융합적 접근방식으로 해운·물류 연구",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58435"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "앤트로픽은 돈 몰리는데…오픈AI는 투자도 대출도 '난항'",
+          "url": "https://www.mt.co.kr/world/2026/12/21/2026122110502975236"
+        },
+        {
+          "title": "US-Iran war: Two vessels struck in Strait of Hormuz, UKMTO says",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSGhOeVpIdy1KellwSXpKTmdOSGRLUExmSDJOaHRTSHNJbC1USF9Gb254N29DXzV4cklGcGx6TE9qdFJaNTEzVXJnV2NMWGFkdFVyUENDWEVpVndoWHlKNzhGWTNuY2hXUkRJQy05TVVvakxJZVdPdi1KU1VLams0cUp1VXlNcFYyanJCdXZQdmdfX3NlY0ZXbGhmSEJ0RFVCOGE0UFZ3ZjhCbFM5VENpcmNmWlU3U254SVNqSnExNlg1N3RuVVV2SXJJNVVYcHJiUjBHelRacWpiVXByRXfSAeMBQVVfeXFMUF9DdHI0X1FBTDY3QkVTd2g1em5pSW0yX1JiOEgzUXZZV3c1OXBGVTVubFlLcE41aFMyU2ZRR2FHc0JVREFJMXp6YjhuNDBvb0NSY1pDbXRHeVYwc2xPMVVnU05iZmJ1SEp3aU5iQ09ucm9yX1JDZ1JfY3ppQk9NNms0R0QtNTlBcy16Z3lwVXJUX2M4Wm9BU2hYTENNVUZ5WXBkSWM5QWhyMjJtYWVBRkJ2VlJvb0JLaVkzR3NPRjU1ejlKUm5fSXpsSzRnaHI2a000OGhHYnQyMVZvSmlKa2F5ajA?oc=5"
+        },
+        {
+          "title": "Middle Eastern shipping faces a crisis! Iran escalates attacks, pushing Brent crude above $90 per barrel.",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlRjTFQ0eDNGWklBNEZNZmpYcFNVRVFMRVYzY0JFcHBjckhnblZOa2c2VHV4cFltS1lpd2JQbDQ4VmhuT0FQSTJ6Yng1Nm9rVkdkM3FzS1MxRnVNa01DZ1o3S1lEZlJxMzR2Zmc0UjRQTldIbEp6MTVDZ2x3S182blJjSVJYcFNyRmxIRDNVakc3ZFV2dkZXZTZhVXhEQmNGMC1kVjl1by00bFVNM1U1N3NuZw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        },
+        {
+          "title": "하루 15시간 운전해도 월 100만원…中 차량호출 기사의 눈물",
+          "url": "https://www.mt.co.kr/world/2026/12/21/2026122107485812169"
+        },
+        {
+          "title": "이성 문제로 다투다 흉기난동 '전치 4주'...10대 중국인 '집행유예'",
+          "url": "https://www.mt.co.kr/society/2026/12/21/2026122110434022546"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "러시아에 우크라 절반 내주고 EU 와해…2040년 유럽의 미래?",
+          "url": "https://www.mt.co.kr/world/2026/12/21/2026122110540067836"
+        },
+        {
+          "title": "US-Iran war: Two vessels struck in Strait of Hormuz, UKMTO says",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSGhOeVpIdy1KellwSXpKTmdOSGRLUExmSDJOaHRTSHNJbC1USF9Gb254N29DXzV4cklGcGx6TE9qdFJaNTEzVXJnV2NMWGFkdFVyUENDWEVpVndoWHlKNzhGWTNuY2hXUkRJQy05TVVvakxJZVdPdi1KU1VLams0cUp1VXlNcFYyanJCdXZQdmdfX3NlY0ZXbGhmSEJ0RFVCOGE0UFZ3ZjhCbFM5VENpcmNmWlU3U254SVNqSnExNlg1N3RuVVV2SXJJNVVYcHJiUjBHelRacWpiVXByRXfSAeMBQVVfeXFMUF9DdHI0X1FBTDY3QkVTd2g1em5pSW0yX1JiOEgzUXZZV3c1OXBGVTVubFlLcE41aFMyU2ZRR2FHc0JVREFJMXp6YjhuNDBvb0NSY1pDbXRHeVYwc2xPMVVnU05iZmJ1SEp3aU5iQ09ucm9yX1JDZ1JfY3ppQk9NNms0R0QtNTlBcy16Z3lwVXJUX2M4Wm9BU2hYTENNVUZ5WXBkSWM5QWhyMjJtYWVBRkJ2VlJvb0JLaVkzR3NPRjU1ejlKUm5fSXpsSzRnaHI2a000OGhHYnQyMVZvSmlKa2F5ajA?oc=5"
+        },
+        {
+          "title": "UKMTO reports projectile strike on bulk carrier in Strait of Hormuz, fire breaks out",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYzFOZVlTSnNNMG9kYV9oWHEzakhyczNLdzhIbjhFZnRGVDFrTmcwRkhFU3NCUUlpdHMyd1EzVE1yUjZ0N2VwUEhyRFhTZzFLRnc1NWNJYWhZVW81RkR4aGJTdFpWTWJoa3Q0cHp1UUtSSGtvdFdpWUpkdnRibUoydllRS01OZEpPVWxJdnRYMG1HWUNGZGhYaWNJeWMxRldmc2lGNUhSblZQbFNYTVRpd3BIVlRvRUJTUTVOem9xbE0xYV82ZXfSAdgBQVVfeXFMUHhqa0hGUExjOTREdTF3VXROME5uaVdxVjV2UndpbzBxSDFrMmNkYkdlclpmOS15Z2k1dThTUVROa2w4bGxaMXZWcWNQN25Pa3F6ZFpyYVdpNGw0bFJ4a3g2aVhXeXhnV2tUMDEwd0dPZVZyWVM2YW9CcHh1VkxIVlZ5cGs1UUtkMHBqNnpyMmpwV25NVkhlWHA1SjZ2WFRnM0ZIQWZKczJwdERXV240OS1nMTRDRkUwTmtnRFNYRTNpX3JGZ005R19zN0gtcXFlNnV5WGxSX1Z4?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "40 Indian seafarers safe after tanker attacks near Iraq and in Red Sea as maritime threats grow",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOV9rejNSRDNkZHdmZHZyeW1UNzBxWmgyNmNvS1BkN2s4NlVtZXpJNmNaazQ0SUtONzBwUGdNaGNzWlpSZXBGR0VxTFYzWlJzU05ZWkUyYUZzSUNnTVB1ZFRLWFdwNEtRbUJPMjJISjBhenBNRlBDQVljZmN2SUhtd2RkYTV3VnJEdEplVDJwelFvdzN5OE1OdGFkVHNoMTJTYm1tWExyQktsN0NGT1pkN1dtd2xONmNSWjNQVThvX04wbm13MlhBWQ?oc=5"
+        },
+        {
+          "title": "40 Indian seafarers safe after Iraq, Red Sea attacks",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVHVZUm1DVi1fMFJCVlJ0Z3dNcU9FbDhWbEFYV0NBOGpLRW5pck9ySmozNksyVi02VHZ0dmpIdWpCNWJrS3FDekpvU2d4aEIxRzNFZllWVnFrOW50eGV1Q1U0OVlVbUppQno5eVZCOElRWENHNE4wckVpREtwYUhKclV1S3kyTm9NS05MSXZsY3VhN0pOWU8xYzJpZlBuZVBqVWVHbHJFUFBhYy1CRXk2Y0xCTWg4cVhCalg3a2xNb1hhcV93cFpjUG53cWtIeng3?oc=5"
+        },
+        {
+          "title": "21 Indian seafarers safe after Iraq drone attack, 19 after Red Sea tanker hit; series of incidents raise concern",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT1JwTVgwZzdDcVlhM1ViRFhpUEo0b0tBNWdqYTY0aklfaTVZQk9hY3JoWXJkVVdRZERZZWcxek9RTkwwaVRqRWplNGVmTW9RaWlIdzMxM05OaTVOQ1B4dl9ibHIzUE1mZldWMjVnSzA4bU83YUlEWFZBcXJUbmJVRG02aHdsYnQ3UlYzUTl0U1ZOcGFWSjE0eWhEN09MOXZBdF9QTXcyZ2dNQXFodjI3SVlrSGJZLTBDUHJqazRuZFR3YjFYY0pMd1RGa183a2I1aWJoSERiRTQ1Qkh1a2Y2Y0ItN3NoSWNiYXhKMmFqdHNMNTTSAYACQVVfeXFMUEhRdE5CX1NIWkdGX2lTcjZYS1FlSzlDd2RoMFI1VFdrRkpXZDRIYllISEVVZHp0MkQ0MlJQMGJhY1FrekhOMlBFc1ZNWUc1LVFDeFZBMEJqTFJoS3F2ZmdvZXRKT0syUXZXelhiTjVTMHQ5c0p6TFRRdGxmbU5kZ3dlN1BPM29oOXUzT0tHOXYwekZTQ2lLQWtCRzJwRGxhTDZsd3ZjS1YzbXpIUE5fdm9OSWZBVzBONjN3RHdoN1o3eEtGdjBLaFJ3YWJESm4tcWpoX3ZQeGhSdnhxd3RyNkExeGJBeTlndFM1OENEenZvSkZMV0FRSzZIM0JWbmdlLQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "러시아에 우크라 절반 내주고 EU 와해…2040년 유럽의 미래?",
+          "url": "https://www.mt.co.kr/world/2026/12/21/2026122110540067836"
+        },
+        {
+          "title": "Russian Crude Exports Surge as Gulf Shipments Collapse, Reshaping Global Trade Flows",
+          "url": "https://www.hellenicshippingnews.com/russian-crude-exports-surge-as-gulf-shipments-collapse-reshaping-global-trade-flows/"
+        },
+        {
+          "title": "Russian forces strike port and energy infrastructure in Mykolaiv region overnight",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObVlxamZQRWl1NExsdW11QnBBRTAwenBRdVIyaElVZ0NMLVNpUjcwQVRYMk96WGNrMkhVZkdwN3l3RjYzUVQ2VUo4S21aUDFSQldDWFdNcVlLQUUzMG1fR2tRRlc0Q19oV2t1Um1qekxZdkJ3eW5CYWFFTUhsR0d4SHF6eE1nclFXNUJ6bEwzeVBRYUFnUkRxS3U3OVNmbW5xNU9aSk41cU5nWlcyc20xNUVYeUhjUk84N04zSm1sLUw2aUU2M0t6QkdGUdIB0AFBVV95cUxPMkswaEpicTZJSGF4dmdYQURjdW9MaDdSckUtQWJFbktnYnA0RC0tMV9wOTlZcFpnRktwdFphTlU1c3U1RkFHWUFUMGpJazd5MXpVMlRFd3l2WUZVM3IzbXpBX1JpbXdUeE5ZblRCVHRXYkh2UElDSzZYV0NsR09TWTBCS3dfd2gtS1dOejdCaGVvckpuYWdRVXA4VDY2TWlFVnN6amZ1dW5yVENUcWZJU1l4SzNNSWg3Y01TaUI5dXhLLUtUNTg4d1NzeTQ0SUdC?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Wheat Prices Fall in Ukraine and France, 19 Dec 2026: EUR 0.105/kg FOB",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUy1UdXY4NktEZFFyMFJDRFhua1pSd1NXOVVXT3c0TTdJalZIQWc4bTdQNk5CUURhTzAwdWgwVHBMd2JrYmZaLWZLSjRWS2tXVktfRUt5Umk2cFd6ajdjWHZRREZGRTJXNlJ1bHZ3NXVJcUlsSlJSTVJ2ZXMtOFljZG5zalFmWU9KZWlGaXYxRGsxQ1k?oc=5"
+        },
+        {
+          "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXZnU2FxV0dBQUR6MDZiZmxqQ2owZEpWMDNoWWR2S1VkNm1WOEtaVFVZUWdTWFJwRU9aY1BMOXpEbmRGckd5c1ozZWJ6N0sycmI1RFozQzJ1UWwwMmthRzhPS0VzY29vMndMaVVLRW5iZ3YtZWh5dGxKaURDendaVTd4SE9majhIWEhtb1NNOHIzZzDSAZMBQVVfeXFMTmdIRnFaYUdZdUNyVmp3VXhGcmlRYjhUWW1Vc3ZXMDk1V3IwWnpRVVpIVVloNEtWWi1zOXlLUGZVWFI2U1N0YW1hRnJDY0dMZDRnV3ZrbDJGOHMzVzZmUkVxSDVoZ1E1b2RuLWljb0lLRHREblRSeXBnYVcwUjVLN3FBLTc2MFF3clNCMzVKVGxLT2xV?oc=5"
+        },
+        {
+          "title": "EU hits Russia with more trade sanctions, but hauliers have concerns",
+          "url": "https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        },
+        {
+          "title": "'점점 물오른다!' 2경기 연속 공격P 양현준 향해 현지 호평 \"또 강력한 활약, 수비 괴롭혔다\"... 셀틱, 에버딘 3-0 완파",
+          "url": "https://www.mt.co.kr/sports/2026/12/21/2026122111092898553"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        },
+        {
+          "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXZnU2FxV0dBQUR6MDZiZmxqQ2owZEpWMDNoWWR2S1VkNm1WOEtaVFVZUWdTWFJwRU9aY1BMOXpEbmRGckd5c1ozZWJ6N0sycmI1RFozQzJ1UWwwMmthRzhPS0VzY29vMndMaVVLRW5iZ3YtZWh5dGxKaURDendaVTd4SE9majhIWEhtb1NNOHIzZzDSAZMBQVVfeXFMTmdIRnFaYUdZdUNyVmp3VXhGcmlRYjhUWW1Vc3ZXMDk1V3IwWnpRVVpIVVloNEtWWi1zOXlLUGZVWFI2U1N0YW1hRnJDY0dMZDRnV3ZrbDJGOHMzVzZmUkVxSDVoZ1E1b2RuLWljb0lLRHREblRSeXBnYVcwUjVLN3FBLTc2MFF3clNCMzVKVGxLT2xV?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "\"프랑스 파리 갔다가 봉변?\" 관광객 발길 뚝...\"호텔 반값\" 할인 경쟁",
+          "url": "https://www.mt.co.kr/world/2026/12/21/2026122110221282696"
+        },
+        {
+          "title": "Wheat Prices Fall in Ukraine and France, 19 Dec 2026: EUR 0.105/kg FOB",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUy1UdXY4NktEZFFyMFJDRFhua1pSd1NXOVVXT3c0TTdJalZIQWc4bTdQNk5CUURhTzAwdWgwVHBMd2JrYmZaLWZLSjRWS2tXVktfRUt5Umk2cFd6ajdjWHZRREZGRTJXNlJ1bHZ3NXVJcUlsSlJSTVJ2ZXMtOFljZG5zalFmWU9KZWlGaXYxRGsxQ1k?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Xinhua News | Houthis threaten to target all Saudi Red Sea ports in response to attack on Yemeni port",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndDVOTk91LWV6X0pQdlNsMGs4LUJKM1MtZFpYOHRMUEg3eHREdlB4QWEtbXJPdlpLSWE1cXNYT1A3bHlGeXRlOEx5QkI1SGJMUEk4QUpWV0pjMWw4cXl4YWk1a29jRnoxdFoyd0ZwckhHVTVJYWFqV1FFN1E?oc=5"
+        },
+        {
+          "title": "Conflict in Yemen and the Red Sea | Global Conflict Tracker",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wLVlLT0hRb1JoS2NYWXdlLWtBdlJHVjBfUFMzLW04cU9ENTE3VVlwUW5IdHRqdDhfTmFqZ1FiRnBRcDU3a3NUajF4Ny1Wb1UxN2lqR091Q1BETVNSZm5maTVEeGhLM3VySUZuRVc5Yw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Vietnam Seeks to Delay $13 Billion Long Thanh Airport to October 2027",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/vietnam-seeks-to-delay-13-billion-long-thanh-airport-to-october-2027"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Nvidia customer Megaspeed could face further action in Singapore",
+          "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 16,
+  "generated_at": "2026-12-21T03:34:36Z"
+}
