@@ -1,19 +1,19 @@
 {
-  "executed_at_utc": "2026-12-21T03:34:50Z",
-  "executed_at_kst": "2026-12-21T12:34:50+09:00",
-  "total_collected": 650,
-  "kr_count": 243,
-  "global_count": 407,
-  "crisis_count": 122,
+  "executed_at_utc": "2026-12-22T05:09:23Z",
+  "executed_at_kst": "2026-12-22T14:09:23+09:00",
+  "total_collected": 783,
+  "kr_count": 266,
+  "global_count": 517,
+  "crisis_count": 137,
   "categories": {
-    "Crisis": 112,
-    "Ocean": 235,
-    "Economy": 46,
+    "Ocean": 303,
+    "Crisis": 132,
     "Inland": 29,
-    "ETC": 217,
-    "Air": 11
+    "ETC": 220,
+    "Air": 28,
+    "Economy": 71
   },
-  "duration_seconds": 270.53,
+  "duration_seconds": 279.25,
   "success": true,
   "errors": []
 }
