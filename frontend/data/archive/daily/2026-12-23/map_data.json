@@ -1,0 +1,251 @@
+{
+  "countries": [
+    {
+      "code": "SA",
+      "count": 19,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Explainer: Saudi ports under new operational status",
+          "url": "https://container-news.com/explainer-saudi-ports-under-new-operational-status/"
+        },
+        {
+          "title": "Saudi Port threat puts Red Sea Shipping Costs in Focus",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVVFSndGd20wSmdDSm5zRFVtZ1VrV3JUdGRaU3Flc1FpTVdhMkRkVG1tMzR2U3Vtenpld1RGTlJXOGQyaWxnb1ZaOGdhM3lHZHlJRzQ3VU4tWUFpMXNaTEUxS2hGTDZOUFpVSF9yVURrZmRMT2ZmaTZqaVpUQ3Vpbko1N2dWdlEzR2Y4SDBDeEFpbDVPMXR1V0NvMWQtQ045OVBIa3MxTERxcGtF?oc=5"
+        },
+        {
+          "title": "Pinoy seafarer killed in Saudi port strike",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVBuamQ1VTFUUkhrUF9aNzZxS1BwTW9nMjFhVEltVm1SY2U2S21FRHA0TVRVR0hmT1g0ZERHa2JHU2VTNU96dWNpNDZBd1E4NGVfWnJxYmRKUTN0VFJJR1E2VFRKbk5CeWZleHY4QjFaYTRUZTNIQ2tpbEFISDVQTTl5RjREZWZUNlJIYUNtZXctb1lB0gGbAUFVX3lxTE42VjJqMGNmMlI1aTBPek5XNVhUMGZHS0lONXVrWVMxUm5DMG91ZG1xZXVUOVNUVmhaTXRQODdobG5hQWJiRmd3VEJRQ3F1aC1yWjhyelVjTHExaHE3SGxiOWRNODNnUTdzbU5kRTdRQnlfNGVjM0psMndPaXBUY0pUcTNrQWRpOG1XV0J5dWVnRU5GOHQ3R2NrWjlB?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 18,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[한은 금안보고서] \"금리 100bp 오르면 생보사 킥스 14.7%p 하락\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451018"
+        },
+        {
+          "title": "[한은 금안보고서] \"금리 75bp 오르면 수도권 집값 11.3%↓\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451015"
+        },
+        {
+          "title": "[한은 금안보고서] AI 사이버 공격, 금융권 동시다발 타격 우려",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451016"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "美 빅테크 회사채 쏠림 경고…신흥국 채권이 대안 될까",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451040"
+        },
+        {
+          "title": "日 증시, 美 반도체주 급락에 하락 개장",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451029"
+        },
+        {
+          "title": "亞도 AI 사이버 공격 쏟아지지만…\"기업 대응 더뎌\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451011"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 12,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "골드만삭스 \"국제유가, 단기적으로 오를 위험 더 커져\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451043"
+        },
+        {
+          "title": "Trump says 'no immediate plan' for new military action against Iran",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+        },
+        {
+          "title": "Latest Oil Market News and Analysis for Dec. 23",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "日 증시, 美 반도체주 급락에 하락 개장",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451029"
+        },
+        {
+          "title": "[뉴스프레소] 뉴욕증시, 반도체 수출 규제에 일제히 하락…엔비디아 강등 쇼크",
+          "url": "https://www.mt.co.kr/world/2026/12/23/2026122311287013727"
+        },
+        {
+          "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zaHZrYk04MkttY0Q5LVZlcWJrSHhDcTliZUFVVmhndjRjVkpvTGFIcHBKZ2ZnQXdJRU5rSmIyb2Z3UlpxTkpSSEx2TmZlQVZaWFEtVjlnQVZxUHRqbVNSbkpfVGt2YWd2OGhPZjRsaHPSAXZBVV95cUxPa0dVcFljR1RXc3B0UTAzeUxZTGNta2h5N19JQzMySlV1MGx2UkdHaTRYUlJTN1dZYzNUNW9vSzZMX2NjaFc0Slk1VUY2UFlGb1poVU5ydzZGdnZYREJfaTJSdmE4R1lWRng3clRTcE1paDhKeEhR?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Saudi Port threat puts Red Sea Shipping Costs in Focus",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVVFSndGd20wSmdDSm5zRFVtZ1VrV3JUdGRaU3Flc1FpTVdhMkRkVG1tMzR2U3Vtenpld1RGTlJXOGQyaWxnb1ZaOGdhM3lHZHlJRzQ3VU4tWUFpMXNaTEUxS2hGTDZOUFpVSF9yVURrZmRMT2ZmaTZqaVpUQ3Vpbko1N2dWdlEzR2Y4SDBDeEFpbDVPMXR1V0NvMWQtQ045OVBIa3MxTERxcGtF?oc=5"
+        },
+        {
+          "title": "How West Asia's Shipping Crisis Forced A Rerouting Of India's Trade In 2026",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3FmRnRUdFRMTXpVUXFha0h4UXI2VzR3V0wzenNieFBWcUUzenFFSVp4Q1ctdXJRazlINzNZUWlOcEhGNEt4STMtdTZyTkZCMkFmc2lySFNOREpRUFA3eHZDdFNTcTRkOUhSU1FBSTRZUml0Mm0zVkVqd1ZCclMzMHBUaG5tV1Y4bXhWVVBucG5Ib3FFdVhLamdaNTdNTlNrUVdsMDFqcGFXcURYRldjQ2Zn?oc=5"
+        },
+        {
+          "title": "중앙해심, 외국인 선원 교육자료 배포",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334592"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "日 증시, 美 반도체주 급락에 하락 개장",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451029"
+        },
+        {
+          "title": "Recap 2026: Hormuz war reshaped East of Suez bunker markets",
+          "url": "https://www.hellenicshippingnews.com/recap-2026-hormuz-war-reshaped-east-of-suez-bunker-markets/"
+        },
+        {
+          "title": "디지털 포워더 ‘포르토’ 파산 신청",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61573"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Hormuz ship attacks reach new weekly record",
+          "url": "https://www.hellenicshippingnews.com/hormuz-ship-attacks-reach-new-weekly-record/"
+        },
+        {
+          "title": "Maersk lowers intermodal fuel fees in the UK and Ireland",
+          "url": "https://container-news.com/maersk-lowers-intermodal-fuel-fees-in-the-uk-and-ireland/"
+        },
+        {
+          "title": "1763 Days of russia-Ukraine War – russian Casualties in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWM0Ni1GYlk3SWxzWTYtSk03MDJ4b0xVdktiUjE2dTZaUG5jVkpPQ2hmbUZ5YXZQV0VNMEdCUHpvUExmZnFheTdaVHBuYk5rYmk1NGlCdjBNVTdnZ3lhWHRyYWJKVkY4ZHZSbHZXOGNJc1lOaGFtcXBjYmcyLUV2OGd1VlJDSTc4UEJBbzhoeGVEcnVOOUpmZlJ3bjJQZXFmVTAwV1Fn?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Recap 2026: Hormuz war reshaped East of Suez bunker markets",
+          "url": "https://www.hellenicshippingnews.com/recap-2026-hormuz-war-reshaped-east-of-suez-bunker-markets/"
+        },
+        {
+          "title": "Nvidia customer Megaspeed could face further action in Singapore",
+          "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+          "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis"
+        },
+        {
+          "title": "1763 Days of russia-Ukraine War – russian Casualties in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWM0Ni1GYlk3SWxzWTYtSk03MDJ4b0xVdktiUjE2dTZaUG5jVkpPQ2hmbUZ5YXZQV0VNMEdCUHpvUExmZnFheTdaVHBuYk5rYmk1NGlCdjBNVTdnZ3lhWHRyYWJKVkY4ZHZSbHZXOGNJc1lOaGFtcXBjYmcyLUV2OGd1VlJDSTc4UEJBbzhoeGVEcnVOOUpmZlJ3bjJQZXFmVTAwV1Fn?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "중앙해심, 외국인 선원 교육자료 배포",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334592"
+        },
+        {
+          "title": "중앙해양안전심판원, 해양사고 예방 교육자료 3개 외국어로 제공",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324228"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "디지털 포워더 ‘포르토’ 파산 신청",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61573"
+        },
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "1763 Days of russia-Ukraine War – russian Casualties in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWM0Ni1GYlk3SWxzWTYtSk03MDJ4b0xVdktiUjE2dTZaUG5jVkpPQ2hmbUZ5YXZQV0VNMEdCUHpvUExmZnFheTdaVHBuYk5rYmk1NGlCdjBNVTdnZ3lhWHRyYWJKVkY4ZHZSbHZXOGNJc1lOaGFtcXBjYmcyLUV2OGd1VlJDSTc4UEJBbzhoeGVEcnVOOUpmZlJ3bjJQZXFmVTAwV1Fn?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA?oc=5"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 15,
+  "generated_at": "2026-12-23T04:24:44Z"
+}

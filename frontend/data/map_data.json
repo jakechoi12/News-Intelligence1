@@ -2,145 +2,153 @@
   "countries": [
     {
       "code": "SA",
-      "count": 20,
+      "count": 19,
       "risk_level": "high",
       "articles": [
         {
-          "title": "Key Saudi Port Hit As Houthis Step Up Infrastructure Strikes",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZG05cE1zVHpMS3FmTlRxbTlKT21ZQ2liVV8zZDhUSDRIY180SDhYbWFDMElzaHhkZktYZ2oyNVZHYnhxZ29lOV9JWVlkajNnTW05M0VCQjhzYmp3c3M3VHF3aTJ3TlhzNGFEd09rSjYwdW85WGV0QVhoZWJ4YjZmUFJEcFprOE9wUWVuVG50T3NSc3BwUUxXdDFIWGpmMnZkWllMZEVvb3Z1bzVyd1k4dlZvOEQ?oc=5"
+          "title": "Explainer: Saudi ports under new operational status",
+          "url": "https://container-news.com/explainer-saudi-ports-under-new-operational-status/"
         },
         {
-          "title": "Filipino worker killed, 2 injured in Jazan port strike, Saudi Arabia says",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0dralE2Q1QwMS15Qzk4QndGckp0aDhZQ1RLZl9EUXRnZnpXQ0dVMUdMUmx4ZFNsbWZOYVBLdF9aVGVRVDBtRHpiNXY2Vml4dzh2em9YR2pLWVhkamgzY0dqQkhZNmVWZ2E1MTRxMHZtb3VCcFRJWnFWSzA4UVRFSnJ6cHRmZFN3S3NxdlBMaDVXTEQxdGxPX0pKanJ5YnM3UG9tYUNQNXRod20taHfSAbMBQVVfeXFMTmFtSnQ4NkZmanViVmM0ckJ2NHB4TURvcXkzakQ5dDc1aTVVZlI4c09sdFlGVzl3R3lOUDRTMHZ6RzdkNmhyX1JPbzJneW9yVHkwalVBaE1rVEdiNm45UGJOWUNXT0diRFg1aDZ5S2h4YnV5Y2NibldDcTNjLVlndXpUZ20xcFo4UHFOUnFrcWsybUFWbTFSc0FmOUR0cFRpOFpjOGdsY3FLbDJXc1c4bkE1Q2M?oc=5"
+          "title": "Saudi Port threat puts Red Sea Shipping Costs in Focus",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVVFSndGd20wSmdDSm5zRFVtZ1VrV3JUdGRaU3Flc1FpTVdhMkRkVG1tMzR2U3Vtenpld1RGTlJXOGQyaWxnb1ZaOGdhM3lHZHlJRzQ3VU4tWUFpMXNaTEUxS2hGTDZOUFpVSF9yVURrZmRMT2ZmaTZqaVpUQ3Vpbko1N2dWdlEzR2Y4SDBDeEFpbDVPMXR1V0NvMWQtQ045OVBIa3MxTERxcGtF?oc=5"
         },
         {
-          "title": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQTBLZWMyeVdnT1hvRUU5RV92dk1QUy1kcWtxUVNFWHM3NzFWMndkeTFsZndwdFQxSDlzb2J1dW1Ud2o4SDFSMFFHTWxqb29ZWFJid1NBWDhwMTdOQnBmcVF0RHNEbFRXcGlOTTloRGtSY09JSWZUVEViZE5xUkx3TWpxaGE1TFphd21CMnpfbTlVLW9ydzVJ?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "IR",
-      "count": 17,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "연준 가이던스 축소가 몰고 올 세계 채권 '나비 효과'",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450802"
-        },
-        {
-          "title": "曺 '탄핵 반대' 대학생에 손 내민 김민석…거센 역풍에 정면돌파, 왜",
-          "url": "https://www.mt.co.kr/politics/2026/12/22/2026122210055846488"
-        },
-        {
-          "title": "美의회, 예측시장 '전쟁·사망 베팅' 금지법 통과",
-          "url": "https://www.mt.co.kr/world/2026/12/22/2026122211170427978"
+          "title": "Pinoy seafarer killed in Saudi port strike",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVBuamQ1VTFUUkhrUF9aNzZxS1BwTW9nMjFhVEltVm1SY2U2S21FRHA0TVRVR0hmT1g0ZERHa2JHU2VTNU96dWNpNDZBd1E4NGVfWnJxYmRKUTN0VFJJR1E2VFRKbk5CeWZleHY4QjFaYTRUZTNIQ2tpbEFISDVQTTl5RjREZWZUNlJIYUNtZXctb1lB0gGbAUFVX3lxTE42VjJqMGNmMlI1aTBPek5XNVhUMGZHS0lONXVrWVMxUm5DMG91ZG1xZXVUOVNUVmhaTXRQODdobG5hQWJiRmd3VEJRQ3F1aC1yWjhyelVjTHExaHE3SGxiOWRNODNnUTdzbU5kRTdRQnlfNGVjM0psMndPaXBUY0pUcTNrQWRpOG1XV0J5dWVnRU5GOHQ3R2NrWjlB?oc=5"
         }
       ]
     },
     {
       "code": "KR",
-      "count": 12,
+      "count": 18,
       "risk_level": "high",
       "articles": [
         {
-          "title": "UPA, 사규 최적화로 준법경영 기틀 재정비",
-          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334584"
+          "title": "[한은 금안보고서] \"금리 100bp 오르면 생보사 킥스 14.7%p 하락\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451018"
         },
         {
-          "title": "\"정책·민간금융 협업으로 선박금융 확대해야\"",
-          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334580"
+          "title": "[한은 금안보고서] \"금리 75bp 오르면 수도권 집값 11.3%↓\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451015"
         },
         {
-          "title": "'갑자기 종신계약 끝' 듀란트, 나이키와 20년 만의 결별 \"큰 충격 받아, 내 전부였는데...\"",
-          "url": "https://www.mt.co.kr/sports/2026/12/22/2026122212495187518"
+          "title": "[한은 금안보고서] AI 사이버 공격, 금융권 동시다발 타격 우려",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451016"
         }
       ]
     },
     {
       "code": "US",
-      "count": 11,
+      "count": 14,
       "risk_level": "high",
       "articles": [
         {
-          "title": "연준 가이던스 축소가 몰고 올 세계 채권 '나비 효과'",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450802"
+          "title": "美 빅테크 회사채 쏠림 경고…신흥국 채권이 대안 될까",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451040"
         },
         {
-          "title": "뜨겁고, 강렬했던 ‘2026년 항공화물’",
-          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61587"
+          "title": "日 증시, 美 반도체주 급락에 하락 개장",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451029"
         },
         {
-          "title": "'갑자기 종신계약 끝' 듀란트, 나이키와 20년 만의 결별 \"큰 충격 받아, 내 전부였는데...\"",
-          "url": "https://www.mt.co.kr/sports/2026/12/22/2026122212495187518"
+          "title": "亞도 AI 사이버 공격 쏟아지지만…\"기업 대응 더뎌\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451011"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 12,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "골드만삭스 \"국제유가, 단기적으로 오를 위험 더 커져\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451043"
+        },
+        {
+          "title": "Trump says 'no immediate plan' for new military action against Iran",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+        },
+        {
+          "title": "Latest Oil Market News and Analysis for Dec. 23",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23"
         }
       ]
     },
     {
       "code": "CN",
-      "count": 8,
+      "count": 11,
       "risk_level": "high",
       "articles": [
         {
-          "title": "뜨겁고, 강렬했던 ‘2026년 항공화물’",
-          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61587"
+          "title": "日 증시, 美 반도체주 급락에 하락 개장",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451029"
         },
         {
-          "title": "中 철강값 10년 만에 최저…\"나만 감산하면 손해\" 죄수의 딜레마",
-          "url": "https://www.mt.co.kr/world/2026/12/22/2026122213070954071"
+          "title": "[뉴스프레소] 뉴욕증시, 반도체 수출 규제에 일제히 하락…엔비디아 강등 쇼크",
+          "url": "https://www.mt.co.kr/world/2026/12/23/2026122311287013727"
         },
         {
-          "title": "India Finds Trade Allies in West to Counter China’s Dominance",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-finds-trade-allies-in-west-to-counter-china-s-dominance"
+          "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zaHZrYk04MkttY0Q5LVZlcWJrSHhDcTliZUFVVmhndjRjVkpvTGFIcHBKZ2ZnQXdJRU5rSmIyb2Z3UlpxTkpSSEx2TmZlQVZaWFEtVjlnQVZxUHRqbVNSbkpfVGt2YWd2OGhPZjRsaHPSAXZBVV95cUxPa0dVcFljR1RXc3B0UTAzeUxZTGNta2h5N19JQzMySlV1MGx2UkdHaTRYUlJTN1dZYzNUNW9vSzZMX2NjaFc0Slk1VUY2UFlGb1poVU5ydzZGdnZYREJfaTJSdmE4R1lWRng3clRTcE1paDhKeEhR?oc=5"
         }
       ]
     },
     {
       "code": "IN",
-      "count": 4,
-      "risk_level": "medium",
+      "count": 7,
+      "risk_level": "high",
       "articles": [
         {
-          "title": "India Finds Trade Allies in West to Counter China’s Dominance",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-finds-trade-allies-in-west-to-counter-china-s-dominance"
+          "title": "Saudi Port threat puts Red Sea Shipping Costs in Focus",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVVFSndGd20wSmdDSm5zRFVtZ1VrV3JUdGRaU3Flc1FpTVdhMkRkVG1tMzR2U3Vtenpld1RGTlJXOGQyaWxnb1ZaOGdhM3lHZHlJRzQ3VU4tWUFpMXNaTEUxS2hGTDZOUFpVSF9yVURrZmRMT2ZmaTZqaVpUQ3Vpbko1N2dWdlEzR2Y4SDBDeEFpbDVPMXR1V0NvMWQtQ045OVBIa3MxTERxcGtF?oc=5"
         },
         {
-          "title": "Islanders Face Weeks-Long Delay in India Post Deliveries; Demand Alternative Shipping Arrangements",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5OVGZWR0tfUXlVRGFuV2pRck9BMnFzNWlfT2oyT0h3VTVPNVFDYWQxQzNWYVBYa0pQOVl6aGl1RThOMEJ5Um9pWnF3?oc=5"
+          "title": "How West Asia's Shipping Crisis Forced A Rerouting Of India's Trade In 2026",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3FmRnRUdFRMTXpVUXFha0h4UXI2VzR3V0wzenNieFBWcUUzenFFSVp4Q1ctdXJRazlINzNZUWlOcEhGNEt4STMtdTZyTkZCMkFmc2lySFNOREpRUFA3eHZDdFNTcTRkOUhSU1FBSTRZUml0Mm0zVkVqd1ZCclMzMHBUaG5tV1Y4bXhWVVBucG5Ib3FFdVhLamdaNTdNTlNrUVdsMDFqcGFXcURYRldjQ2Zn?oc=5"
         },
         {
-          "title": "A beach full of cigarettes: Viral Oman video sparks concern on Hormuz shipwreck - watch",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMTEwWUkyOWtEM3dnU2pWNXVaN0NzYnlFWmVVQ0NTSHF2NVQyQVRVM3FEaHhOSFF6TmxOcGEteE10WUJzQnpVN3kzSmMxTEg0dGJaa1o3SVlyYWMweVJmcGtvaDNVeU1GSzdSLXU0TVctSG9HOElZNDUtT0hMXzRNbDhpMXczZXlKZ1A1VTVOSFk3b3F5Z29RMUlzVGEtRnB6Y3RrcVJyYS1mWGdPanBOcFlTUlVWOGxvNDZPaDJLVXVaS2x2QnRrUWh6QW1IREpNckpWTDRDYXJRakVIZjB4SUtudDByZ3d1LUpMVDJSMWl1UGJnbDd30gH8AUFVX3lxTE9zY1hCVkFweUVtYkdjbEZZNTNkdFVPeTlKNVZwOFRuN3U0YkgzR1RnMk92WERVMEdPakFRdW9IUmFsQ05MTjBpb05SSm1SM2xYbFYxVnBnc1ZibHBzM2J1YWtaalFDbkxKYWpmc3pfWkRJT1REWHpVMVFjdWh6anFXZFVSRkdRVmNmZDdqaEs4SnktcVd4TzE2d1A0QmFHS280MENsdS1wRjRnS2Z4cUFXUVF3Q1EwNEVnbUh3c25zaDBTTjBzZ3Bpc2lFWGRmdnhWd0RIMVNGOHFwQ1FMZ19KcFNXZWpPQTBBUVgtcU9Fd0EyeUpENzV4cXdxWA?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "GB",
-      "count": 2,
-      "risk_level": "medium",
-      "articles": [
-        {
-          "title": "'전례 없던 EPL 퇴출' 맨시티 대위기, 유죄 판결→최종 징계 확정... '무려 1조 6500억' 허위 계약",
-          "url": "https://www.mt.co.kr/sports/2026/12/22/2026122210023550871"
-        },
-        {
-          "title": "EU, UK set to delay post-Brexit EV trade deal, averting January tariff hit",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQjNqQzFpTUFaVERhNTNxTFZZS2JmaDE3S1FWMUlzMmw3d21pYlFLRzVyTllmQ0hybG9NNFo4Qnk2blpJTFBZMGhuQmVWNVlGWnloWDVwa1Q3d0ZEbXpJZ1ZSMFYwb2t0WWZIM0NjMnM1MENKMzRmQnBXRUFxVzVBalR3?oc=5"
+          "title": "중앙해심, 외국인 선원 교육자료 배포",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334592"
         }
       ]
     },
     {
       "code": "JP",
-      "count": 2,
+      "count": 3,
       "risk_level": "medium",
       "articles": [
         {
-          "title": "셀트리온 '세계 최초' 4중 작용 비만 신약, 내년 1월 美 임상 신청",
-          "url": "https://www.mt.co.kr/thebio/2026/12/22/2026122211364518804"
+          "title": "日 증시, 美 반도체주 급락에 하락 개장",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451029"
+        },
+        {
+          "title": "Recap 2026: Hormuz war reshaped East of Suez bunker markets",
+          "url": "https://www.hellenicshippingnews.com/recap-2026-hormuz-war-reshaped-east-of-suez-bunker-markets/"
         },
         {
           "title": "디지털 포워더 ‘포르토’ 파산 신청",
           "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61573"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Hormuz ship attacks reach new weekly record",
+          "url": "https://www.hellenicshippingnews.com/hormuz-ship-attacks-reach-new-weekly-record/"
+        },
+        {
+          "title": "Maersk lowers intermodal fuel fees in the UK and Ireland",
+          "url": "https://container-news.com/maersk-lowers-intermodal-fuel-fees-in-the-uk-and-ireland/"
+        },
+        {
+          "title": "1763 Days of russia-Ukraine War – russian Casualties in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWM0Ni1GYlk3SWxzWTYtSk03MDJ4b0xVdktiUjE2dTZaUG5jVkpPQ2hmbUZ5YXZQV0VNMEdCUHpvUExmZnFheTdaVHBuYk5rYmk1NGlCdjBNVTdnZ3lhWHRyYWJKVkY4ZHZSbHZXOGNJc1lOaGFtcXBjYmcyLUV2OGd1VlJDSTc4UEJBbzhoeGVEcnVOOUpmZlJ3bjJQZXFmVTAwV1Fn?oc=5"
         }
       ]
     },
@@ -150,12 +158,42 @@
       "risk_level": "medium",
       "articles": [
         {
-          "title": "Recap 2026: Gulf war nearly triples LNG bunker prices before late-year retreat",
-          "url": "https://www.hellenicshippingnews.com/recap-2026-gulf-war-nearly-triples-lng-bunker-prices-before-late-year-retreat/"
+          "title": "Recap 2026: Hormuz war reshaped East of Suez bunker markets",
+          "url": "https://www.hellenicshippingnews.com/recap-2026-hormuz-war-reshaped-east-of-suez-bunker-markets/"
         },
         {
           "title": "Nvidia customer Megaspeed could face further action in Singapore",
           "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+          "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis"
+        },
+        {
+          "title": "1763 Days of russia-Ukraine War – russian Casualties in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWM0Ni1GYlk3SWxzWTYtSk03MDJ4b0xVdktiUjE2dTZaUG5jVkpPQ2hmbUZ5YXZQV0VNMEdCUHpvUExmZnFheTdaVHBuYk5rYmk1NGlCdjBNVTdnZ3lhWHRyYWJKVkY4ZHZSbHZXOGNJc1lOaGFtcXBjYmcyLUV2OGd1VlJDSTc4UEJBbzhoeGVEcnVOOUpmZlJ3bjJQZXFmVTAwV1Fn?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "중앙해심, 외국인 선원 교육자료 배포",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334592"
+        },
+        {
+          "title": "중앙해양안전심판원, 해양사고 예방 교육자료 3개 외국어로 제공",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324228"
         }
       ]
     },
@@ -175,17 +213,13 @@
       ]
     },
     {
-      "code": "YE",
-      "count": 2,
-      "risk_level": "medium",
+      "code": "UA",
+      "count": 1,
+      "risk_level": "low",
       "articles": [
         {
-          "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA?oc=5"
-        },
-        {
-          "title": "Xinhua News | Houthis threaten to target all Saudi Red Sea ports in response to attack on Yemeni port",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndDVOTk91LWV6X0pQdlNsMGs4LUJKM1MtZFpYOHRMUEg3eHREdlB4QWEtbXJPdlpLSWE1cXNYT1A3bHlGeXRlOEx5QkI1SGJMUEk4QUpWV0pjMWw4cXl4YWk1a29jRnoxdFoyd0ZwckhHVTVJYWFqV1FFN1E?oc=5"
+          "title": "1763 Days of russia-Ukraine War – russian Casualties in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWM0Ni1GYlk3SWxzWTYtSk03MDJ4b0xVdktiUjE2dTZaUG5jVkpPQ2hmbUZ5YXZQV0VNMEdCUHpvUExmZnFheTdaVHBuYk5rYmk1NGlCdjBNVTdnZ3lhWHRyYWJKVkY4ZHZSbHZXOGNJc1lOaGFtcXBjYmcyLUV2OGd1VlJDSTc4UEJBbzhoeGVEcnVOOUpmZlJ3bjJQZXFmVTAwV1Fn?oc=5"
         }
       ]
     },
@@ -201,17 +235,17 @@
       ]
     },
     {
-      "code": "RU",
+      "code": "YE",
       "count": 1,
       "risk_level": "low",
       "articles": [
         {
-          "title": "ISW explains how strikes on the Kerch Bridge affect Russian military logistics",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDI1Y3dJTHRJM1dKaGdvX3ROcEJpWTFWNkJxcm1HaHUtSER5XzN4dWVPUTJDUlNveElKNU9oVjd4cXMtYkxRaXBLWVBBWGxNTVVzczRFTU0wMkRaeTNMNzFUNUI1SFkyX2Rqa3owaHVJTnBXN1hvaDZRNXQtTlBvdVNJb3RCTndERmdSbjNsZUd4ZG9IRTFKMnROMVZ6d3VvalJHeklVaTRaa2NKTjJIUQ?oc=5"
+          "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA?oc=5"
         }
       ]
     }
   ],
-  "total_crisis_countries": 13,
-  "generated_at": "2026-12-22T05:09:03Z"
+  "total_crisis_countries": 15,
+  "generated_at": "2026-12-23T04:24:44Z"
 }
