@@ -1,0 +1,274 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 24,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[외환] 성탄절 앞두고 1,330원대서 내림세…거래 한산",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451234"
+        },
+        {
+          "title": "'취임 7개월' 워시 연준 의장 성적표는…독립성 호평·물가와 소통은 과제",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451205"
+        },
+        {
+          "title": "국채선물 하락 출발…미래대응기금發 수급 호재 주시",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451206"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 21,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[외환] 성탄절 앞두고 1,330원대서 내림세…거래 한산",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451234"
+        },
+        {
+          "title": "트럼프 \"美 최대 문제는 중국 아닌 연준…금리 세계 최저 수준이어야\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451198"
+        },
+        {
+          "title": "'국내 개발' 메르스 치료항체 효과 확인…4년 내 임상 진입",
+          "url": "https://www.mt.co.kr/thebio/2026/12/24/2026122411582472776"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 17,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Filipino killed in Saudi strike; 2 others injured",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUY1WGFIT1QtNFhyTXZXSjVuSGRIU0ZnakZkbHhINE9qWGRhZlYxdEgxd2FIR3RKWVhrTkNhZ0VobGxNVEVPUWRsR0RqUWpJaV90X3Z5a2hFRXVvajdWYjVkTzBfbi04ekVHcXBYUVh2aU1fM3gwMkNvUEJoTG45LWNvUTBuOUtJOG1raTNNUUNKRzjSAZgBQVVfeXFMTTNJMGxHdDYzV0VIbXlPNTlKVDlZNkJlUzVScjMwckhCOVdIRWxWZE9TMS1ZcmIwWl9uYXNlaGs2bUtYeUxoekdhU2NJdTJxRUVBcXBpZ2Z6SEZsNDUwNDlwSmtETTR0M3VfOFFuOEJoQ3JtVGJlWGI4YUgzLW1HcXpfRmR3RGQ1SDMxbFY5eEJGeERxUDl5MVo?oc=5"
+        },
+        {
+          "title": "Houthi Strike on Saudi Jazan Port Raises the Stakes for Carriers Still Calling at Jeddah",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWdSUkhRQlFId2N1WkkzRFg1TDZMYmtKN1E3ZFVUZEc3Q0psTmZNQkVoRHhsbkFKU2I4VFZ0RXVLZEZ1dVdTWndSWG91a3hJaUxYN1dsRzlHZUoxSEhTdmZ0M1E4X3ZOdFJWTzZUX1JfYVF6b1JZVTN2UmdNS1oweGRrY21IdVNmZXRJMEV3UXQyWnVzUWEydXF5SU9LUkhEdWFDVms3UVpTT2NtX1ZGWk14RkM?oc=5"
+        },
+        {
+          "title": "Pinoy seafarer killed in Saudi port strike",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVBuamQ1VTFUUkhrUF9aNzZxS1BwTW9nMjFhVEltVm1SY2U2S21FRHA0TVRVR0hmT1g0ZERHa2JHU2VTNU96dWNpNDZBd1E4NGVfWnJxYmRKUTN0VFJJR1E2VFRKbk5CeWZleHY4QjFaYTRUZTNIQ2tpbEFISDVQTTl5RjREZWZUNlJIYUNtZXctb1lB0gGbAUFVX3lxTE42VjJqMGNmMlI1aTBPek5XNVhUMGZHS0lONXVrWVMxUm5DMG91ZG1xZXVUOVNUVmhaTXRQODdobG5hQWJiRmd3VEJRQ3F1aC1yWjhyelVjTHExaHE3SGxiOWRNODNnUTdzbU5kRTdRQnlfNGVjM0psMndPaXBUY0pUcTNrQWRpOG1XV0J5dWVnRU5GOHQ3R2NrWjlB?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "노연홍 제약바이오협회장 \"약가제도 개편 우려에도 R&D 투자 매진해야\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451223"
+        },
+        {
+          "title": "李대통령 지지율 36%로 7%p↓…민주 30%·국힘 28%[NBS]",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451222"
+        },
+        {
+          "title": "한국은행 세종 이전 현실화에 외환시장도 우려…\"신뢰 훼손\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451200"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "신년사 / 박정석 한국해운협회 회장",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61642"
+        },
+        {
+          "title": "Iran War Anxiety Sends Global Container Shipping Rates Soaring",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmtCcm5uQXIxNTktbnI1QW55LWtqTjJvODRGWVJUUS04aW1TNWVhS1FpNVNicW5vWHhxWm1pU0FVYmZQRnNNNXRULUlRTHdQQ2gtaThhS19TVUZwdmZ0WG52SUlDUmRBellYVG96ckZ3WjVNSHp4WGNKV1ZidVA0U0JiS1ZON3VZaFA3UWJpMVJxNFllMElwSQ?oc=5"
+        },
+        {
+          "title": "UN reports ‘clear progress’ with Iran on Hormuz shipping mechanism to avert food crisis",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcEo2U1d3MEN6eG9oLUlxb2JYejBUMTlIN1B1U05oYmpmNXViS0dYS2Vzd2RvZnhDZTBvckhTSnJJVFpEVUptNFlWWGpibklKY19WQjNway1uNHJBQXF6WHkzaFBtd0xueXY2V3Y2M1V0c1NnX3p4WFd2ejREYWxrc1FKU29LSjBaYU1qcHZ0b3VVLWRpalhUV1hndU5QZGU4OGR2SXRrN3pGVnBGQnFOMVkwZ1Zvdw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "India Stock Turnover Trails Record as Retail Investors Stay Wary",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/india-stock-turnover-trails-record-as-retail-investors-stay-wary"
+        },
+        {
+          "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+          "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html"
+        },
+        {
+          "title": "바르샤바카고, ‘A321-200PCF’ 화물기 추가 도입",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61614"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "'문제아' 스트릭랜드, UFC 타이틀 방어전 나선다... 이마보프와 맞대결 확정",
+          "url": "https://www.mt.co.kr/sports/2026/12/24/2026122412040984974"
+        },
+        {
+          "title": "Ukraine Targets russian Military Logistics with Strikes on Bridges Across Domuzla and Oskil River",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1lCelAyOG9YT3d3Smcwd3lXNjhwZ2ZYUmp6cXFGTjQ3TGM0UkpJbEllbGdhd0xVejBTencyQzRiV1Y1OFBSQWZLcW1SZGRKSXIzSXRaVDBRbHJTT0ZXLThrenFCa2hxQjlqbnRORFQ5MWNIVlpFb1oyTnBWUmU4SkRUS1hkdUJjcFYwcE1pOTVOUmp4eEhYVGNhM2pXR3N3c19CQUpxeEVFN3M3MmdjM01VQllacHVaTUhuUkEySUx2T1UtR0xpVUJfX2tHUVJjaDJhbi1n?oc=5"
+        },
+        {
+          "title": "Bloomberg News Now",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Ukraine Targets russian Military Logistics with Strikes on Bridges Across Domuzla and Oskil River",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1lCelAyOG9YT3d3Smcwd3lXNjhwZ2ZYUmp6cXFGTjQ3TGM0UkpJbEllbGdhd0xVejBTencyQzRiV1Y1OFBSQWZLcW1SZGRKSXIzSXRaVDBRbHJTT0ZXLThrenFCa2hxQjlqbnRORFQ5MWNIVlpFb1oyTnBWUmU4SkRUS1hkdUJjcFYwcE1pOTVOUmp4eEhYVGNhM2pXR3N3c19CQUpxeEVFN3M3MmdjM01VQllacHVaTUhuUkEySUx2T1UtR0xpVUJfX2tHUVJjaDJhbi1n?oc=5"
+        },
+        {
+          "title": "Bloomberg News Now",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video"
+        },
+        {
+          "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+          "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Ukraine Targets russian Military Logistics with Strikes on Bridges Across Domuzla and Oskil River",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1lCelAyOG9YT3d3Smcwd3lXNjhwZ2ZYUmp6cXFGTjQ3TGM0UkpJbEllbGdhd0xVejBTencyQzRiV1Y1OFBSQWZLcW1SZGRKSXIzSXRaVDBRbHJTT0ZXLThrenFCa2hxQjlqbnRORFQ5MWNIVlpFb1oyTnBWUmU4SkRUS1hkdUJjcFYwcE1pOTVOUmp4eEhYVGNhM2pXR3N3c19CQUpxeEVFN3M3MmdjM01VQllacHVaTUhuUkEySUx2T1UtR0xpVUJfX2tHUVJjaDJhbi1n?oc=5"
+        },
+        {
+          "title": "Bloomberg News Now",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video"
+        },
+        {
+          "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+          "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "바르샤바카고, ‘A321-200PCF’ 화물기 추가 도입",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61614"
+        },
+        {
+          "title": "디지털 포워더 ‘포르토’ 파산 신청",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61573"
+        },
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "FUJAIRAH DATA: Oil product stocks fall 24% led by fuel oils",
+          "url": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stocks-fall-24-led-by-fuel-oils/"
+        },
+        {
+          "title": "FUJAIRAH DATA: Oil product stocks fall 24% led by fuel oils",
+          "url": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stocks-fall-24-led-by-fuel-oils-2/"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "중앙해심, 외국인 선원 교육자료 배포",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334592"
+        },
+        {
+          "title": "중앙해양안전심판원, 해양사고 예방 교육자료 3개 외국어로 제공",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324228"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Yemen's Houthis claim attacks on Saudi gas plant, Aramco and Red Sea port",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBab2tkbjF5X0toYkEtb3hKVVpTYl9TcHZkMlNEMzVCNzZUR3hXZTd1cl9iZ1kwc0wzV0R4LXdsZTdtS3ZSNzdDX1dBeFlZQUNJYWkxNGJoV0F5dl90ZHNRSUNzQWM5MHFEbUp0X2g4WEliemQ4OTN0NVZaekM?oc=5"
+        },
+        {
+          "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFNQWTFteThNM1ctQ2pSUTNNdURJYVl6SnlDc1gtUmtQcENYaG90WkdHT3Ixd0tjVDFZeUhpdmZiU25sU05QcXFFMDZ3VzlaYlVhMW9PUkN2akZjS3Q1QkZrN1hpWGM4bWN1QXg2c196VDZTM3dRZjNJVmtFUTFxdTViSXR1RVdaVVJwZXBTdjIxYlNKWGppaFh5alE0eUJVb0NrcV9waGZlM3ltV3A00gG0AUFVX3lxTE9sSk1PYnhMeDJXTVZoZGZnMzRfbmVWblNsWVJKQ0UtUkd3dk9FTnJsQjM4dFZjNWZ3MHQ3ckJGQ2Q3YjFzUnhXUlZCaTlfUWR4ZzV3RjFKWmZJQUU4NFJtMVdiX1hfbWFrWVE2MW4xLWxyaW5ORXVBZDhQWHo3bU14eWpKYVRHcXY2ejMyemUxbXQ2cmNvNF9kZEFWVVBlWk00Tk44VmlCaHEtZXAyVS1za1hqbA?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "'문제아' 스트릭랜드, UFC 타이틀 방어전 나선다... 이마보프와 맞대결 확정",
+          "url": "https://www.mt.co.kr/sports/2026/12/24/2026122412040984974"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "디지털 포워더 ‘포르토’ 파산 신청",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61573"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 16,
+  "generated_at": "2026-12-24T04:32:15Z"
+}
