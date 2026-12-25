@@ -1,0 +1,274 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 27,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451323"
+        },
+        {
+          "title": "NDF, 1,332.50/ 1,332.90원…1.40원↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451322"
+        },
+        {
+          "title": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451321"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 21,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451321"
+        },
+        {
+          "title": "[뉴욕환시] 달러 약세…산타 랠리 속 美中 무역 휴전 연장에 위안 강세",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451317"
+        },
+        {
+          "title": "주미 中대사관, 트럼프 '반도체법 서명' 표명에 경고 리트윗(상보)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451312"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 17,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "'충격 비보' 축구 경기 중 낙뢰, 최소 6명 사망... \"믿기지 않는 비극\" 남아공 경기장 '대참사'",
+          "url": "https://www.mt.co.kr/sports/2026/12/25/2026122510261750098"
+        },
+        {
+          "title": "오현규, '성탄골' 쾅…시즌 9호·컵 대회 16강 진출",
+          "url": "https://www.mt.co.kr/sports/2026/12/25/2026122511314751136"
+        },
+        {
+          "title": "성탄절 연휴 첫날 교통량↓…서울→부산 5시간50분",
+          "url": "https://www.mt.co.kr/society/2026/12/25/2026122509405882978"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 13,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451304"
+        },
+        {
+          "title": "줄서서 먹더니 7000원→2000원 내놔도 안 팔려...\"수백만원 날렸다\"",
+          "url": "https://www.mt.co.kr/living/2026/12/25/2026122112514391141"
+        },
+        {
+          "title": "US says Iran war is nowhere near resolution, 8 countries call end to ship attacks",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWxJbGhWS2lsSThOXzBPaklrV1FqU1FtSlczN2xja1Rxb01KZTdGWktoeHZKbXljcmZMLVlOMzdnMWtxNTJKQzNRemZYckVqZDJhb2p2R2Nnb1R1cFdBRmNIWlZBX0dvb0EtbXg3MndtUXNxSkU3SHQtbDZJLU1Lb2h0cUp2M1dkVkhKaXFZNnlObVl0cTdKU3hfdGwzUUZWODlOR2EtdTBQMGVFOTRWWWdEOXlTMVFWaEV4RjVZbktkQnV2bGxN?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451304"
+        },
+        {
+          "title": "Wayanad truck owners threaten strike over Thamarassery Ghat traffic curbs, warn of supply disruption",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUVE1dEFaZGluZnNsWXlRSnJuaTF1SWhENGp6Z3hpWVVZeV8tLUhEa09oSUd5aEpvUUlsdmJQdDgzV3h5WHJaRGxRbTlzeG4tRExjZEctSXVkV0hfeFFqUjVZdXRKdUhtSGc1RVNPZGNFWWp3UGZRcXRvZHM1eVRIREIzSWdXNWpVTlhGcHJBMTNLRmUzVkYzX2RoVDJyeWV0YkRGYlFwQ0FYdGxkZjhTcTd4ZnFDSy1lV3dRYmNjbTRodG9CeXQxazEzWVo5SkRHejNnak5wODRGTDBIdWNWSUtjbWlyb0x2dlV2bXZIONIB_AFBVV95cUxPQmJZLS1xdExHRWk2a0JFWVpZWjFLZHdOQVFpZFNValJZcEZiRzh3T0hocjN0ZHY3SFBlWjd2R3dCZlNqNDdqeFRWMUxzSk03c19KaGUta3ppWlpGam9QVi05UnM5bjZnMjB5LWlrWkJ5LUhsT1hqVHZEZ1hzNUdUODFHQS0wam4xTWJkWk9NSFFsbTNCQlV5d19XVG54ckR5VGI3R0R2cWN1czNSS1pkbEFieTBuV05WSWJlVmZxZDRfa2l6Rzc4bHpoYWRVN0pvdnI1YlA3d3czbDVFdXlHRXBvbWE5dDNJTmkzbU9MMWVyQ2lyWnVxck5HVzE?oc=5"
+        },
+        {
+          "title": "Islanders Face Weeks-Long Delay in India Post Deliveries; Demand Alternative Shipping Arrangements",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5OVGZWR0tfUXlVRGFuV2pRck9BMnFzNWlfT2oyT0h3VTVPNVFDYWQxQzNWYVBYa0pQOVl6aGl1RThOMEJ5Um9pWnF3?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "산업부, 14차 석유최고가격 동결…ℓ당 휘발유 1천724원·경유 1천713원",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451283"
+        },
+        {
+          "title": "Houthi Strike on Saudi Jazan Port Raises the Stakes for Carriers Still Calling at Jeddah",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWdSUkhRQlFId2N1WkkzRFg1TDZMYmtKN1E3ZFVUZEc3Q0psTmZNQkVoRHhsbkFKU2I4VFZ0RXVLZEZ1dVdTWndSWG91a3hJaUxYN1dsRzlHZUoxSEhTdmZ0M1E4X3ZOdFJWTzZUX1JfYVF6b1JZVTN2UmdNS1oweGRrY21IdVNmZXRJMEV3UXQyWnVzUWEydXF5SU9LUkhEdWFDVms3UVpTT2NtX1ZGWk14RkM?oc=5"
+        },
+        {
+          "title": "Pinoy seafarer killed in Saudi port strike",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVBuamQ1VTFUUkhrUF9aNzZxS1BwTW9nMjFhVEltVm1SY2U2S21FRHA0TVRVR0hmT1g0ZERHa2JHU2VTNU96dWNpNDZBd1E4NGVfWnJxYmRKUTN0VFJJR1E2VFRKbk5CeWZleHY4QjFaYTRUZTNIQ2tpbEFISDVQTTl5RjREZWZUNlJIYUNtZXctb1lB0gGbAUFVX3lxTE42VjJqMGNmMlI1aTBPek5XNVhUMGZHS0lONXVrWVMxUm5DMG91ZG1xZXVUOVNUVmhaTXRQODdobG5hQWJiRmd3VEJRQ3F1aC1yWjhyelVjTHExaHE3SGxiOWRNODNnUTdzbU5kRTdRQnlfNGVjM0psMndPaXBUY0pUcTNrQWRpOG1XV0J5dWVnRU5GOHQ3R2NrWjlB?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "'충격 비보' 축구 경기 중 낙뢰, 최소 6명 사망... \"믿기지 않는 비극\" 남아공 경기장 '대참사'",
+          "url": "https://www.mt.co.kr/sports/2026/12/25/2026122510261750098"
+        },
+        {
+          "title": "'손흥민 절친' 히샤를리송, 토트넘 떠나 튀르키예行",
+          "url": "https://www.mt.co.kr/sports/2026/12/25/2026122509592526639"
+        },
+        {
+          "title": "Bloomberg News Now",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Bloomberg News Now",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as"
+        },
+        {
+          "title": "Wheat Prices Fall in Ukraine, 24 Dec 2026: EUR 0.14/kg FCA",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmZEOEM0SzJzQWQydjlfQmxUV3A1NnZBUUVJUjVvdTdnUlBmWnpnVTNGSTNZVXpXd1dveUtQQ2pfZFNVV0VVVTAxaG1STkdaLUllWlNQVWVnRWxKaU5fN0ZFbHBybWIwbWFDajVNaUhGMmRMNGE0T0tkTk1NOFRucmI5X0pacjB2WmdiZUdSOHlIQ0l4N0lzaHJuaw?oc=5"
+        },
+        {
+          "title": "Ukraine Targets russian Military Logistics with Strikes on Bridges Across Domuzla and Oskil River",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1lCelAyOG9YT3d3Smcwd3lXNjhwZ2ZYUmp6cXFGTjQ3TGM0UkpJbEllbGdhd0xVejBTencyQzRiV1Y1OFBSQWZLcW1SZGRKSXIzSXRaVDBRbHJTT0ZXLThrenFCa2hxQjlqbnRORFQ5MWNIVlpFb1oyTnBWUmU4SkRUS1hkdUJjcFYwcE1pOTVOUmp4eEhYVGNhM2pXR3N3c19CQUpxeEVFN3M3MmdjM01VQllacHVaTUhuUkEySUx2T1UtR0xpVUJfX2tHUVJjaDJhbi1n?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Ukraine Targets russian Military Logistics with Strikes on Bridges Across Domuzla and Oskil River",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1lCelAyOG9YT3d3Smcwd3lXNjhwZ2ZYUmp6cXFGTjQ3TGM0UkpJbEllbGdhd0xVejBTencyQzRiV1Y1OFBSQWZLcW1SZGRKSXIzSXRaVDBRbHJTT0ZXLThrenFCa2hxQjlqbnRORFQ5MWNIVlpFb1oyTnBWUmU4SkRUS1hkdUJjcFYwcE1pOTVOUmp4eEhYVGNhM2pXR3N3c19CQUpxeEVFN3M3MmdjM01VQllacHVaTUhuUkEySUx2T1UtR0xpVUJfX2tHUVJjaDJhbi1n?oc=5"
+        },
+        {
+          "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+          "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis"
+        },
+        {
+          "title": "1763 Days of russia-Ukraine War – russian Casualties in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWM0Ni1GYlk3SWxzWTYtSk03MDJ4b0xVdktiUjE2dTZaUG5jVkpPQ2hmbUZ5YXZQV0VNMEdCUHpvUExmZnFheTdaVHBuYk5rYmk1NGlCdjBNVTdnZ3lhWHRyYWJKVkY4ZHZSbHZXOGNJc1lOaGFtcXBjYmcyLUV2OGd1VlJDSTc4UEJBbzhoeGVEcnVOOUpmZlJ3bjJQZXFmVTAwV1Fn?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "日 11월 실업률 2.5%…예상치 2.4% 상회",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451325"
+        },
+        {
+          "title": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451323"
+        },
+        {
+          "title": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+          "url": "https://www.mt.co.kr/world/2026/12/25/2026122502550932463"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "UAE’s GSU delivers six solar plants in Africa in 2026 despite supply chain disruptions",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaGRjZEtPXzV4ZlgtdUZZblBWeFUyQXdPdkU1M1M0T2VkdXl2c2lJb3dIZnZFMTJUY2NERWhueE1XNzVlQ3gwZDc1UVE5NVZRM0JucFN4R3BSM1dMSXgxTi10OTdlWXBHb0h4OVAyYjFLSlFlNXkxNDE3ZnRRUkYtUE52blVTNXpuQ3B5ZjdmbHNKazhaMUxWVTVTNVczWFpvYXZMRmZZM3VWZG54UC16bkU2Z0lraUxIS3A4QVllbHNQSGxQNXdqbVBKTGM2U2JMWGZKczJiVExkeU5fM1NqUQ?oc=5"
+        },
+        {
+          "title": "FUJAIRAH DATA: Oil product stocks fall 24% led by fuel oils",
+          "url": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stocks-fall-24-led-by-fuel-oils/"
+        },
+        {
+          "title": "FUJAIRAH DATA: Oil product stocks fall 24% led by fuel oils",
+          "url": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stocks-fall-24-led-by-fuel-oils-2/"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "중앙해심, 외국인 선원 교육자료 배포",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334592"
+        },
+        {
+          "title": "중앙해양안전심판원, 해양사고 예방 교육자료 3개 외국어로 제공",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324228"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "20억→1300원, 연봉도 꺾였다...젠슨 황, 혹독했던 '불륜' 대가",
+          "url": "https://www.mt.co.kr/world/2026/12/25/2026122113374720305"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+          "url": "https://www.mt.co.kr/world/2026/12/25/2026122502550932463"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "바르샤바카고, ‘A321-200PCF’ 화물기 추가 도입",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61614"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Yemen's Houthis claim attacks on Saudi gas plant, Aramco and Red Sea port",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBab2tkbjF5X0toYkEtb3hKVVpTYl9TcHZkMlNEMzVCNzZUR3hXZTd1cl9iZ1kwc0wzV0R4LXdsZTdtS3ZSNzdDX1dBeFlZQUNJYWkxNGJoV0F5dl90ZHNRSUNzQWM5MHFEbUp0X2g4WEliemQ4OTN0NVZaekM?oc=5"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 16,
+  "generated_at": "2026-12-25T04:10:50Z"
+}
