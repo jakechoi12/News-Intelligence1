@@ -1,0 +1,218 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "포스코인터 \"인니 가스전 인수로 연 1.3억달러 영업익 창출\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451482"
+        },
+        {
+          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
+        },
+        {
+          "title": "트럼프 대통령의 '中 대만 공격' 경고, 美증시 파장은",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451478"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
+        },
+        {
+          "title": "트럼프 대통령의 '中 대만 공격' 경고, 美증시 파장은",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451478"
+        },
+        {
+          "title": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZHVTODI2Z3VTVFJzV3ZMSmJ3UHpDUy1NeUZNRW5HYmZIcW15eTRZWnBMYnFzbHhhVmljVXdjZjN2aEtLZ1lWbGNyOGRRS1EyQm5HaFAySWUyZ3J3US15UElsa2NSVHR6SnhGbXNYb3Y3Z3ZWUEtKWDBtM29fc3Ixb0U5SXUtUWNQM1c1Rm9pQ0Zva1gySjFZRWgwOTV6bDJDM1AyU0IzTlgzNXVJdHBFUlVFYU81Y0Jidnh5MlIxb0FEcUExeHUzZWFYWHk1UWhZXzFUVlZ3RjhibDNoeFhsRDFyNUxvYl9jUlhIcHBvcWZBY0JMS08xV0JnbXMzTjVyaHlrTVNyUXlQQjBNNks5eHFkRnVGaklLeC1aeFY3RWhxYXNsOEx4bGVnZHNucGdjN0JNUW1lOERpejQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
+        },
+        {
+          "title": "미국發 저가 택배 위기… 한국 택배시장도 남의 일 아냐",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324278"
+        },
+        {
+          "title": "한은법 7조 개정, 소재지만 바꾸면 끝인가…중앙은행 자주성 시험대",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451444"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "In Yemen, an Ancient Port City Girds for War",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5"
+        },
+        {
+          "title": "Houthis say airstrikes targeted two Red Sea ports in Yemen | Middle East News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb3hiLVYtYmlFNDRjWnlPM2J4SDJoSlI4Q0JOTjZ2X3VlOWdycHljNU9TNmxRTnBnaExrX1RON1dselQ4eU5iX3NwVEk5Rzd4VTVOd3pIeC1WLXUtY0xkZ3BGQk84R1o5NEJ2SDZBZ2NDbmMzNjdxU2VfLVJETTZFRVZJcXRkRF9CYnh4Tk12V0paNXlLTFdqY2ZxVTFlUQ?oc=5"
+        },
+        {
+          "title": "Air strike on fuel vessel at Yemen's Ras Isa port kills two, says Houthi TV; Saudi-led coalition denies targeting civilians",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2hUM193Z183LXNodmpvUWxpVlp6VzNrZmx6YkppWm1lTTk3Z3Ixb0doVk9DX0ZHMjdCbEt4ZVF3eHRJLXFPOHlhU1dSZWdIOU9pZDNDUzBfbU9hdjVLeVQtVFlVWDY3aE9Hd2M2RkNraW1mc05XbkdHZmdhcTU1UU4yXzdKR3VGb2lKaHZxTlh1a29BLU9yTE5zWmNDUlVmcEdHcWt4dmFVQ2cxa3Q3eHM4NHdDQUdlTk45akpKdW9GOFM3c3djVFR1cDRLdHVCWUo1NjhpeE1HMnNvWUJF?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451459"
+        },
+        {
+          "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+          "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit"
+        },
+        {
+          "title": "Oil Tanker Rates Hit Record Highs Following Iran, US Shipping Attacks",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT201NUtENmNmeVh1X1lYa01nWDR5TjZzd2t1ZGQwRVRlZ0RPamdVdDBydlp6U2pVX0FBOVRfQUd2aXdtUFB3eVVFUVFyMjhXTy02blNRVDdkRERoTk96RVNEZWNhZTBnNHFSTkhLWjZoZlhKOTlZWERLXzVyNFpoVG5tZ3pTT3BwY2V2c2tKNnlSeVpGdy1SRE9VQkI2Nmlm?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "포스코인터 \"인니 가스전 인수로 연 1.3억달러 영업익 창출\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451482"
+        },
+        {
+          "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades"
+        },
+        {
+          "title": "To ease congestion, traffic cell wants 4th bridge across Mandovi",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLWxJSjJ5ZE5Ld2NFbVVpdUk5MDRfTGIwRkM0endhdUMzVHplYjQydWhWcTQ0WGVFYlFsaElQemtHUHA2aVNGeE9qUlFPWVI1QUhQamZwMHlnZ01IcVpOVjlxMWVzTlZfcGNGQ05KZFUwa2VzNVZBU0xvZnI4aXkxUUNhbFpheGVZbjdHcUxscGcwVlc3S3JhUDlPWTZlWXRPZ29ndFJ0aWppZ21EREVnTTNlMTdGazJzakIwYzA4UFJtai1XVWlTQjd6cFpBLWfSAdQBQVVfeXFMUGIxcEQzTkI1ZUcxUlhiaTZQbUFUcm1OcW1oX1N1MVBpckRDd2tJSDZlUzl1dnFjUFIwR1Q5dGs3MUdvUVVqTHJzWVI4Tk9ZZFZXaF8yZGp5N05ORUp3UHl1UHdRZzdoN3otRUpYWXhZZmtPQ0IySXk2RDlKY0FmZ2dnUjhVa3BpdWIzV1l2UGd4UlFzUGxjRlBiUFFpVm9wcGpfN2lHSlFyY1FsUEVpOXBYYzRQdjUxcFpBUlN5NFhJeC1rWnRiN19iQXYzTWlLQUNuMEQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "트럼프 대통령의 '中 대만 공격' 경고, 美증시 파장은",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451478"
+        },
+        {
+          "title": "\"중국 방문 때 낙타 만지지 마세요\"…질병청 '해외감염병 지도' 발간",
+          "url": "https://www.mt.co.kr/thebio/2026/12/28/2026122809321095148"
+        },
+        {
+          "title": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZHVTODI2Z3VTVFJzV3ZMSmJ3UHpDUy1NeUZNRW5HYmZIcW15eTRZWnBMYnFzbHhhVmljVXdjZjN2aEtLZ1lWbGNyOGRRS1EyQm5HaFAySWUyZ3J3US15UElsa2NSVHR6SnhGbXNYb3Y3Z3ZWUEtKWDBtM29fc3Ixb0U5SXUtUWNQM1c1Rm9pQ0Zva1gySjFZRWgwOTV6bDJDM1AyU0IzTlgzNXVJdHBFUlVFYU81Y0Jidnh5MlIxb0FEcUExeHUzZWFYWHk1UWhZXzFUVlZ3RjhibDNoeFhsRDFyNUxvYl9jUlhIcHBvcWZBY0JMS08xV0JnbXMzTjVyaHlrTVNyUXlQQjBNNks5eHFkRnVGaklLeC1aeFY3RWhxYXNsOEx4bGVnZHNucGdjN0JNUW1lOERpejQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "BOJ 의사록 \"환율, 물가에 가장 중요…통화정책에 고려해야\"(상보)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451469"
+        },
+        {
+          "title": "\"중국 방문 때 낙타 만지지 마세요\"…질병청 '해외감염병 지도' 발간",
+          "url": "https://www.mt.co.kr/thebio/2026/12/28/2026122809321095148"
+        },
+        {
+          "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "\"깨워도 반응 없었다\" 27세 축구선수, 어머니가 깨우다 발견한 '비극'... 컵대회 승리 취해 폭음→돌연사",
+          "url": "https://www.mt.co.kr/sports/2026/12/28/2026122812420146309"
+        },
+        {
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Boxing Day sales footfall down 11% year on year",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Air strike on fuel vessel at Yemen's Ras Isa port kills two, says Houthi TV; Saudi-led coalition denies targeting civilians",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2hUM193Z183LXNodmpvUWxpVlp6VzNrZmx6YkppWm1lTTk3Z3Ixb0doVk9DX0ZHMjdCbEt4ZVF3eHRJLXFPOHlhU1dSZWdIOU9pZDNDUzBfbU9hdjVLeVQtVFlVWDY3aE9Hd2M2RkNraW1mc05XbkdHZmdhcTU1UU4yXzdKR3VGb2lKaHZxTlh1a29BLU9yTE5zWmNDUlVmcEdHcWt4dmFVQ2cxa3Q3eHM4NHdDQUdlTk45akpKdW9GOFM3c3djVFR1cDRLdHVCWUo1NjhpeE1HMnNvWUJF?oc=5"
+        },
+        {
+          "title": "Yemen's Ras Isa port hit in air attack, Houthis say two killed in Saudi strike",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRkVFQ051MWVhMFZqalJsVjVIQTc1ZFFYRjh4dnJrbjJlLWlJWE9NS2FjWVhoajdDdXpOSVJqelZiVDltSXpaZU5Qbml1VEh5dnpYS2lvSU5rbzRz?oc=5"
+        },
+        {
+          "title": "Person Killed, 10 Injured in Saudi Strike on Yemen Oil Port",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQW8yWUtVeEVLS0ZPYVl3bEpDYTBUWElQcVNfWm9GUjl2OEJOVk9BUUtwZ2xYNzg2T0piUlpCRXU5RmNBVTRfM01sZVNFX0FSRk5mampoZUxGd1pVX3R4QmpMUkNkWnNieGN5QWItbkpKVVBzdGFPMUpzN0x3QUZSQw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "\"중국 방문 때 낙타 만지지 마세요\"…질병청 '해외감염병 지도' 발간",
+          "url": "https://www.mt.co.kr/thebio/2026/12/28/2026122809321095148"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 12,
+  "generated_at": "2026-12-28T04:16:06Z"
+}
