@@ -1,0 +1,195 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 16,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[美 쿠바공습] 美 에너지 전문가들 \"쿠바발 에너지 공급 차질 가능성 작아\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451699"
+        },
+        {
+          "title": "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451698"
+        },
+        {
+          "title": "CSIS \"쿠바 관타나모서 미군 가족 철수하면 위기 장기화 신호\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451680"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 13,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451698"
+        },
+        {
+          "title": "맵퍼스, \"화물차 모범운전자 위험운전 횟수 일반 참여자보다 93% 적어\"",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324310"
+        },
+        {
+          "title": "멈춰 선 韓 EPL 계보, 오현규가 다시 잇는다... 브라이턴 428억 영입전에 '16호 프리미어리거' 기대감",
+          "url": "https://www.mt.co.kr/sports/2026/12/29/2026122913174320820"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 12,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+          "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+        },
+        {
+          "title": "이란전 때와는 다르다…쿠바 공습에도 국내 항공업계 영향은 '제한적'",
+          "url": "https://www.mt.co.kr/industry/2026/12/29/2026122909320385465"
+        },
+        {
+          "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+          "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "美-中 갈등에 태양광 업종 볕드나… HD현대에너지솔루션, 26%대 ↑",
+          "url": "https://www.mt.co.kr/stock/2026/12/29/2026122914081177950"
+        },
+        {
+          "title": "中 왕이, 美 쿠바 공습 규탄…\"쿠바 주권과 존엄 수호 지지\"",
+          "url": "https://www.mt.co.kr/world/2026/12/29/2026122914021273806"
+        },
+        {
+          "title": "China States Opposition to US Strikes on Cuba",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "신년기획/ 2027년 해운시장의 향방은?",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58481"
+        },
+        {
+          "title": "Chattogram Port Congestion triggers new penalty warning",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX1hIUVUzUmNtXzNiYTQ5NmI0LWE2M2kzZHVYREpQZ3U5NGJxVE81ODFsQS1vRFUzSThnN19vbkYyUXlZRmZzVzlDOHJpeFhSMnlTTnpLbGl5dG9MZEt5clU5MlFGcVBEcmFxMi1yQ0J6UlFEZW80ZmhTaFUtdkFYei1OV0pQOGZIZXgtUHJ6d2Y2c1ByUkJQVlA2T3NheXg2cFBrLVJ2cDJBOGVKT0E?oc=5"
+        },
+        {
+          "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Middle East war: More vessels come under attack in the Persian Gulf",
+          "url": "https://www.hellenicshippingnews.com/middle-east-war-more-vessels-come-under-attack-in-the-persian-gulf/"
+        },
+        {
+          "title": "Cuba Reports First Injury After US Strike on Havana Port",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUtFU2FYclJjcS1vMGN3clFTZTEyUDYzU2xtYl9wc19mVU1Od1JRX1FZRnc3VEY0cDJETXBMdVA5RUtEY1RYZFIyVU00bmw3WWMzZXpERDhrS0dtNi1PdGl0RFMzdDUwYkhyVDlsd3EyM1dDMjYwMWluSXJOTGNYRQ?oc=5"
+        },
+        {
+          "title": "US considers a new Ukrainian grain export corridor through Belarus as agricultural exports fall by 34%.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2lIamxiQ2J0aWhTT3lTWW02ZExtTFVLaTVtU0hiRWJMQndzU3UtN21PNl85V0ZVU1F1b2dGOTN6MS02S3dEY2doYkE4aWJzLW0weU96V3F2TFN0MHFPTTZsNWU3NFdabDNYVHRBQWxIbXBtWkRDdHBPdE5DWk5HUVlULTg5d09LVkUyZmdnZm50V3JfSllsQXlaMlhfLUNYbDlSU2dnNFRkWDRRb3RtNjB5UUNBWFNPVmI00gHDAUFVX3lxTE1LWW9TY2MxYmduU3BPOElyUTk4WVYwak9pWjFuZVhsYmYxR2ZBSkpqV3M2WmR5UlBYbF9KYWg4bzRnQ29nczhBMDhLXzhDYXJ1TzluSm9Bckl0bUdfVHVweTV5MXZ5c0RIVlZDLWJzQ1VYajRmSGdjT1ludlRkZUVUdmFYM2Mzbmh3SmJtYzVEeEpaTzJYYThiMFNQVHFrTmZTM2ZsaGF2MllkTFVDd1JVcG5NZDM0LTlOSjVuQ1dPRlBLcw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "‘불확실의 뉴노멀’ 속 빛난 올해의 인물 7인",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334658"
+        },
+        {
+          "title": "Yemen’s Red Sea Fuel Imports Fell 70 Percent Amid Houthi Shipping War, Study Says",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTndjOUVDRXhsYzBPTVNhTmQtWXJEQ3AtUFRhUDkyUXlXUHFFZWpMdVFLTE9BbFlHclhEWXdVbzRDeWZVOTM3Z2pLQlliTl85UzlTU3FjUUstREQ1SlhNYXNVcjBSTzI1Y2EwNjFheF85eVJhY2ZTWDlSeW8tRlRxM1p5T0dGNkJ0Slc0WmNEM3lSMDNnN1BRUG0tbkxxcThhcXh6dldPeHFPaHpEQzZFNnMzTVowbmp6a1E?oc=5"
+        },
+        {
+          "title": "In Yemen, an Ancient Port City Girds for War",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "日 증시, 쿠바 공격발 美 약세장에도 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451675"
+        },
+        {
+          "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "‘불확실의 뉴노멀’ 속 빛난 올해의 인물 7인",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334658"
+        },
+        {
+          "title": "US considers a new Ukrainian grain export corridor through Belarus as agricultural exports fall by 34%.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2lIamxiQ2J0aWhTT3lTWW02ZExtTFVLaTVtU0hiRWJMQndzU3UtN21PNl85V0ZVU1F1b2dGOTN6MS02S3dEY2doYkE4aWJzLW0weU96V3F2TFN0MHFPTTZsNWU3NFdabDNYVHRBQWxIbXBtWkRDdHBPdE5DWk5HUVlULTg5d09LVkUyZmdnZm50V3JfSllsQXlaMlhfLUNYbDlSU2dnNFRkWDRRb3RtNjB5UUNBWFNPVmI00gHDAUFVX3lxTE1LWW9TY2MxYmduU3BPOElyUTk4WVYwak9pWjFuZVhsYmYxR2ZBSkpqV3M2WmR5UlBYbF9KYWg4bzRnQ29nczhBMDhLXzhDYXJ1TzluSm9Bckl0bUdfVHVweTV5MXZ5c0RIVlZDLWJzQ1VYajRmSGdjT1ludlRkZUVUdmFYM2Mzbmh3SmJtYzVEeEpaTzJYYThiMFNQVHFrTmZTM2ZsaGF2MllkTFVDd1JVcG5NZDM0LTlOSjVuQ1dPRlBLcw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "‘불확실의 뉴노멀’ 속 빛난 올해의 인물 7인",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334658"
+        },
+        {
+          "title": "Explainer: Does Iran pick a corridor without an exit?",
+          "url": "https://container-news.com/explainer-does-iran-pick-a-corridor-without-an-exit/"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYUM4WTMwWUkxSVBEaDdQcU1pbXRabjJTRlVCYmI1NFB3eGg3ejB6Y3JDSmRlS0NBTE5lNVZlVGc0UVdsWi00UUVGQnVIWFNDbjFGVzJva1B6dDZFSUVZQlJ1aDQyajRMaTFNdVBPdVZsSWdzUFliRm9FZlFBa2ZOcGg0c0xWWlFJUFZ5QXBYWHJfTFY3aTZVTllSRmptamx5OHV3UnZXYUwtQ2R1cDZqd2pLc3c2eWgyR1pOZmNHMnA?oc=5"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 11,
+  "generated_at": "2026-12-29T05:35:15Z"
+}

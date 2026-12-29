@@ -2,217 +2,194 @@
   "countries": [
     {
       "code": "US",
-      "count": 11,
+      "count": 16,
       "risk_level": "high",
       "articles": [
         {
-          "title": "포스코인터 \"인니 가스전 인수로 연 1.3억달러 영업익 창출\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451482"
+          "title": "[美 쿠바공습] 美 에너지 전문가들 \"쿠바발 에너지 공급 차질 가능성 작아\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451699"
         },
         {
-          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
+          "title": "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451698"
         },
         {
-          "title": "트럼프 대통령의 '中 대만 공격' 경고, 美증시 파장은",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451478"
-        }
-      ]
-    },
-    {
-      "code": "CN",
-      "count": 11,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
-        },
-        {
-          "title": "트럼프 대통령의 '中 대만 공격' 경고, 美증시 파장은",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451478"
-        },
-        {
-          "title": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress",
-          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZHVTODI2Z3VTVFJzV3ZMSmJ3UHpDUy1NeUZNRW5HYmZIcW15eTRZWnBMYnFzbHhhVmljVXdjZjN2aEtLZ1lWbGNyOGRRS1EyQm5HaFAySWUyZ3J3US15UElsa2NSVHR6SnhGbXNYb3Y3Z3ZWUEtKWDBtM29fc3Ixb0U5SXUtUWNQM1c1Rm9pQ0Zva1gySjFZRWgwOTV6bDJDM1AyU0IzTlgzNXVJdHBFUlVFYU81Y0Jidnh5MlIxb0FEcUExeHUzZWFYWHk1UWhZXzFUVlZ3RjhibDNoeFhsRDFyNUxvYl9jUlhIcHBvcWZBY0JMS08xV0JnbXMzTjVyaHlrTVNyUXlQQjBNNks5eHFkRnVGaklLeC1aeFY3RWhxYXNsOEx4bGVnZHNucGdjN0JNUW1lOERpejQ?oc=5"
+          "title": "CSIS \"쿠바 관타나모서 미군 가족 철수하면 위기 장기화 신호\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451680"
         }
       ]
     },
     {
       "code": "KR",
-      "count": 10,
+      "count": 13,
       "risk_level": "high",
       "articles": [
         {
-          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
+          "title": "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451698"
         },
         {
-          "title": "미국發 저가 택배 위기… 한국 택배시장도 남의 일 아냐",
-          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324278"
+          "title": "맵퍼스, \"화물차 모범운전자 위험운전 횟수 일반 참여자보다 93% 적어\"",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324310"
         },
         {
-          "title": "한은법 7조 개정, 소재지만 바꾸면 끝인가…중앙은행 자주성 시험대",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451444"
-        }
-      ]
-    },
-    {
-      "code": "YE",
-      "count": 7,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "In Yemen, an Ancient Port City Girds for War",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5"
-        },
-        {
-          "title": "Houthis say airstrikes targeted two Red Sea ports in Yemen | Middle East News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb3hiLVYtYmlFNDRjWnlPM2J4SDJoSlI4Q0JOTjZ2X3VlOWdycHljNU9TNmxRTnBnaExrX1RON1dselQ4eU5iX3NwVEk5Rzd4VTVOd3pIeC1WLXUtY0xkZ3BGQk84R1o5NEJ2SDZBZ2NDbmMzNjdxU2VfLVJETTZFRVZJcXRkRF9CYnh4Tk12V0paNXlLTFdqY2ZxVTFlUQ?oc=5"
-        },
-        {
-          "title": "Air strike on fuel vessel at Yemen's Ras Isa port kills two, says Houthi TV; Saudi-led coalition denies targeting civilians",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2hUM193Z183LXNodmpvUWxpVlp6VzNrZmx6YkppWm1lTTk3Z3Ixb0doVk9DX0ZHMjdCbEt4ZVF3eHRJLXFPOHlhU1dSZWdIOU9pZDNDUzBfbU9hdjVLeVQtVFlVWDY3aE9Hd2M2RkNraW1mc05XbkdHZmdhcTU1UU4yXzdKR3VGb2lKaHZxTlh1a29BLU9yTE5zWmNDUlVmcEdHcWt4dmFVQ2cxa3Q3eHM4NHdDQUdlTk45akpKdW9GOFM3c3djVFR1cDRLdHVCWUo1NjhpeE1HMnNvWUJF?oc=5"
+          "title": "멈춰 선 韓 EPL 계보, 오현규가 다시 잇는다... 브라이턴 428억 영입전에 '16호 프리미어리거' 기대감",
+          "url": "https://www.mt.co.kr/sports/2026/12/29/2026122913174320820"
         }
       ]
     },
     {
       "code": "IR",
-      "count": 6,
+      "count": 12,
       "risk_level": "high",
       "articles": [
         {
-          "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451459"
+          "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+          "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
         },
         {
-          "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
-          "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit"
+          "title": "이란전 때와는 다르다…쿠바 공습에도 국내 항공업계 영향은 '제한적'",
+          "url": "https://www.mt.co.kr/industry/2026/12/29/2026122909320385465"
         },
         {
-          "title": "Oil Tanker Rates Hit Record Highs Following Iran, US Shipping Attacks",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT201NUtENmNmeVh1X1lYa01nWDR5TjZzd2t1ZGQwRVRlZ0RPamdVdDBydlp6U2pVX0FBOVRfQUd2aXdtUFB3eVVFUVFyMjhXTy02blNRVDdkRERoTk96RVNEZWNhZTBnNHFSTkhLWjZoZlhKOTlZWERLXzVyNFpoVG5tZ3pTT3BwY2V2c2tKNnlSeVpGdy1SRE9VQkI2Nmlm?oc=5"
+          "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+          "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "美-中 갈등에 태양광 업종 볕드나… HD현대에너지솔루션, 26%대 ↑",
+          "url": "https://www.mt.co.kr/stock/2026/12/29/2026122914081177950"
+        },
+        {
+          "title": "中 왕이, 美 쿠바 공습 규탄…\"쿠바 주권과 존엄 수호 지지\"",
+          "url": "https://www.mt.co.kr/world/2026/12/29/2026122914021273806"
+        },
+        {
+          "title": "China States Opposition to US Strikes on Cuba",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video"
         }
       ]
     },
     {
       "code": "IN",
-      "count": 5,
+      "count": 8,
       "risk_level": "high",
       "articles": [
         {
-          "title": "포스코인터 \"인니 가스전 인수로 연 1.3억달러 영업익 창출\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451482"
+          "title": "신년기획/ 2027년 해운시장의 향방은?",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58481"
         },
         {
-          "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades"
+          "title": "Chattogram Port Congestion triggers new penalty warning",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX1hIUVUzUmNtXzNiYTQ5NmI0LWE2M2kzZHVYREpQZ3U5NGJxVE81ODFsQS1vRFUzSThnN19vbkYyUXlZRmZzVzlDOHJpeFhSMnlTTnpLbGl5dG9MZEt5clU5MlFGcVBEcmFxMi1yQ0J6UlFEZW80ZmhTaFUtdkFYei1OV0pQOGZIZXgtUHJ6d2Y2c1ByUkJQVlA2T3NheXg2cFBrLVJ2cDJBOGVKT0E?oc=5"
         },
         {
-          "title": "To ease congestion, traffic cell wants 4th bridge across Mandovi",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLWxJSjJ5ZE5Ld2NFbVVpdUk5MDRfTGIwRkM0endhdUMzVHplYjQydWhWcTQ0WGVFYlFsaElQemtHUHA2aVNGeE9qUlFPWVI1QUhQamZwMHlnZ01IcVpOVjlxMWVzTlZfcGNGQ05KZFUwa2VzNVZBU0xvZnI4aXkxUUNhbFpheGVZbjdHcUxscGcwVlc3S3JhUDlPWTZlWXRPZ29ndFJ0aWppZ21EREVnTTNlMTdGazJzakIwYzA4UFJtai1XVWlTQjd6cFpBLWfSAdQBQVVfeXFMUGIxcEQzTkI1ZUcxUlhiaTZQbUFUcm1OcW1oX1N1MVBpckRDd2tJSDZlUzl1dnFjUFIwR1Q5dGs3MUdvUVVqTHJzWVI4Tk9ZZFZXaF8yZGp5N05ORUp3UHl1UHdRZzdoN3otRUpYWXhZZmtPQ0IySXk2RDlKY0FmZ2dnUjhVa3BpdWIzV1l2UGd4UlFzUGxjRlBiUFFpVm9wcGpfN2lHSlFyY1FsUEVpOXBYYzRQdjUxcFpBUlN5NFhJeC1rWnRiN19iQXYzTWlLQUNuMEQ?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "TW",
-      "count": 3,
-      "risk_level": "medium",
-      "articles": [
-        {
-          "title": "트럼프 대통령의 '中 대만 공격' 경고, 美증시 파장은",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451478"
-        },
-        {
-          "title": "\"중국 방문 때 낙타 만지지 마세요\"…질병청 '해외감염병 지도' 발간",
-          "url": "https://www.mt.co.kr/thebio/2026/12/28/2026122809321095148"
-        },
-        {
-          "title": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress",
-          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZHVTODI2Z3VTVFJzV3ZMSmJ3UHpDUy1NeUZNRW5HYmZIcW15eTRZWnBMYnFzbHhhVmljVXdjZjN2aEtLZ1lWbGNyOGRRS1EyQm5HaFAySWUyZ3J3US15UElsa2NSVHR6SnhGbXNYb3Y3Z3ZWUEtKWDBtM29fc3Ixb0U5SXUtUWNQM1c1Rm9pQ0Zva1gySjFZRWgwOTV6bDJDM1AyU0IzTlgzNXVJdHBFUlVFYU81Y0Jidnh5MlIxb0FEcUExeHUzZWFYWHk1UWhZXzFUVlZ3RjhibDNoeFhsRDFyNUxvYl9jUlhIcHBvcWZBY0JMS08xV0JnbXMzTjVyaHlrTVNyUXlQQjBNNks5eHFkRnVGaklLeC1aeFY3RWhxYXNsOEx4bGVnZHNucGdjN0JNUW1lOERpejQ?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "JP",
-      "count": 3,
-      "risk_level": "medium",
-      "articles": [
-        {
-          "title": "BOJ 의사록 \"환율, 물가에 가장 중요…통화정책에 고려해야\"(상보)",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451469"
-        },
-        {
-          "title": "\"중국 방문 때 낙타 만지지 마세요\"…질병청 '해외감염병 지도' 발간",
-          "url": "https://www.mt.co.kr/thebio/2026/12/28/2026122809321095148"
-        },
-        {
-          "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi"
+          "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump"
         }
       ]
     },
     {
       "code": "GB",
-      "count": 3,
-      "risk_level": "medium",
+      "count": 6,
+      "risk_level": "high",
       "articles": [
         {
-          "title": "\"깨워도 반응 없었다\" 27세 축구선수, 어머니가 깨우다 발견한 '비극'... 컵대회 승리 취해 폭음→돌연사",
-          "url": "https://www.mt.co.kr/sports/2026/12/28/2026122812420146309"
+          "title": "Middle East war: More vessels come under attack in the Persian Gulf",
+          "url": "https://www.hellenicshippingnews.com/middle-east-war-more-vessels-come-under-attack-in-the-persian-gulf/"
         },
         {
-          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+          "title": "Cuba Reports First Injury After US Strike on Havana Port",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUtFU2FYclJjcS1vMGN3clFTZTEyUDYzU2xtYl9wc19mVU1Od1JRX1FZRnc3VEY0cDJETXBMdVA5RUtEY1RYZFIyVU00bmw3WWMzZXpERDhrS0dtNi1PdGl0RFMzdDUwYkhyVDlsd3EyM1dDMjYwMWluSXJOTGNYRQ?oc=5"
         },
         {
-          "title": "Boxing Day sales footfall down 11% year on year",
-          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+          "title": "US considers a new Ukrainian grain export corridor through Belarus as agricultural exports fall by 34%.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2lIamxiQ2J0aWhTT3lTWW02ZExtTFVLaTVtU0hiRWJMQndzU3UtN21PNl85V0ZVU1F1b2dGOTN6MS02S3dEY2doYkE4aWJzLW0weU96V3F2TFN0MHFPTTZsNWU3NFdabDNYVHRBQWxIbXBtWkRDdHBPdE5DWk5HUVlULTg5d09LVkUyZmdnZm50V3JfSllsQXlaMlhfLUNYbDlSU2dnNFRkWDRRb3RtNjB5UUNBWFNPVmI00gHDAUFVX3lxTE1LWW9TY2MxYmduU3BPOElyUTk4WVYwak9pWjFuZVhsYmYxR2ZBSkpqV3M2WmR5UlBYbF9KYWg4bzRnQ29nczhBMDhLXzhDYXJ1TzluSm9Bckl0bUdfVHVweTV5MXZ5c0RIVlZDLWJzQ1VYajRmSGdjT1ludlRkZUVUdmFYM2Mzbmh3SmJtYzVEeEpaTzJYYThiMFNQVHFrTmZTM2ZsaGF2MllkTFVDd1JVcG5NZDM0LTlOSjVuQ1dPRlBLcw?oc=5"
         }
       ]
     },
     {
-      "code": "SA",
-      "count": 3,
+      "code": "YE",
+      "count": 4,
       "risk_level": "medium",
       "articles": [
         {
-          "title": "Air strike on fuel vessel at Yemen's Ras Isa port kills two, says Houthi TV; Saudi-led coalition denies targeting civilians",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2hUM193Z183LXNodmpvUWxpVlp6VzNrZmx6YkppWm1lTTk3Z3Ixb0doVk9DX0ZHMjdCbEt4ZVF3eHRJLXFPOHlhU1dSZWdIOU9pZDNDUzBfbU9hdjVLeVQtVFlVWDY3aE9Hd2M2RkNraW1mc05XbkdHZmdhcTU1UU4yXzdKR3VGb2lKaHZxTlh1a29BLU9yTE5zWmNDUlVmcEdHcWt4dmFVQ2cxa3Q3eHM4NHdDQUdlTk45akpKdW9GOFM3c3djVFR1cDRLdHVCWUo1NjhpeE1HMnNvWUJF?oc=5"
+          "title": "‘불확실의 뉴노멀’ 속 빛난 올해의 인물 7인",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334658"
         },
         {
-          "title": "Yemen's Ras Isa port hit in air attack, Houthis say two killed in Saudi strike",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRkVFQ051MWVhMFZqalJsVjVIQTc1ZFFYRjh4dnJrbjJlLWlJWE9NS2FjWVhoajdDdXpOSVJqelZiVDltSXpaZU5Qbml1VEh5dnpYS2lvSU5rbzRz?oc=5"
+          "title": "Yemen’s Red Sea Fuel Imports Fell 70 Percent Amid Houthi Shipping War, Study Says",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTndjOUVDRXhsYzBPTVNhTmQtWXJEQ3AtUFRhUDkyUXlXUHFFZWpMdVFLTE9BbFlHclhEWXdVbzRDeWZVOTM3Z2pLQlliTl85UzlTU3FjUUstREQ1SlhNYXNVcjBSTzI1Y2EwNjFheF85eVJhY2ZTWDlSeW8tRlRxM1p5T0dGNkJ0Slc0WmNEM3lSMDNnN1BRUG0tbkxxcThhcXh6dldPeHFPaHpEQzZFNnMzTVowbmp6a1E?oc=5"
         },
         {
-          "title": "Person Killed, 10 Injured in Saudi Strike on Yemen Oil Port",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQW8yWUtVeEVLS0ZPYVl3bEpDYTBUWElQcVNfWm9GUjl2OEJOVk9BUUtwZ2xYNzg2T0piUlpCRXU5RmNBVTRfM01sZVNFX0FSRk5mampoZUxGd1pVX3R4QmpMUkNkWnNieGN5QWItbkpKVVBzdGFPMUpzN0x3QUZSQw?oc=5"
+          "title": "In Yemen, an Ancient Port City Girds for War",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLVViN2RERnp3M0hGZzlHYjFSdFJnNlo2ejZlQ29kNzBpaUVPbS1ITXZVM0pYOTRFeFo1SEhZdzRfdmg4eEJBNTk2VXFzSGJ1ZmtBUWFxb2dFdmIzOFFQU2RDZ0lCc2dVb0RXc3RCczBIV0JCYVJGSGVuazN6MnFyVQ?oc=5"
         }
       ]
     },
     {
-      "code": "SG",
-      "count": 1,
-      "risk_level": "low",
+      "code": "JP",
+      "count": 2,
+      "risk_level": "medium",
       "articles": [
         {
-          "title": "\"중국 방문 때 낙타 만지지 마세요\"…질병청 '해외감염병 지도' 발간",
-          "url": "https://www.mt.co.kr/thebio/2026/12/28/2026122809321095148"
+          "title": "日 증시, 쿠바 공격발 美 약세장에도 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451675"
+        },
+        {
+          "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "‘불확실의 뉴노멀’ 속 빛난 올해의 인물 7인",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334658"
+        },
+        {
+          "title": "US considers a new Ukrainian grain export corridor through Belarus as agricultural exports fall by 34%.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2lIamxiQ2J0aWhTT3lTWW02ZExtTFVLaTVtU0hiRWJMQndzU3UtN21PNl85V0ZVU1F1b2dGOTN6MS02S3dEY2doYkE4aWJzLW0weU96V3F2TFN0MHFPTTZsNWU3NFdabDNYVHRBQWxIbXBtWkRDdHBPdE5DWk5HUVlULTg5d09LVkUyZmdnZm50V3JfSllsQXlaMlhfLUNYbDlSU2dnNFRkWDRRb3RtNjB5UUNBWFNPVmI00gHDAUFVX3lxTE1LWW9TY2MxYmduU3BPOElyUTk4WVYwak9pWjFuZVhsYmYxR2ZBSkpqV3M2WmR5UlBYbF9KYWg4bzRnQ29nczhBMDhLXzhDYXJ1TzluSm9Bckl0bUdfVHVweTV5MXZ5c0RIVlZDLWJzQ1VYajRmSGdjT1ludlRkZUVUdmFYM2Mzbmh3SmJtYzVEeEpaTzJYYThiMFNQVHFrTmZTM2ZsaGF2MllkTFVDd1JVcG5NZDM0LTlOSjVuQ1dPRlBLcw?oc=5"
         }
       ]
     },
     {
       "code": "RU",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "‘불확실의 뉴노멀’ 속 빛난 올해의 인물 7인",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334658"
+        },
+        {
+          "title": "Explainer: Does Iran pick a corridor without an exit?",
+          "url": "https://container-news.com/explainer-does-iran-pick-a-corridor-without-an-exit/"
+        }
+      ]
+    },
+    {
+      "code": "FR",
       "count": 1,
       "risk_level": "low",
       "articles": [
         {
-          "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port"
+          "title": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYUM4WTMwWUkxSVBEaDdQcU1pbXRabjJTRlVCYmI1NFB3eGg3ejB6Y3JDSmRlS0NBTE5lNVZlVGc0UVdsWi00UUVGQnVIWFNDbjFGVzJva1B6dDZFSUVZQlJ1aDQyajRMaTFNdVBPdVZsSWdzUFliRm9FZlFBa2ZOcGg0c0xWWlFJUFZ5QXBYWHJfTFY3aTZVTllSRmptamx5OHV3UnZXYUwtQ2R1cDZqd2pLc3c2eWgyR1pOZmNHMnA?oc=5"
         }
       ]
     }
   ],
-  "total_crisis_countries": 12,
-  "generated_at": "2026-12-28T04:16:06Z"
+  "total_crisis_countries": 11,
+  "generated_at": "2026-12-29T05:35:15Z"
 }
