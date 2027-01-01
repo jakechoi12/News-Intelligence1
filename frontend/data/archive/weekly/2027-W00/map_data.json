@@ -1,0 +1,248 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 26,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "\"美 기준금리, 올해 두차례 추가 인상…1분기 말 4.75% 전망\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452181"
+        },
+        {
+          "title": "[뉴욕마켓워치] 일출 앞서 원유가 먼저 튀어올랐네…주식·채권↓달러↑",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452173"
+        },
+        {
+          "title": "[뉴욕환시] 이란 우려에 달러 강세…DXY, 12년來 최고 연간 상승률",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452172"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 24,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[뉴욕마켓워치] 일출 앞서 원유가 먼저 튀어올랐네…주식·채권↓달러↑",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452173"
+        },
+        {
+          "title": "[뉴욕환시] 이란 우려에 달러 강세…DXY, 12년來 최고 연간 상승률",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452172"
+        },
+        {
+          "title": "[뉴욕채권] 마지막날 트럼프發 충격…10년물 금리, 25년만에 5%대 마무리",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452165"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 16,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[뉴욕마켓워치] 일출 앞서 원유가 먼저 튀어올랐네…주식·채권↓달러↑",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452173"
+        },
+        {
+          "title": "Jazan danger alert ends but threats to Saudi oil and ports remain",
+          "url": "https://www.hellenicshippingnews.com/jazan-danger-alert-ends-but-threats-to-saudi-oil-and-ports-remain/"
+        },
+        {
+          "title": "Houthi warning to Saudi ports raises Red Sea shipping fears",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckp3ejUyZ2Q4ZW9IX3FmcmdLV1ljSm9FR1NvU21YRjRGZDZob2hSaDN4TkFtcEVyUXZSOGd5bktZdlVVLW1xb1lkOHN6ZGF0TjBrNmdPQVZwVmJxR0VaUWE2Ty1BRkQxQ2RONk8zcUJGdTdKZElhbWJTWXpTdlppTHdYNVZiRVFEYWU3NnIzN3I3WmtFbk1BdEg2WG11WF9VaWUyZU92dU1GWDlrb1HSAcMBQVVfeXFMTWN4cHF1c1ZnVVhKUkFFWEhpU1dJYkdlYUJKUWg4RHJSTUlId0hteDZxUTFvZkJFb0hHSkJZSk1sT2JKOFpPNzhpM2xhTnYwb0U0T0w5Q1BIU2s2Ti1ZakduT2RHWndaa01FbGpMNTh4UVU3eVdMQTFGajBfSXN2WDNpOFUyYmxRb2NBcEJXbHZPSFlLWXJpQ29YRTJTaVFlNVFqLTg5N2lNUWl5NXhyVjJ2UzZvQlNaNC1rREgwRFF6dFln?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 13,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "세계 인구 100억 시대 코앞…\"식량·건강 해법, 한국 수산물서 찾자\"",
+          "url": "https://www.mt.co.kr/thebio/2027/01/01/2027010110325166573"
+        },
+        {
+          "title": "위기를 기회로, 더 나은 K리그 만든다... 프로축구연맹 권오갑 총재 신년사 \"팬들이 늘 찾고 싶은 리그 만들겠다\"",
+          "url": "https://www.mt.co.kr/sports/2027/01/01/2026123115210933419"
+        },
+        {
+          "title": "한국해양대-HD이앤씨, 업무협약 체결",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334713"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 12,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+          "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+        },
+        {
+          "title": "FG, ‘B737-300F’ 화물기 3대 도입",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61681"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[뉴욕마켓워치] 일출 앞서 원유가 먼저 튀어올랐네…주식·채권↓달러↑",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452173"
+        },
+        {
+          "title": "The Houthis’ war on shipping: a price Yemenis are paying in food, fuel and foreign currency",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPam9OUko3eFY5aTdsb1JaQ0tJNmFBbW5fLW8xbjlSWjNUVDBiV0dfTFFkN2Rvb0d1WC12QVMwSWw1SlFGcFVrU1Z1V3F0b256QnNTTXZCQXBmNXIzOHNTaFBlZXpqakViWUJNc2VVMXlUZFdVcFJEemtjb1ZNQzRBTUZicEdTOVFra29WWjVQTGJmRkhMUWtHQi1MTmdOaHMzRUxxUHpqOUJ4bHhldG1aT180VjAyZWtTVUc2MGU5a3Y3V0VLSE5xODhsWjB1MGxHUXA1cU1PTkh0Ync4NVdPVlJLVQ?oc=5"
+        },
+        {
+          "title": "Jazan danger alert ends but threats to Saudi oil and ports remain",
+          "url": "https://www.hellenicshippingnews.com/jazan-danger-alert-ends-but-threats-to-saudi-oil-and-ports-remain/"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[뉴욕 금가격] 사흘 연속 하락 딛고 1.6%↑…13년來 최악의 한해",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452158"
+        },
+        {
+          "title": "'美, 이란 또 때리나' 국제유가 90달러 돌파…올해 40%대 급등",
+          "url": "https://www.mt.co.kr/world/2027/01/01/2027010107120610502"
+        },
+        {
+          "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+          "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Tanker reports explosion off Oman as UK issues maritime warning near Strait of Hormuz",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSTFzLWtGWmJhd3JFeFNZck9LekNHOWZNaFk2Yk9JS3B4YWtGSl9Nb09UMllSTGM0bWFPRmpBbHFrZWxYNnFXbVJWWjk5TVhERGZHa0ZNSkRSem5fTEZ4Qk5ibUxKejVYQVBXbndkbVAxQmo5TC1fTUx5YmlKYW1BZ3FYYldVeEJwM1R4eG1FbGdEbHdSSnV0THRNdFBKbHJpSnZRZlhOaTNkQUJ5Ry1RVTZtSVA4MC1Qb2dNRklocDlsbmdNTnZvMnI1SjdGQkHSAeQBQVVfeXFMUFJwazdWaDVxUWVRQTNyQTFibHFFQ1JMLTJBVXZVUVN6OTFmbUVocmVORWRpZThET28tUU0wanRzMDczeEF2cGc4NDdMcldJdWhRY18yazBZS1hmUnZQQ1g1dWxRaTdNUnM3TEphM3pCSVpNYkp6ZUdNd2dwdFlDUk91bVZjenNBVDh1RW9OOUhzRHQ4cVZIcUsyVm9jUDNMVXF5STB6MlhhVkh4Nzc5V3ZuaDVFaTI0YTI0R2xoQ3RTWXJNeTdtZFpsdkZSTElBenZGNlJvVWNVZnB3Mnc2aHFrel9F?oc=5"
+        },
+        {
+          "title": "Ukraine airstrike on bus in Russian-occupied Luhansk kills 9",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkZDbTBvUUI5dERhdXdIc1BFR0RmYm1tWXJQSXhwM0FHSFVIaEdndlY5TkV2YVF1eXJQaGxqUWVKSWJJS2pMUVdOZGprdHNtb292UTR4djNfUXhoNHA3YVRnUkk3TVJYeGRUdVNLUnJJa3ZXeVR5RnBHUWdfb0xTdTdRWGxubzhyRk5IREozRDZQQXBVY2tCMNIBmAFBVV95cUxPd2YwRXlGcGRkSVh3am00VXlfblJuOW9rU1ZIZ0VGZU5tMXRBWTJuVzdBcU1OaG84OWdWd0tOT18teVNPSW1reFRDYklNN1ZMZ2dtLUtnNFJVNzZuVXJDZlhyUVBHTVEwV2hveTg3QnlGemdzdXdDM0FrV21pcjYtbXMwQVhidFJiQ1FCQlBBblVPZm1yOUdWNw?oc=5"
+        },
+        {
+          "title": "Ukraine's Hart Brigade Targets russian Winter Logistics, Strikes ATVs and Radar Stations (Video)",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSFRZeTgyLWZRVmg2NXNWNEVka2dlVDVmb09wd1RqSWNPQzkyLXpOaHdVODNHWVdrdUtaNWtDZjFPVTlDWUFKSmxwZnRrZUtjcHR5TzNYaGliSkV4cUJXS1A1aGhVNHlYYlViRWxwYVBzMk9YNzZrTHhsbGhvcVhmaTZCSTVuamxGdzdWRHVGdjNCQkRSNzNlblZiQnV5SGZDOUY4eXVnOEFta21LMzVkeGhyemVSMUhtMngxWnpNWW92OEo4dGwtVDFmeFJTTGc?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "[뉴욕환시] 이란 우려에 달러 강세…DXY, 12년來 최고 연간 상승률",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452172"
+        },
+        {
+          "title": "'와' 오타니는 보법이 다르네, 가장 큰 적이 '타타니'라니... 부상 우려에도 넘치는 이도류 사랑",
+          "url": "https://www.mt.co.kr/sports/2027/01/01/2027010110014211419"
+        },
+        {
+          "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+          "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Ukraine airstrike on bus in Russian-occupied Luhansk kills 9",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkZDbTBvUUI5dERhdXdIc1BFR0RmYm1tWXJQSXhwM0FHSFVIaEdndlY5TkV2YVF1eXJQaGxqUWVKSWJJS2pMUVdOZGprdHNtb292UTR4djNfUXhoNHA3YVRnUkk3TVJYeGRUdVNLUnJJa3ZXeVR5RnBHUWdfb0xTdTdRWGxubzhyRk5IREozRDZQQXBVY2tCMNIBmAFBVV95cUxPd2YwRXlGcGRkSVh3am00VXlfblJuOW9rU1ZIZ0VGZU5tMXRBWTJuVzdBcU1OaG84OWdWd0tOT18teVNPSW1reFRDYklNN1ZMZ2dtLUtnNFJVNzZuVXJDZlhyUVBHTVEwV2hveTg3QnlGemdzdXdDM0FrV21pcjYtbXMwQVhidFJiQ1FCQlBBblVPZm1yOUdWNw?oc=5"
+        },
+        {
+          "title": "Ukraine's Hart Brigade Targets russian Winter Logistics, Strikes ATVs and Radar Stations (Video)",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSFRZeTgyLWZRVmg2NXNWNEVka2dlVDVmb09wd1RqSWNPQzkyLXpOaHdVODNHWVdrdUtaNWtDZjFPVTlDWUFKSmxwZnRrZUtjcHR5TzNYaGliSkV4cUJXS1A1aGhVNHlYYlViRWxwYVBzMk9YNzZrTHhsbGhvcVhmaTZCSTVuamxGdzdWRHVGdjNCQkRSNzNlblZiQnV5SGZDOUY4eXVnOEFta21LMzVkeGhyemVSMUhtMngxWnpNWW92OEo4dGwtVDFmeFJTTGc?oc=5"
+        },
+        {
+          "title": "Russia Loses More Military Vehicles in 2026 Than in Previous Four Years of Full-Scale War Combined",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUkh4THl1bFppNTU5bFpwVW82Y1ZnR2JsbVozZXZpMThqWGJUNUF6bW9FaUxoYkI2OE42MFlhbkFXS0R0RVA2ZzNxQjBtQUlTMGt3d2dmZkhSVDh6bUZuTU44QjEtUm5FRTF2MHFjcjNmSUdLd0VESFNPcE9rVklZMnlLV29FM1VNZjhSdXF3MzBseGlGMHBuaWtEVlo1MUhJLU1oWXZQTklLOWNnbGFxQkdkbDVXV21DZWlENDVKNllBRWdhSk54c0dLb3NXM0pSLW9FVXdtbFFicUVXZ1E?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Ukraine airstrike on bus in Russian-occupied Luhansk kills 9",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkZDbTBvUUI5dERhdXdIc1BFR0RmYm1tWXJQSXhwM0FHSFVIaEdndlY5TkV2YVF1eXJQaGxqUWVKSWJJS2pMUVdOZGprdHNtb292UTR4djNfUXhoNHA3YVRnUkk3TVJYeGRUdVNLUnJJa3ZXeVR5RnBHUWdfb0xTdTdRWGxubzhyRk5IREozRDZQQXBVY2tCMNIBmAFBVV95cUxPd2YwRXlGcGRkSVh3am00VXlfblJuOW9rU1ZIZ0VGZU5tMXRBWTJuVzdBcU1OaG84OWdWd0tOT18teVNPSW1reFRDYklNN1ZMZ2dtLUtnNFJVNzZuVXJDZlhyUVBHTVEwV2hveTg3QnlGemdzdXdDM0FrV21pcjYtbXMwQVhidFJiQ1FCQlBBblVPZm1yOUdWNw?oc=5"
+        },
+        {
+          "title": "Ukraine's Hart Brigade Targets russian Winter Logistics, Strikes ATVs and Radar Stations (Video)",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSFRZeTgyLWZRVmg2NXNWNEVka2dlVDVmb09wd1RqSWNPQzkyLXpOaHdVODNHWVdrdUtaNWtDZjFPVTlDWUFKSmxwZnRrZUtjcHR5TzNYaGliSkV4cUJXS1A1aGhVNHlYYlViRWxwYVBzMk9YNzZrTHhsbGhvcVhmaTZCSTVuamxGdzdWRHVGdjNCQkRSNzNlblZiQnV5SGZDOUY4eXVnOEFta21LMzVkeGhyemVSMUhtMngxWnpNWW92OEo4dGwtVDFmeFJTTGc?oc=5"
+        },
+        {
+          "title": "World news today: Houthis claim Jeddah strike, Ukraine truce starts",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MLTVVZ1JfVjN2MTl6WHNfQVZZTDVCODFWU1NkMTNyU3ZxbTlTZDVvMXpxc19SUnJsRFNURno5MkpHMC1FZm9lTzhlNGdOSDJKekc1aEtnMlpHdUVDQjFPOVBvLWk3OXJlcnBKV0Nlckh3dw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "The business reality of climate risk - Vietnam Investment Review",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ITEVDUVBraDJnbEw1eW5Rc1N0aVdkUDBtOUpoazM4dG9IQklTdV8zcDRaYThrTHE3LWpKUjNxWGFwT1F4Qk1vc2pTc3dQMlc5NGh2TnVPaW9Vd2lXcE9JeFlYUFBIaFQ1WEFWQjRybVoxdmlfMUE?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+          "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "FUJAIRAH DATA: Oil product stockpiles end 2026 with record annual drop",
+          "url": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stockpiles-end-2026-with-record-annual-drop/"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 14,
+  "generated_at": "2027-01-01T04:58:29Z"
+}
